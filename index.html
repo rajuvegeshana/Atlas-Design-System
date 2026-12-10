@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="NOVA Design System documentation portal" />
+    <meta name="description" content="Atlas Design System documentation portal" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>NOVA Design System</title>
-    <meta name="claude:search" content="Documentation portal for the NOVA enterprise design system. Browse foundations, design tokens and 42 React components with an interactive playground, plus accessibility, governance, a system dashboard and Figma mapping pages. Clean light and dark product UI with a sidebar, similar to Storybook or a component library docs site." />
+    <title>Atlas Design System</title>
+    <meta name="claude:search" content="Documentation portal for the Atlas enterprise design system. Browse foundations, design tokens and 42 React components with an interactive playground, plus accessibility, governance, a system dashboard and Figma mapping pages. Clean light and dark product UI with a sidebar, similar to Storybook or a component library docs site." />
     <script>
       // Apply the persisted theme before first paint to avoid a flash of the wrong theme.
       (function () {
         try {
-          var t = localStorage.getItem('nova-theme');
+          var t = localStorage.getItem('atlas-theme');
           if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           document.documentElement.setAttribute('data-theme', t);
         } catch (e) {}

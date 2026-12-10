@@ -36,23 +36,23 @@ export function Modal({ open, onClose, title, description, children, footer, siz
       describedBy={description ? `${id}-desc` : undefined}
       closeOnScrimClick={closeOnScrimClick}
       initialFocus={initialFocus}
-      panelClassName={cx('nova-modal', `nova-modal--${size}`)}
+      panelClassName={cx('atlas-modal', `atlas-modal--${size}`)}
     >
-      <header className="nova-modal__header">
-        <div className="nova-modal__titles">
-          <h2 id={`${id}-title`} className="nova-modal__title">
+      <header className="atlas-modal__header">
+        <div className="atlas-modal__titles">
+          <h2 id={`${id}-title`} className="atlas-modal__title">
             {title}
           </h2>
           {description && (
-            <p id={`${id}-desc`} className="nova-modal__description">
+            <p id={`${id}-desc`} className="atlas-modal__description">
               {description}
             </p>
           )}
         </div>
-        {!hideCloseButton && <IconButton icon={<X />} label="Close" size="small" variant="ghost" onClick={onClose} className="nova-modal__close" />}
+        {!hideCloseButton && <IconButton icon={<X />} label="Close" size="small" variant="ghost" onClick={onClose} className="atlas-modal__close" />}
       </header>
-      {children && <div className="nova-modal__body">{children}</div>}
-      {footer && <footer className="nova-modal__footer">{footer}</footer>}
+      {children && <div className="atlas-modal__body">{children}</div>}
+      {footer && <footer className="atlas-modal__footer">{footer}</footer>}
     </Overlay>
   );
 }

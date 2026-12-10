@@ -50,25 +50,25 @@ export function FormField({ label, children, helperText, error, required = false
 
   return (
     <FormFieldContext.Provider value={{ id: controlId, describedBy, invalid: Boolean(error), required, disabled }}>
-      <div className={cx('nova-field', disabled && 'nova-field--disabled', className)}>
-        <label htmlFor={controlId} className={cx('nova-field__label', hideLabel && 'nova-visually-hidden')}>
+      <div className={cx('atlas-field', disabled && 'atlas-field--disabled', className)}>
+        <label htmlFor={controlId} className={cx('atlas-field__label', hideLabel && 'atlas-visually-hidden')}>
           {label}
           {required && !showOptional && (
-            <span className="nova-field__required" aria-hidden="true">
+            <span className="atlas-field__required" aria-hidden="true">
               {' '}*
             </span>
           )}
-          {!required && showOptional && <span className="nova-field__optional"> (optional)</span>}
+          {!required && showOptional && <span className="atlas-field__optional"> (optional)</span>}
         </label>
         {children}
         {error && (
-          <p id={errorId} className="nova-field__error">
-            <AlertCircle aria-hidden="true" className="nova-field__error-icon" />
+          <p id={errorId} className="atlas-field__error">
+            <AlertCircle aria-hidden="true" className="atlas-field__error-icon" />
             <span>{error}</span>
           </p>
         )}
         {helperText && (
-          <p id={helperId} className="nova-field__helper">
+          <p id={helperId} className="atlas-field__helper">
             {helperText}
           </p>
         )}

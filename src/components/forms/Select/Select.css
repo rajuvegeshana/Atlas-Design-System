@@ -1,15 +1,15 @@
-.nova-select-shell { padding-inline: 0; }
-.nova-select {
+.atlas-select-shell { padding-inline: 0; }
+.atlas-select {
   appearance: none;
-  padding-inline: var(--nova-input-padding-inline) calc(var(--nova-input-padding-inline) + var(--nova-control-icon-sm) + var(--nova-space-inline-sm));
+  padding-inline: var(--atlas-input-padding-inline) calc(var(--atlas-input-padding-inline) + var(--atlas-control-icon-sm) + var(--atlas-space-inline-sm));
   cursor: pointer;
 }
-.nova-select__chevron {
+.atlas-select__chevron {
   position: absolute;
-  inset-inline-end: var(--nova-input-padding-inline);
-  width: var(--nova-control-icon-sm);
-  height: var(--nova-control-icon-sm);
-  color: var(--nova-input-icon);
+  inset-inline-end: var(--atlas-input-padding-inline);
+  width: var(--atlas-control-icon-sm);
+  height: var(--atlas-control-icon-sm);
+  color: var(--atlas-input-icon);
   pointer-events: none;
 }
-.nova-select option { background: var(--nova-color-background-elevated); color: var(--nova-color-text-primary); }
+.atlas-select option { background: var(--atlas-color-background-elevated); color: var(--atlas-color-text-primary); }

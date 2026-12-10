@@ -12,5 +12,5 @@ export interface ContainerProps extends HTMLAttributes<HTMLDivElement> {
 
 /** Centres content and applies the responsive page margin. The outermost layout primitive. */
 export function Container({ size = 'large', padded = true, as: Tag = 'div', className, ...rest }: ContainerProps) {
-  return <Tag className={cx('nova-container', `nova-container--${size}`, padded && 'nova-container--padded', className)} {...rest} />;
+  return <Tag className={cx('atlas-container', `atlas-container--${size}`, padded && 'atlas-container--padded', className)} {...rest} />;
 }

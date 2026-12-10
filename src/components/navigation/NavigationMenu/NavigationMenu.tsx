@@ -45,31 +45,31 @@ export function NavigationMenu({ brand, links, activeId, actions, onNavigate, ..
   };
 
   return (
-    <header ref={barRef} className="nova-navbar">
-      <div className="nova-navbar__inner">
-        <div className="nova-navbar__brand">{brand}</div>
-        <button type="button" className="nova-navbar__toggle" aria-expanded={mobileOpen} aria-controls={listId} aria-label={mobileOpen ? 'Close navigation' : 'Open navigation'} onClick={() => setMobileOpen(!mobileOpen)}>
+    <header ref={barRef} className="atlas-navbar">
+      <div className="atlas-navbar__inner">
+        <div className="atlas-navbar__brand">{brand}</div>
+        <button type="button" className="atlas-navbar__toggle" aria-expanded={mobileOpen} aria-controls={listId} aria-label={mobileOpen ? 'Close navigation' : 'Open navigation'} onClick={() => setMobileOpen(!mobileOpen)}>
           {mobileOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
-        <nav aria-label={rest['aria-label'] ?? 'Primary'} className={cx('nova-navbar__nav', mobileOpen && 'nova-navbar__nav--open')}>
-          <ul id={listId} className="nova-navbar__list">
+        <nav aria-label={rest['aria-label'] ?? 'Primary'} className={cx('atlas-navbar__nav', mobileOpen && 'atlas-navbar__nav--open')}>
+          <ul id={listId} className="atlas-navbar__list">
             {links.map((link) => {
               const active = link.id === activeId || link.children?.some((c) => c.id === activeId);
               if (link.children?.length) {
                 const panelId = `${listId}-${link.id}`;
                 const open = openId === link.id;
                 return (
-                  <li key={link.id} className="nova-navbar__entry">
-                    <button type="button" className={cx('nova-navbar__link', active && 'nova-navbar__link--active')} aria-expanded={open} aria-controls={panelId} onClick={() => setOpenId(open ? null : link.id)}>
+                  <li key={link.id} className="atlas-navbar__entry">
+                    <button type="button" className={cx('atlas-navbar__link', active && 'atlas-navbar__link--active')} aria-expanded={open} aria-controls={panelId} onClick={() => setOpenId(open ? null : link.id)}>
                       {link.label}
-                      <ChevronDown aria-hidden="true" className={cx('nova-navbar__chevron', open && 'nova-navbar__chevron--open')} />
+                      <ChevronDown aria-hidden="true" className={cx('atlas-navbar__chevron', open && 'atlas-navbar__chevron--open')} />
                     </button>
-                    <ul id={panelId} className="nova-navbar__panel" hidden={!open}>
+                    <ul id={panelId} className="atlas-navbar__panel" hidden={!open}>
                       {link.children.map((child) => (
                         <li key={child.id}>
-                          <a href={child.href ?? `#${child.id}`} className="nova-navbar__panel-link" aria-current={child.id === activeId ? 'page' : undefined} onClick={(e) => activate(child, e)}>
-                            <span className="nova-navbar__panel-title">{child.label}</span>
-                            {child.description && <span className="nova-navbar__panel-desc">{child.description}</span>}
+                          <a href={child.href ?? `#${child.id}`} className="atlas-navbar__panel-link" aria-current={child.id === activeId ? 'page' : undefined} onClick={(e) => activate(child, e)}>
+                            <span className="atlas-navbar__panel-title">{child.label}</span>
+                            {child.description && <span className="atlas-navbar__panel-desc">{child.description}</span>}
                           </a>
                         </li>
                       ))}
@@ -78,8 +78,8 @@ export function NavigationMenu({ brand, links, activeId, actions, onNavigate, ..
                 );
               }
               return (
-                <li key={link.id} className="nova-navbar__entry">
-                  <a href={link.href ?? `#${link.id}`} className={cx('nova-navbar__link', active && 'nova-navbar__link--active')} aria-current={link.id === activeId ? 'page' : undefined} onClick={(e) => activate(link, e)}>
+                <li key={link.id} className="atlas-navbar__entry">
+                  <a href={link.href ?? `#${link.id}`} className={cx('atlas-navbar__link', active && 'atlas-navbar__link--active')} aria-current={link.id === activeId ? 'page' : undefined} onClick={(e) => activate(link, e)}>
                     {link.label}
                   </a>
                 </li>
@@ -87,7 +87,7 @@ export function NavigationMenu({ brand, links, activeId, actions, onNavigate, ..
             })}
           </ul>
         </nav>
-        {actions && <div className="nova-navbar__actions">{actions}</div>}
+        {actions && <div className="atlas-navbar__actions">{actions}</div>}
       </div>
     </header>
   );

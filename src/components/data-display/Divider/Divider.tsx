@@ -18,10 +18,10 @@ export function Divider({ orientation = 'horizontal', label, decorative = true, 
   const a11y = decorative ? { 'aria-hidden': true } : { role: 'separator', 'aria-orientation': orientation };
   if (label && orientation === 'horizontal') {
     return (
-      <div className={cx('nova-divider', 'nova-divider--labelled', `nova-divider--space-${spacing}`, className)} {...(decorative ? {} : { role: 'separator' })}>
-        <span className="nova-divider__label">{label}</span>
+      <div className={cx('atlas-divider', 'atlas-divider--labelled', `atlas-divider--space-${spacing}`, className)} {...(decorative ? {} : { role: 'separator' })}>
+        <span className="atlas-divider__label">{label}</span>
       </div>
     );
   }
-  return <div className={cx('nova-divider', `nova-divider--${orientation}`, `nova-divider--space-${spacing}`, className)} {...a11y} />;
+  return <div className={cx('atlas-divider', `atlas-divider--${orientation}`, `atlas-divider--space-${spacing}`, className)} {...a11y} />;
 }

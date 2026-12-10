@@ -46,8 +46,8 @@ export function Dialog({ open, onClose, title, description, primaryAction, secon
       hideCloseButton
       initialFocus={secondary ? safeRef : undefined}
       title={
-        <span className={cx('nova-dialog__title', `nova-dialog__title--${tone}`)}>
-          {Icon && <Icon aria-hidden="true" className="nova-dialog__icon" />}
+        <span className={cx('atlas-dialog__title', `atlas-dialog__title--${tone}`)}>
+          {Icon && <Icon aria-hidden="true" className="atlas-dialog__icon" />}
           {title}
         </span>
       }

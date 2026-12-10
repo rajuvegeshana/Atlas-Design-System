@@ -8,8 +8,8 @@ import type { LifecycleStatus } from '@/documentation/registry';
 export function PageHeader({ eyebrow, title, lead, meta }: { eyebrow?: string; title: string; lead?: ReactNode; meta?: ReactNode }) {
   return (
     <header className="docs-page-header">
-      {eyebrow && <p className="nova-text-overline docs-eyebrow">{eyebrow}</p>}
-      <h1 tabIndex={-1} className="nova-text-heading-xl">
+      {eyebrow && <p className="atlas-text-overline docs-eyebrow">{eyebrow}</p>}
+      <h1 tabIndex={-1} className="atlas-text-heading-xl">
         {title}
       </h1>
       {lead && <p className="docs-lead">{lead}</p>}
@@ -21,7 +21,7 @@ export function PageHeader({ eyebrow, title, lead, meta }: { eyebrow?: string; t
 export function DocSection({ title, id, children, description }: { title: string; id?: string; children: ReactNode; description?: ReactNode }) {
   return (
     <section className="docs-section" aria-labelledby={id ? `${id}-h` : undefined}>
-      <h2 id={id ? `${id}-h` : undefined} className="nova-text-heading-md">
+      <h2 id={id ? `${id}-h` : undefined} className="atlas-text-heading-md">
         {title}
       </h2>
       {description && <p className="docs-section__desc">{description}</p>}
@@ -43,7 +43,7 @@ export function CodeBlock({ code, language = 'tsx', label = 'Code example' }: { 
       <pre className="docs-code__pre" role="region" aria-label={label} tabIndex={0}>
         <code>{code}</code>
       </pre>
-      <span className="nova-visually-hidden" aria-live="polite">
+      <span className="atlas-visually-hidden" aria-live="polite">
         {copied ? 'Code copied to clipboard' : ''}
       </span>
     </div>
@@ -107,7 +107,7 @@ export function KeyValueTable({ caption, head, rows }: { caption: string; head: 
   return (
     <div className="docs-kv" role="region" aria-label={caption} tabIndex={0}>
       <table>
-        <caption className="nova-visually-hidden">{caption}</caption>
+        <caption className="atlas-visually-hidden">{caption}</caption>
         <thead>
           <tr>
             {head.map((h) => (

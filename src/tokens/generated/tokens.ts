@@ -16,7 +16,7 @@ export interface TokenRecord {
 export const tokens: TokenRecord[] = [
   {
     "name": "color.white",
-    "cssVar": "--nova-color-white",
+    "cssVar": "--atlas-color-white",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -30,7 +30,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.black",
-    "cssVar": "--nova-color-black",
+    "cssVar": "--atlas-color-black",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -44,7 +44,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.25",
-    "cssVar": "--nova-color-gray-25",
+    "cssVar": "--atlas-color-gray-25",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -58,7 +58,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.50",
-    "cssVar": "--nova-color-gray-50",
+    "cssVar": "--atlas-color-gray-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -72,7 +72,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.100",
-    "cssVar": "--nova-color-gray-100",
+    "cssVar": "--atlas-color-gray-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -86,7 +86,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.200",
-    "cssVar": "--nova-color-gray-200",
+    "cssVar": "--atlas-color-gray-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -100,7 +100,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.300",
-    "cssVar": "--nova-color-gray-300",
+    "cssVar": "--atlas-color-gray-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -114,7 +114,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.400",
-    "cssVar": "--nova-color-gray-400",
+    "cssVar": "--atlas-color-gray-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -128,7 +128,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.450",
-    "cssVar": "--nova-color-gray-450",
+    "cssVar": "--atlas-color-gray-450",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -142,7 +142,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.500",
-    "cssVar": "--nova-color-gray-500",
+    "cssVar": "--atlas-color-gray-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -156,7 +156,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.600",
-    "cssVar": "--nova-color-gray-600",
+    "cssVar": "--atlas-color-gray-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -170,7 +170,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.700",
-    "cssVar": "--nova-color-gray-700",
+    "cssVar": "--atlas-color-gray-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -184,7 +184,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.800",
-    "cssVar": "--nova-color-gray-800",
+    "cssVar": "--atlas-color-gray-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -198,7 +198,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.850",
-    "cssVar": "--nova-color-gray-850",
+    "cssVar": "--atlas-color-gray-850",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -212,7 +212,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.900",
-    "cssVar": "--nova-color-gray-900",
+    "cssVar": "--atlas-color-gray-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -226,7 +226,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.gray.950",
-    "cssVar": "--nova-color-gray-950",
+    "cssVar": "--atlas-color-gray-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -240,7 +240,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.50",
-    "cssVar": "--nova-color-blue-50",
+    "cssVar": "--atlas-color-blue-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -254,7 +254,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.100",
-    "cssVar": "--nova-color-blue-100",
+    "cssVar": "--atlas-color-blue-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -268,7 +268,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.200",
-    "cssVar": "--nova-color-blue-200",
+    "cssVar": "--atlas-color-blue-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -282,7 +282,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.300",
-    "cssVar": "--nova-color-blue-300",
+    "cssVar": "--atlas-color-blue-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -296,7 +296,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.400",
-    "cssVar": "--nova-color-blue-400",
+    "cssVar": "--atlas-color-blue-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -310,7 +310,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.500",
-    "cssVar": "--nova-color-blue-500",
+    "cssVar": "--atlas-color-blue-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -324,7 +324,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.600",
-    "cssVar": "--nova-color-blue-600",
+    "cssVar": "--atlas-color-blue-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -338,7 +338,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.700",
-    "cssVar": "--nova-color-blue-700",
+    "cssVar": "--atlas-color-blue-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -352,7 +352,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.800",
-    "cssVar": "--nova-color-blue-800",
+    "cssVar": "--atlas-color-blue-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -366,7 +366,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.900",
-    "cssVar": "--nova-color-blue-900",
+    "cssVar": "--atlas-color-blue-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -380,7 +380,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.blue.950",
-    "cssVar": "--nova-color-blue-950",
+    "cssVar": "--atlas-color-blue-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -394,7 +394,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.50",
-    "cssVar": "--nova-color-green-50",
+    "cssVar": "--atlas-color-green-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -408,7 +408,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.100",
-    "cssVar": "--nova-color-green-100",
+    "cssVar": "--atlas-color-green-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -422,7 +422,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.200",
-    "cssVar": "--nova-color-green-200",
+    "cssVar": "--atlas-color-green-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -436,7 +436,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.300",
-    "cssVar": "--nova-color-green-300",
+    "cssVar": "--atlas-color-green-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -450,7 +450,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.400",
-    "cssVar": "--nova-color-green-400",
+    "cssVar": "--atlas-color-green-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -464,7 +464,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.500",
-    "cssVar": "--nova-color-green-500",
+    "cssVar": "--atlas-color-green-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -478,7 +478,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.600",
-    "cssVar": "--nova-color-green-600",
+    "cssVar": "--atlas-color-green-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -492,7 +492,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.700",
-    "cssVar": "--nova-color-green-700",
+    "cssVar": "--atlas-color-green-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -506,7 +506,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.800",
-    "cssVar": "--nova-color-green-800",
+    "cssVar": "--atlas-color-green-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -520,7 +520,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.900",
-    "cssVar": "--nova-color-green-900",
+    "cssVar": "--atlas-color-green-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -534,7 +534,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.green.950",
-    "cssVar": "--nova-color-green-950",
+    "cssVar": "--atlas-color-green-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -548,7 +548,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.50",
-    "cssVar": "--nova-color-red-50",
+    "cssVar": "--atlas-color-red-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -562,7 +562,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.100",
-    "cssVar": "--nova-color-red-100",
+    "cssVar": "--atlas-color-red-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -576,7 +576,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.200",
-    "cssVar": "--nova-color-red-200",
+    "cssVar": "--atlas-color-red-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -590,7 +590,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.300",
-    "cssVar": "--nova-color-red-300",
+    "cssVar": "--atlas-color-red-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -604,7 +604,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.400",
-    "cssVar": "--nova-color-red-400",
+    "cssVar": "--atlas-color-red-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -618,7 +618,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.500",
-    "cssVar": "--nova-color-red-500",
+    "cssVar": "--atlas-color-red-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -632,7 +632,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.600",
-    "cssVar": "--nova-color-red-600",
+    "cssVar": "--atlas-color-red-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -646,7 +646,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.700",
-    "cssVar": "--nova-color-red-700",
+    "cssVar": "--atlas-color-red-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -660,7 +660,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.800",
-    "cssVar": "--nova-color-red-800",
+    "cssVar": "--atlas-color-red-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -674,7 +674,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.900",
-    "cssVar": "--nova-color-red-900",
+    "cssVar": "--atlas-color-red-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -688,7 +688,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.red.950",
-    "cssVar": "--nova-color-red-950",
+    "cssVar": "--atlas-color-red-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -702,7 +702,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.50",
-    "cssVar": "--nova-color-amber-50",
+    "cssVar": "--atlas-color-amber-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -716,7 +716,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.100",
-    "cssVar": "--nova-color-amber-100",
+    "cssVar": "--atlas-color-amber-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -730,7 +730,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.200",
-    "cssVar": "--nova-color-amber-200",
+    "cssVar": "--atlas-color-amber-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -744,7 +744,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.300",
-    "cssVar": "--nova-color-amber-300",
+    "cssVar": "--atlas-color-amber-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -758,7 +758,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.400",
-    "cssVar": "--nova-color-amber-400",
+    "cssVar": "--atlas-color-amber-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -772,7 +772,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.500",
-    "cssVar": "--nova-color-amber-500",
+    "cssVar": "--atlas-color-amber-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -786,7 +786,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.600",
-    "cssVar": "--nova-color-amber-600",
+    "cssVar": "--atlas-color-amber-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -800,7 +800,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.700",
-    "cssVar": "--nova-color-amber-700",
+    "cssVar": "--atlas-color-amber-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -814,7 +814,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.800",
-    "cssVar": "--nova-color-amber-800",
+    "cssVar": "--atlas-color-amber-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -828,7 +828,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.900",
-    "cssVar": "--nova-color-amber-900",
+    "cssVar": "--atlas-color-amber-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -842,7 +842,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.amber.950",
-    "cssVar": "--nova-color-amber-950",
+    "cssVar": "--atlas-color-amber-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -856,7 +856,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.50",
-    "cssVar": "--nova-color-cyan-50",
+    "cssVar": "--atlas-color-cyan-50",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -870,7 +870,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.100",
-    "cssVar": "--nova-color-cyan-100",
+    "cssVar": "--atlas-color-cyan-100",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -884,7 +884,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.200",
-    "cssVar": "--nova-color-cyan-200",
+    "cssVar": "--atlas-color-cyan-200",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -898,7 +898,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.300",
-    "cssVar": "--nova-color-cyan-300",
+    "cssVar": "--atlas-color-cyan-300",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -912,7 +912,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.400",
-    "cssVar": "--nova-color-cyan-400",
+    "cssVar": "--atlas-color-cyan-400",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -926,7 +926,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.500",
-    "cssVar": "--nova-color-cyan-500",
+    "cssVar": "--atlas-color-cyan-500",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -940,7 +940,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.600",
-    "cssVar": "--nova-color-cyan-600",
+    "cssVar": "--atlas-color-cyan-600",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -954,7 +954,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.700",
-    "cssVar": "--nova-color-cyan-700",
+    "cssVar": "--atlas-color-cyan-700",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -968,7 +968,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.800",
-    "cssVar": "--nova-color-cyan-800",
+    "cssVar": "--atlas-color-cyan-800",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -982,7 +982,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.900",
-    "cssVar": "--nova-color-cyan-900",
+    "cssVar": "--atlas-color-cyan-900",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -996,7 +996,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.cyan.950",
-    "cssVar": "--nova-color-cyan-950",
+    "cssVar": "--atlas-color-cyan-950",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1010,7 +1010,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.black-8",
-    "cssVar": "--nova-color-alpha-black-8",
+    "cssVar": "--atlas-color-alpha-black-8",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1024,7 +1024,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.black-16",
-    "cssVar": "--nova-color-alpha-black-16",
+    "cssVar": "--atlas-color-alpha-black-16",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1038,7 +1038,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.black-48",
-    "cssVar": "--nova-color-alpha-black-48",
+    "cssVar": "--atlas-color-alpha-black-48",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1052,7 +1052,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.black-64",
-    "cssVar": "--nova-color-alpha-black-64",
+    "cssVar": "--atlas-color-alpha-black-64",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1066,7 +1066,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.white-8",
-    "cssVar": "--nova-color-alpha-white-8",
+    "cssVar": "--atlas-color-alpha-white-8",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1080,7 +1080,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.alpha.white-12",
-    "cssVar": "--nova-color-alpha-white-12",
+    "cssVar": "--atlas-color-alpha-white-12",
     "layer": "primitive",
     "type": "color",
     "description": "",
@@ -1094,7 +1094,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.0",
-    "cssVar": "--nova-spacing-0",
+    "cssVar": "--atlas-spacing-0",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1108,7 +1108,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.2",
-    "cssVar": "--nova-spacing-2",
+    "cssVar": "--atlas-spacing-2",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1122,7 +1122,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.4",
-    "cssVar": "--nova-spacing-4",
+    "cssVar": "--atlas-spacing-4",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1136,7 +1136,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.6",
-    "cssVar": "--nova-spacing-6",
+    "cssVar": "--atlas-spacing-6",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1150,7 +1150,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.8",
-    "cssVar": "--nova-spacing-8",
+    "cssVar": "--atlas-spacing-8",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1164,7 +1164,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.12",
-    "cssVar": "--nova-spacing-12",
+    "cssVar": "--atlas-spacing-12",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1178,7 +1178,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.16",
-    "cssVar": "--nova-spacing-16",
+    "cssVar": "--atlas-spacing-16",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1192,7 +1192,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.20",
-    "cssVar": "--nova-spacing-20",
+    "cssVar": "--atlas-spacing-20",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1206,7 +1206,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.24",
-    "cssVar": "--nova-spacing-24",
+    "cssVar": "--atlas-spacing-24",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1220,7 +1220,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.32",
-    "cssVar": "--nova-spacing-32",
+    "cssVar": "--atlas-spacing-32",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1234,7 +1234,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.40",
-    "cssVar": "--nova-spacing-40",
+    "cssVar": "--atlas-spacing-40",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1248,7 +1248,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.48",
-    "cssVar": "--nova-spacing-48",
+    "cssVar": "--atlas-spacing-48",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1262,7 +1262,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.64",
-    "cssVar": "--nova-spacing-64",
+    "cssVar": "--atlas-spacing-64",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1276,7 +1276,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.80",
-    "cssVar": "--nova-spacing-80",
+    "cssVar": "--atlas-spacing-80",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1290,7 +1290,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "spacing.96",
-    "cssVar": "--nova-spacing-96",
+    "cssVar": "--atlas-spacing-96",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1304,7 +1304,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.12",
-    "cssVar": "--nova-size-12",
+    "cssVar": "--atlas-size-12",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1318,7 +1318,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.14",
-    "cssVar": "--nova-size-14",
+    "cssVar": "--atlas-size-14",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1332,7 +1332,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.16",
-    "cssVar": "--nova-size-16",
+    "cssVar": "--atlas-size-16",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1346,7 +1346,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.18",
-    "cssVar": "--nova-size-18",
+    "cssVar": "--atlas-size-18",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1360,7 +1360,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.20",
-    "cssVar": "--nova-size-20",
+    "cssVar": "--atlas-size-20",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1374,7 +1374,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.24",
-    "cssVar": "--nova-size-24",
+    "cssVar": "--atlas-size-24",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1388,7 +1388,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.28",
-    "cssVar": "--nova-size-28",
+    "cssVar": "--atlas-size-28",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1402,7 +1402,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.32",
-    "cssVar": "--nova-size-32",
+    "cssVar": "--atlas-size-32",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1416,7 +1416,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.36",
-    "cssVar": "--nova-size-36",
+    "cssVar": "--atlas-size-36",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1430,7 +1430,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.40",
-    "cssVar": "--nova-size-40",
+    "cssVar": "--atlas-size-40",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1444,7 +1444,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.44",
-    "cssVar": "--nova-size-44",
+    "cssVar": "--atlas-size-44",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1458,7 +1458,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.48",
-    "cssVar": "--nova-size-48",
+    "cssVar": "--atlas-size-48",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1472,7 +1472,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.56",
-    "cssVar": "--nova-size-56",
+    "cssVar": "--atlas-size-56",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1486,7 +1486,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.64",
-    "cssVar": "--nova-size-64",
+    "cssVar": "--atlas-size-64",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1500,7 +1500,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.240",
-    "cssVar": "--nova-size-240",
+    "cssVar": "--atlas-size-240",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1514,7 +1514,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.280",
-    "cssVar": "--nova-size-280",
+    "cssVar": "--atlas-size-280",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1528,7 +1528,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.320",
-    "cssVar": "--nova-size-320",
+    "cssVar": "--atlas-size-320",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1542,7 +1542,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.400",
-    "cssVar": "--nova-size-400",
+    "cssVar": "--atlas-size-400",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1556,7 +1556,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.480",
-    "cssVar": "--nova-size-480",
+    "cssVar": "--atlas-size-480",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1570,7 +1570,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.560",
-    "cssVar": "--nova-size-560",
+    "cssVar": "--atlas-size-560",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1584,7 +1584,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "size.720",
-    "cssVar": "--nova-size-720",
+    "cssVar": "--atlas-size-720",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1598,7 +1598,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.none",
-    "cssVar": "--nova-radius-none",
+    "cssVar": "--atlas-radius-none",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1612,7 +1612,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.small",
-    "cssVar": "--nova-radius-small",
+    "cssVar": "--atlas-radius-small",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1626,7 +1626,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.medium",
-    "cssVar": "--nova-radius-medium",
+    "cssVar": "--atlas-radius-medium",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1640,7 +1640,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.large",
-    "cssVar": "--nova-radius-large",
+    "cssVar": "--atlas-radius-large",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1654,7 +1654,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.xlarge",
-    "cssVar": "--nova-radius-xlarge",
+    "cssVar": "--atlas-radius-xlarge",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1668,7 +1668,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.2xlarge",
-    "cssVar": "--nova-radius-2xlarge",
+    "cssVar": "--atlas-radius-2xlarge",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1682,7 +1682,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.full",
-    "cssVar": "--nova-radius-full",
+    "cssVar": "--atlas-radius-full",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1696,7 +1696,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border-width.0",
-    "cssVar": "--nova-border-width-0",
+    "cssVar": "--atlas-border-width-0",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1710,7 +1710,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border-width.1",
-    "cssVar": "--nova-border-width-1",
+    "cssVar": "--atlas-border-width-1",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1724,7 +1724,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border-width.2",
-    "cssVar": "--nova-border-width-2",
+    "cssVar": "--atlas-border-width-2",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1738,7 +1738,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border-width.3",
-    "cssVar": "--nova-border-width-3",
+    "cssVar": "--atlas-border-width-3",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1752,7 +1752,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breakpoint.sm",
-    "cssVar": "--nova-breakpoint-sm",
+    "cssVar": "--atlas-breakpoint-sm",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1766,7 +1766,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breakpoint.md",
-    "cssVar": "--nova-breakpoint-md",
+    "cssVar": "--atlas-breakpoint-md",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1780,7 +1780,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breakpoint.lg",
-    "cssVar": "--nova-breakpoint-lg",
+    "cssVar": "--atlas-breakpoint-lg",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1794,7 +1794,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breakpoint.xl",
-    "cssVar": "--nova-breakpoint-xl",
+    "cssVar": "--atlas-breakpoint-xl",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1808,7 +1808,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breakpoint.2xl",
-    "cssVar": "--nova-breakpoint-2xl",
+    "cssVar": "--atlas-breakpoint-2xl",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -1822,7 +1822,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.base",
-    "cssVar": "--nova-z-index-base",
+    "cssVar": "--atlas-z-index-base",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1836,7 +1836,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.raised",
-    "cssVar": "--nova-z-index-raised",
+    "cssVar": "--atlas-z-index-raised",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1850,7 +1850,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.dropdown",
-    "cssVar": "--nova-z-index-dropdown",
+    "cssVar": "--atlas-z-index-dropdown",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1864,7 +1864,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.sticky",
-    "cssVar": "--nova-z-index-sticky",
+    "cssVar": "--atlas-z-index-sticky",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1878,7 +1878,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.overlay",
-    "cssVar": "--nova-z-index-overlay",
+    "cssVar": "--atlas-z-index-overlay",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1892,7 +1892,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.modal",
-    "cssVar": "--nova-z-index-modal",
+    "cssVar": "--atlas-z-index-modal",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1906,7 +1906,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.toast",
-    "cssVar": "--nova-z-index-toast",
+    "cssVar": "--atlas-z-index-toast",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1920,7 +1920,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "z-index.tooltip",
-    "cssVar": "--nova-z-index-tooltip",
+    "cssVar": "--atlas-z-index-tooltip",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1934,7 +1934,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "opacity.disabled",
-    "cssVar": "--nova-opacity-disabled",
+    "cssVar": "--atlas-opacity-disabled",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1948,7 +1948,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "opacity.muted",
-    "cssVar": "--nova-opacity-muted",
+    "cssVar": "--atlas-opacity-muted",
     "layer": "primitive",
     "type": "number",
     "description": "",
@@ -1962,7 +1962,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.0",
-    "cssVar": "--nova-duration-0",
+    "cssVar": "--atlas-duration-0",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -1976,7 +1976,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.100",
-    "cssVar": "--nova-duration-100",
+    "cssVar": "--atlas-duration-100",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -1990,7 +1990,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.150",
-    "cssVar": "--nova-duration-150",
+    "cssVar": "--atlas-duration-150",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2004,7 +2004,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.200",
-    "cssVar": "--nova-duration-200",
+    "cssVar": "--atlas-duration-200",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2018,7 +2018,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.300",
-    "cssVar": "--nova-duration-300",
+    "cssVar": "--atlas-duration-300",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2032,7 +2032,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.400",
-    "cssVar": "--nova-duration-400",
+    "cssVar": "--atlas-duration-400",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2046,7 +2046,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.800",
-    "cssVar": "--nova-duration-800",
+    "cssVar": "--atlas-duration-800",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2060,7 +2060,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "duration.1600",
-    "cssVar": "--nova-duration-1600",
+    "cssVar": "--atlas-duration-1600",
     "layer": "primitive",
     "type": "duration",
     "description": "",
@@ -2074,7 +2074,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "easing.standard",
-    "cssVar": "--nova-easing-standard",
+    "cssVar": "--atlas-easing-standard",
     "layer": "primitive",
     "type": "cubicBezier",
     "description": "",
@@ -2088,7 +2088,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "easing.decelerate",
-    "cssVar": "--nova-easing-decelerate",
+    "cssVar": "--atlas-easing-decelerate",
     "layer": "primitive",
     "type": "cubicBezier",
     "description": "",
@@ -2102,7 +2102,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "easing.accelerate",
-    "cssVar": "--nova-easing-accelerate",
+    "cssVar": "--atlas-easing-accelerate",
     "layer": "primitive",
     "type": "cubicBezier",
     "description": "",
@@ -2116,7 +2116,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "easing.linear",
-    "cssVar": "--nova-easing-linear",
+    "cssVar": "--atlas-easing-linear",
     "layer": "primitive",
     "type": "cubicBezier",
     "description": "",
@@ -2130,7 +2130,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.family.sans",
-    "cssVar": "--nova-font-family-sans",
+    "cssVar": "--atlas-font-family-sans",
     "layer": "primitive",
     "type": "fontFamily",
     "description": "",
@@ -2144,7 +2144,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.family.mono",
-    "cssVar": "--nova-font-family-mono",
+    "cssVar": "--atlas-font-family-mono",
     "layer": "primitive",
     "type": "fontFamily",
     "description": "",
@@ -2158,7 +2158,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.12",
-    "cssVar": "--nova-font-size-12",
+    "cssVar": "--atlas-font-size-12",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2172,7 +2172,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.14",
-    "cssVar": "--nova-font-size-14",
+    "cssVar": "--atlas-font-size-14",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2186,7 +2186,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.16",
-    "cssVar": "--nova-font-size-16",
+    "cssVar": "--atlas-font-size-16",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2200,7 +2200,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.18",
-    "cssVar": "--nova-font-size-18",
+    "cssVar": "--atlas-font-size-18",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2214,7 +2214,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.20",
-    "cssVar": "--nova-font-size-20",
+    "cssVar": "--atlas-font-size-20",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2228,7 +2228,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.24",
-    "cssVar": "--nova-font-size-24",
+    "cssVar": "--atlas-font-size-24",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2242,7 +2242,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.30",
-    "cssVar": "--nova-font-size-30",
+    "cssVar": "--atlas-font-size-30",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2256,7 +2256,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.36",
-    "cssVar": "--nova-font-size-36",
+    "cssVar": "--atlas-font-size-36",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2270,7 +2270,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.size.48",
-    "cssVar": "--nova-font-size-48",
+    "cssVar": "--atlas-font-size-48",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2284,7 +2284,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.16",
-    "cssVar": "--nova-font-line-height-16",
+    "cssVar": "--atlas-font-line-height-16",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2298,7 +2298,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.20",
-    "cssVar": "--nova-font-line-height-20",
+    "cssVar": "--atlas-font-line-height-20",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2312,7 +2312,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.24",
-    "cssVar": "--nova-font-line-height-24",
+    "cssVar": "--atlas-font-line-height-24",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2326,7 +2326,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.28",
-    "cssVar": "--nova-font-line-height-28",
+    "cssVar": "--atlas-font-line-height-28",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2340,7 +2340,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.32",
-    "cssVar": "--nova-font-line-height-32",
+    "cssVar": "--atlas-font-line-height-32",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2354,7 +2354,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.38",
-    "cssVar": "--nova-font-line-height-38",
+    "cssVar": "--atlas-font-line-height-38",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2368,7 +2368,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.44",
-    "cssVar": "--nova-font-line-height-44",
+    "cssVar": "--atlas-font-line-height-44",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2382,7 +2382,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.line-height.56",
-    "cssVar": "--nova-font-line-height-56",
+    "cssVar": "--atlas-font-line-height-56",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2396,7 +2396,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.weight.regular",
-    "cssVar": "--nova-font-weight-regular",
+    "cssVar": "--atlas-font-weight-regular",
     "layer": "primitive",
     "type": "fontWeight",
     "description": "",
@@ -2410,7 +2410,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.weight.medium",
-    "cssVar": "--nova-font-weight-medium",
+    "cssVar": "--atlas-font-weight-medium",
     "layer": "primitive",
     "type": "fontWeight",
     "description": "",
@@ -2424,7 +2424,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.weight.semibold",
-    "cssVar": "--nova-font-weight-semibold",
+    "cssVar": "--atlas-font-weight-semibold",
     "layer": "primitive",
     "type": "fontWeight",
     "description": "",
@@ -2438,7 +2438,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.weight.bold",
-    "cssVar": "--nova-font-weight-bold",
+    "cssVar": "--atlas-font-weight-bold",
     "layer": "primitive",
     "type": "fontWeight",
     "description": "",
@@ -2452,7 +2452,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.letter-spacing.tight",
-    "cssVar": "--nova-font-letter-spacing-tight",
+    "cssVar": "--atlas-font-letter-spacing-tight",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2466,7 +2466,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.letter-spacing.normal",
-    "cssVar": "--nova-font-letter-spacing-normal",
+    "cssVar": "--atlas-font-letter-spacing-normal",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2480,7 +2480,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.letter-spacing.wide",
-    "cssVar": "--nova-font-letter-spacing-wide",
+    "cssVar": "--atlas-font-letter-spacing-wide",
     "layer": "primitive",
     "type": "dimension",
     "description": "",
@@ -2494,7 +2494,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.xs",
-    "cssVar": "--nova-space-inset-xs",
+    "cssVar": "--atlas-space-inset-xs",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2510,7 +2510,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.sm",
-    "cssVar": "--nova-space-inset-sm",
+    "cssVar": "--atlas-space-inset-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2526,7 +2526,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.md",
-    "cssVar": "--nova-space-inset-md",
+    "cssVar": "--atlas-space-inset-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2542,7 +2542,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.lg",
-    "cssVar": "--nova-space-inset-lg",
+    "cssVar": "--atlas-space-inset-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2558,7 +2558,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.xl",
-    "cssVar": "--nova-space-inset-xl",
+    "cssVar": "--atlas-space-inset-xl",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2574,7 +2574,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inset.2xl",
-    "cssVar": "--nova-space-inset-2xl",
+    "cssVar": "--atlas-space-inset-2xl",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2590,7 +2590,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.2xs",
-    "cssVar": "--nova-space-stack-2xs",
+    "cssVar": "--atlas-space-stack-2xs",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2606,7 +2606,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.xs",
-    "cssVar": "--nova-space-stack-xs",
+    "cssVar": "--atlas-space-stack-xs",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2622,7 +2622,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.sm",
-    "cssVar": "--nova-space-stack-sm",
+    "cssVar": "--atlas-space-stack-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2638,7 +2638,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.md",
-    "cssVar": "--nova-space-stack-md",
+    "cssVar": "--atlas-space-stack-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2654,7 +2654,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.lg",
-    "cssVar": "--nova-space-stack-lg",
+    "cssVar": "--atlas-space-stack-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2670,7 +2670,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.xl",
-    "cssVar": "--nova-space-stack-xl",
+    "cssVar": "--atlas-space-stack-xl",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2686,7 +2686,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.stack.2xl",
-    "cssVar": "--nova-space-stack-2xl",
+    "cssVar": "--atlas-space-stack-2xl",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2702,7 +2702,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.2xs",
-    "cssVar": "--nova-space-inline-2xs",
+    "cssVar": "--atlas-space-inline-2xs",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2718,7 +2718,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.xs",
-    "cssVar": "--nova-space-inline-xs",
+    "cssVar": "--atlas-space-inline-xs",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2734,7 +2734,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.sm",
-    "cssVar": "--nova-space-inline-sm",
+    "cssVar": "--atlas-space-inline-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2750,7 +2750,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.md",
-    "cssVar": "--nova-space-inline-md",
+    "cssVar": "--atlas-space-inline-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2766,7 +2766,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.lg",
-    "cssVar": "--nova-space-inline-lg",
+    "cssVar": "--atlas-space-inline-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2782,7 +2782,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "space.inline.xl",
-    "cssVar": "--nova-space-inline-xl",
+    "cssVar": "--atlas-space-inline-xl",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2798,7 +2798,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.control",
-    "cssVar": "--nova-radius-control",
+    "cssVar": "--atlas-radius-control",
     "layer": "semantic",
     "type": "dimension",
     "description": "Buttons, inputs, selects, small interactive controls.",
@@ -2814,7 +2814,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.container",
-    "cssVar": "--nova-radius-container",
+    "cssVar": "--atlas-radius-container",
     "layer": "semantic",
     "type": "dimension",
     "description": "Cards, panels, alerts, tables.",
@@ -2830,7 +2830,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.overlay",
-    "cssVar": "--nova-radius-overlay",
+    "cssVar": "--atlas-radius-overlay",
     "layer": "semantic",
     "type": "dimension",
     "description": "Dialogs, drawers, menus, toasts.",
@@ -2846,7 +2846,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.indicator",
-    "cssVar": "--nova-radius-indicator",
+    "cssVar": "--atlas-radius-indicator",
     "layer": "semantic",
     "type": "dimension",
     "description": "Checkboxes, tags, small indicators.",
@@ -2862,7 +2862,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radius.pill",
-    "cssVar": "--nova-radius-pill",
+    "cssVar": "--atlas-radius-pill",
     "layer": "semantic",
     "type": "dimension",
     "description": "Badges, switches, avatars.",
@@ -2878,7 +2878,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.height.sm",
-    "cssVar": "--nova-control-height-sm",
+    "cssVar": "--atlas-control-height-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "Dense tables and toolbars. Still exceeds the WCAG 2.2 24px minimum target.",
@@ -2894,7 +2894,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.height.md",
-    "cssVar": "--nova-control-height-md",
+    "cssVar": "--atlas-control-height-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "Default for forms and actions.",
@@ -2910,7 +2910,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.height.lg",
-    "cssVar": "--nova-control-height-lg",
+    "cssVar": "--atlas-control-height-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "Marketing surfaces and touch-first contexts.",
@@ -2926,7 +2926,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.icon.sm",
-    "cssVar": "--nova-control-icon-sm",
+    "cssVar": "--atlas-control-icon-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2942,7 +2942,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.icon.md",
-    "cssVar": "--nova-control-icon-md",
+    "cssVar": "--atlas-control-icon-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2958,7 +2958,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "control.icon.lg",
-    "cssVar": "--nova-control-icon-lg",
+    "cssVar": "--atlas-control-icon-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2974,7 +2974,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border.width.default",
-    "cssVar": "--nova-border-width-default",
+    "cssVar": "--atlas-border-width-default",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -2990,7 +2990,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "border.width.strong",
-    "cssVar": "--nova-border-width-strong",
+    "cssVar": "--atlas-border-width-strong",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3006,7 +3006,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "focus.ring.width",
-    "cssVar": "--nova-focus-ring-width",
+    "cssVar": "--atlas-focus-ring-width",
     "layer": "semantic",
     "type": "dimension",
     "description": "Focus indicator thickness (WCAG 2.4.13 recommends >= 2px).",
@@ -3022,7 +3022,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "focus.ring.offset",
-    "cssVar": "--nova-focus-ring-offset",
+    "cssVar": "--atlas-focus-ring-offset",
     "layer": "semantic",
     "type": "dimension",
     "description": "Gap between control and focus ring so the ring contrasts against both.",
@@ -3038,7 +3038,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.duration.instant",
-    "cssVar": "--nova-motion-duration-instant",
+    "cssVar": "--atlas-motion-duration-instant",
     "layer": "semantic",
     "type": "duration",
     "description": "",
@@ -3054,7 +3054,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.duration.fast",
-    "cssVar": "--nova-motion-duration-fast",
+    "cssVar": "--atlas-motion-duration-fast",
     "layer": "semantic",
     "type": "duration",
     "description": "Hover and colour changes.",
@@ -3070,7 +3070,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.duration.moderate",
-    "cssVar": "--nova-motion-duration-moderate",
+    "cssVar": "--atlas-motion-duration-moderate",
     "layer": "semantic",
     "type": "duration",
     "description": "Small components entering: menus, tooltips.",
@@ -3086,7 +3086,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.duration.slow",
-    "cssVar": "--nova-motion-duration-slow",
+    "cssVar": "--atlas-motion-duration-slow",
     "layer": "semantic",
     "type": "duration",
     "description": "Large surfaces entering: dialogs, drawers.",
@@ -3102,7 +3102,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.duration.loop",
-    "cssVar": "--nova-motion-duration-loop",
+    "cssVar": "--atlas-motion-duration-loop",
     "layer": "semantic",
     "type": "duration",
     "description": "One cycle of a looping indicator (spinner, skeleton shimmer). Slowed, not removed, under reduced motion.",
@@ -3118,7 +3118,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.easing.standard",
-    "cssVar": "--nova-motion-easing-standard",
+    "cssVar": "--atlas-motion-easing-standard",
     "layer": "semantic",
     "type": "cubicBezier",
     "description": "Elements that change state in place.",
@@ -3134,7 +3134,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.easing.enter",
-    "cssVar": "--nova-motion-easing-enter",
+    "cssVar": "--atlas-motion-easing-enter",
     "layer": "semantic",
     "type": "cubicBezier",
     "description": "Elements entering the screen.",
@@ -3150,7 +3150,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "motion.easing.exit",
-    "cssVar": "--nova-motion-easing-exit",
+    "cssVar": "--atlas-motion-easing-exit",
     "layer": "semantic",
     "type": "cubicBezier",
     "description": "Elements leaving the screen.",
@@ -3166,7 +3166,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.role.body",
-    "cssVar": "--nova-font-role-body",
+    "cssVar": "--atlas-font-role-body",
     "layer": "semantic",
     "type": "fontFamily",
     "description": "",
@@ -3182,7 +3182,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "font.role.code",
-    "cssVar": "--nova-font-role-code",
+    "cssVar": "--atlas-font-role-code",
     "layer": "semantic",
     "type": "fontFamily",
     "description": "",
@@ -3198,7 +3198,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-lg.font-size",
-    "cssVar": "--nova-typography-heading-lg-font-size",
+    "cssVar": "--atlas-typography-heading-lg-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3214,7 +3214,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-lg.line-height",
-    "cssVar": "--nova-typography-heading-lg-line-height",
+    "cssVar": "--atlas-typography-heading-lg-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3230,7 +3230,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-lg.font-weight",
-    "cssVar": "--nova-typography-heading-lg-font-weight",
+    "cssVar": "--atlas-typography-heading-lg-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3246,7 +3246,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-lg.letter-spacing",
-    "cssVar": "--nova-typography-heading-lg-letter-spacing",
+    "cssVar": "--atlas-typography-heading-lg-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3262,7 +3262,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-md.font-size",
-    "cssVar": "--nova-typography-heading-md-font-size",
+    "cssVar": "--atlas-typography-heading-md-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3278,7 +3278,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-md.line-height",
-    "cssVar": "--nova-typography-heading-md-line-height",
+    "cssVar": "--atlas-typography-heading-md-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3294,7 +3294,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-md.font-weight",
-    "cssVar": "--nova-typography-heading-md-font-weight",
+    "cssVar": "--atlas-typography-heading-md-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3310,7 +3310,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-md.letter-spacing",
-    "cssVar": "--nova-typography-heading-md-letter-spacing",
+    "cssVar": "--atlas-typography-heading-md-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3326,7 +3326,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-sm.font-size",
-    "cssVar": "--nova-typography-heading-sm-font-size",
+    "cssVar": "--atlas-typography-heading-sm-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3342,7 +3342,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-sm.line-height",
-    "cssVar": "--nova-typography-heading-sm-line-height",
+    "cssVar": "--atlas-typography-heading-sm-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3358,7 +3358,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-sm.font-weight",
-    "cssVar": "--nova-typography-heading-sm-font-weight",
+    "cssVar": "--atlas-typography-heading-sm-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3374,7 +3374,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-sm.letter-spacing",
-    "cssVar": "--nova-typography-heading-sm-letter-spacing",
+    "cssVar": "--atlas-typography-heading-sm-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3390,7 +3390,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-lg.font-size",
-    "cssVar": "--nova-typography-body-lg-font-size",
+    "cssVar": "--atlas-typography-body-lg-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3406,7 +3406,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-lg.line-height",
-    "cssVar": "--nova-typography-body-lg-line-height",
+    "cssVar": "--atlas-typography-body-lg-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3422,7 +3422,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-lg.font-weight",
-    "cssVar": "--nova-typography-body-lg-font-weight",
+    "cssVar": "--atlas-typography-body-lg-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3438,7 +3438,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-md.font-size",
-    "cssVar": "--nova-typography-body-md-font-size",
+    "cssVar": "--atlas-typography-body-md-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3454,7 +3454,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-md.line-height",
-    "cssVar": "--nova-typography-body-md-line-height",
+    "cssVar": "--atlas-typography-body-md-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3470,7 +3470,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-md.font-weight",
-    "cssVar": "--nova-typography-body-md-font-weight",
+    "cssVar": "--atlas-typography-body-md-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3486,7 +3486,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-sm.font-size",
-    "cssVar": "--nova-typography-body-sm-font-size",
+    "cssVar": "--atlas-typography-body-sm-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3502,7 +3502,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-sm.line-height",
-    "cssVar": "--nova-typography-body-sm-line-height",
+    "cssVar": "--atlas-typography-body-sm-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3518,7 +3518,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.body-sm.font-weight",
-    "cssVar": "--nova-typography-body-sm-font-weight",
+    "cssVar": "--atlas-typography-body-sm-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3534,7 +3534,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-md.font-size",
-    "cssVar": "--nova-typography-label-md-font-size",
+    "cssVar": "--atlas-typography-label-md-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3550,7 +3550,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-md.line-height",
-    "cssVar": "--nova-typography-label-md-line-height",
+    "cssVar": "--atlas-typography-label-md-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3566,7 +3566,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-md.font-weight",
-    "cssVar": "--nova-typography-label-md-font-weight",
+    "cssVar": "--atlas-typography-label-md-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3582,7 +3582,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-sm.font-size",
-    "cssVar": "--nova-typography-label-sm-font-size",
+    "cssVar": "--atlas-typography-label-sm-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3598,7 +3598,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-sm.line-height",
-    "cssVar": "--nova-typography-label-sm-line-height",
+    "cssVar": "--atlas-typography-label-sm-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3614,7 +3614,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.label-sm.font-weight",
-    "cssVar": "--nova-typography-label-sm-font-weight",
+    "cssVar": "--atlas-typography-label-sm-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3630,7 +3630,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.overline.font-size",
-    "cssVar": "--nova-typography-overline-font-size",
+    "cssVar": "--atlas-typography-overline-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3646,7 +3646,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.overline.line-height",
-    "cssVar": "--nova-typography-overline-line-height",
+    "cssVar": "--atlas-typography-overline-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3662,7 +3662,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.overline.font-weight",
-    "cssVar": "--nova-typography-overline-font-weight",
+    "cssVar": "--atlas-typography-overline-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3678,7 +3678,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.overline.letter-spacing",
-    "cssVar": "--nova-typography-overline-letter-spacing",
+    "cssVar": "--atlas-typography-overline-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3694,7 +3694,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.code.font-size",
-    "cssVar": "--nova-typography-code-font-size",
+    "cssVar": "--atlas-typography-code-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3710,7 +3710,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.code.line-height",
-    "cssVar": "--nova-typography-code-line-height",
+    "cssVar": "--atlas-typography-code-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3726,7 +3726,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.code.font-weight",
-    "cssVar": "--nova-typography-code-font-weight",
+    "cssVar": "--atlas-typography-code-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -3742,7 +3742,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.dropdown",
-    "cssVar": "--nova-layer-dropdown",
+    "cssVar": "--atlas-layer-dropdown",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3758,7 +3758,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.sticky",
-    "cssVar": "--nova-layer-sticky",
+    "cssVar": "--atlas-layer-sticky",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3774,7 +3774,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.overlay",
-    "cssVar": "--nova-layer-overlay",
+    "cssVar": "--atlas-layer-overlay",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3790,7 +3790,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.modal",
-    "cssVar": "--nova-layer-modal",
+    "cssVar": "--atlas-layer-modal",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3806,7 +3806,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.toast",
-    "cssVar": "--nova-layer-toast",
+    "cssVar": "--atlas-layer-toast",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3822,7 +3822,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layer.tooltip",
-    "cssVar": "--nova-layer-tooltip",
+    "cssVar": "--atlas-layer-tooltip",
     "layer": "semantic",
     "type": "number",
     "description": "",
@@ -3838,7 +3838,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "opacity.disabled-content",
-    "cssVar": "--nova-opacity-disabled-content",
+    "cssVar": "--atlas-opacity-disabled-content",
     "layer": "semantic",
     "type": "number",
     "description": "Opacity applied to disabled non-text content such as images.",
@@ -3854,7 +3854,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.tooltip",
-    "cssVar": "--nova-width-tooltip",
+    "cssVar": "--atlas-width-tooltip",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3870,7 +3870,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.menu",
-    "cssVar": "--nova-width-menu",
+    "cssVar": "--atlas-width-menu",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3886,7 +3886,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.sidebar",
-    "cssVar": "--nova-width-sidebar",
+    "cssVar": "--atlas-width-sidebar",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3902,7 +3902,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.sidebar-collapsed",
-    "cssVar": "--nova-width-sidebar-collapsed",
+    "cssVar": "--atlas-width-sidebar-collapsed",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3918,7 +3918,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.overlay-sm",
-    "cssVar": "--nova-width-overlay-sm",
+    "cssVar": "--atlas-width-overlay-sm",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3934,7 +3934,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.overlay-md",
-    "cssVar": "--nova-width-overlay-md",
+    "cssVar": "--atlas-width-overlay-md",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3950,7 +3950,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.overlay-lg",
-    "cssVar": "--nova-width-overlay-lg",
+    "cssVar": "--atlas-width-overlay-lg",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3966,7 +3966,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "width.toast",
-    "cssVar": "--nova-width-toast",
+    "cssVar": "--atlas-width-toast",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -3982,7 +3982,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "indicator.size",
-    "cssVar": "--nova-indicator-size",
+    "cssVar": "--atlas-indicator-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "Checkbox and radio box size.",
@@ -3998,7 +3998,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "indicator.track",
-    "cssVar": "--nova-indicator-track",
+    "cssVar": "--atlas-indicator-track",
     "layer": "semantic",
     "type": "dimension",
     "description": "Progress and slider track thickness.",
@@ -4014,7 +4014,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "indicator.switch-width",
-    "cssVar": "--nova-indicator-switch-width",
+    "cssVar": "--atlas-indicator-switch-width",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4030,7 +4030,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "indicator.switch-height",
-    "cssVar": "--nova-indicator-switch-height",
+    "cssVar": "--atlas-indicator-switch-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4046,7 +4046,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layout-size.header-height",
-    "cssVar": "--nova-layout-size-header-height",
+    "cssVar": "--atlas-layout-size-header-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4062,7 +4062,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layout.page-margin",
-    "cssVar": "--nova-layout-page-margin",
+    "cssVar": "--atlas-layout-page-margin",
     "layer": "semantic",
     "type": "dimension",
     "description": "Horizontal page padding.",
@@ -4083,7 +4083,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layout.gutter",
-    "cssVar": "--nova-layout-gutter",
+    "cssVar": "--atlas-layout-gutter",
     "layer": "semantic",
     "type": "dimension",
     "description": "Gap between grid columns.",
@@ -4104,7 +4104,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layout.section-gap",
-    "cssVar": "--nova-layout-section-gap",
+    "cssVar": "--atlas-layout-section-gap",
     "layer": "semantic",
     "type": "dimension",
     "description": "Vertical gap between page sections.",
@@ -4125,7 +4125,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "layout.columns",
-    "cssVar": "--nova-layout-columns",
+    "cssVar": "--atlas-layout-columns",
     "layer": "semantic",
     "type": "number",
     "description": "Grid column count.",
@@ -4144,7 +4144,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.display.font-size",
-    "cssVar": "--nova-typography-display-font-size",
+    "cssVar": "--atlas-typography-display-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4165,7 +4165,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.display.line-height",
-    "cssVar": "--nova-typography-display-line-height",
+    "cssVar": "--atlas-typography-display-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4186,7 +4186,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.display.font-weight",
-    "cssVar": "--nova-typography-display-font-weight",
+    "cssVar": "--atlas-typography-display-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -4202,7 +4202,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.display.letter-spacing",
-    "cssVar": "--nova-typography-display-letter-spacing",
+    "cssVar": "--atlas-typography-display-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4218,7 +4218,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-xl.font-size",
-    "cssVar": "--nova-typography-heading-xl-font-size",
+    "cssVar": "--atlas-typography-heading-xl-font-size",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4239,7 +4239,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-xl.line-height",
-    "cssVar": "--nova-typography-heading-xl-line-height",
+    "cssVar": "--atlas-typography-heading-xl-line-height",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4260,7 +4260,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-xl.font-weight",
-    "cssVar": "--nova-typography-heading-xl-font-weight",
+    "cssVar": "--atlas-typography-heading-xl-font-weight",
     "layer": "semantic",
     "type": "fontWeight",
     "description": "",
@@ -4276,7 +4276,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "typography.heading-xl.letter-spacing",
-    "cssVar": "--nova-typography-heading-xl-letter-spacing",
+    "cssVar": "--atlas-typography-heading-xl-letter-spacing",
     "layer": "semantic",
     "type": "dimension",
     "description": "",
@@ -4292,7 +4292,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.primary",
-    "cssVar": "--nova-color-background-primary",
+    "cssVar": "--atlas-color-background-primary",
     "layer": "semantic",
     "type": "color",
     "description": "Default surface for content: cards, tables, inputs.",
@@ -4309,7 +4309,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.secondary",
-    "cssVar": "--nova-color-background-secondary",
+    "cssVar": "--atlas-color-background-secondary",
     "layer": "semantic",
     "type": "color",
     "description": "Application canvas behind primary surfaces.",
@@ -4326,7 +4326,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.tertiary",
-    "cssVar": "--nova-color-background-tertiary",
+    "cssVar": "--atlas-color-background-tertiary",
     "layer": "semantic",
     "type": "color",
     "description": "Wells, code blocks and subtle grouping.",
@@ -4343,7 +4343,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.elevated",
-    "cssVar": "--nova-color-background-elevated",
+    "cssVar": "--atlas-color-background-elevated",
     "layer": "semantic",
     "type": "color",
     "description": "Floating surfaces: menus, popovers, dialogs.",
@@ -4360,7 +4360,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.inverse",
-    "cssVar": "--nova-color-background-inverse",
+    "cssVar": "--atlas-color-background-inverse",
     "layer": "semantic",
     "type": "color",
     "description": "High-emphasis inverse surfaces: tooltips, toasts.",
@@ -4377,7 +4377,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.overlay",
-    "cssVar": "--nova-color-background-overlay",
+    "cssVar": "--atlas-color-background-overlay",
     "layer": "semantic",
     "type": "color",
     "description": "Scrim behind modal surfaces.",
@@ -4394,7 +4394,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.hover",
-    "cssVar": "--nova-color-background-hover",
+    "cssVar": "--atlas-color-background-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Hover fill for rows and list items.",
@@ -4411,7 +4411,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.pressed",
-    "cssVar": "--nova-color-background-pressed",
+    "cssVar": "--atlas-color-background-pressed",
     "layer": "semantic",
     "type": "color",
     "description": "Pressed fill for rows and list items.",
@@ -4428,7 +4428,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.selected",
-    "cssVar": "--nova-color-background-selected",
+    "cssVar": "--atlas-color-background-selected",
     "layer": "semantic",
     "type": "color",
     "description": "Selected row, item or option.",
@@ -4445,7 +4445,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.background.disabled",
-    "cssVar": "--nova-color-background-disabled",
+    "cssVar": "--atlas-color-background-disabled",
     "layer": "semantic",
     "type": "color",
     "description": "Fill for disabled controls.",
@@ -4462,7 +4462,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.primary",
-    "cssVar": "--nova-color-text-primary",
+    "cssVar": "--atlas-color-text-primary",
     "layer": "semantic",
     "type": "color",
     "description": "Body copy and headings.",
@@ -4479,7 +4479,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.secondary",
-    "cssVar": "--nova-color-text-secondary",
+    "cssVar": "--atlas-color-text-secondary",
     "layer": "semantic",
     "type": "color",
     "description": "Supporting text, helper text, metadata.",
@@ -4496,7 +4496,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.tertiary",
-    "cssVar": "--nova-color-text-tertiary",
+    "cssVar": "--atlas-color-text-tertiary",
     "layer": "semantic",
     "type": "color",
     "description": "Placeholders and low-emphasis labels.",
@@ -4513,7 +4513,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.disabled",
-    "cssVar": "--nova-color-text-disabled",
+    "cssVar": "--atlas-color-text-disabled",
     "layer": "semantic",
     "type": "color",
     "description": "Text in disabled controls (exempt from contrast minimums).",
@@ -4530,7 +4530,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.inverse",
-    "cssVar": "--nova-color-text-inverse",
+    "cssVar": "--atlas-color-text-inverse",
     "layer": "semantic",
     "type": "color",
     "description": "Text on inverse backgrounds.",
@@ -4547,7 +4547,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.on-action",
-    "cssVar": "--nova-color-text-on-action",
+    "cssVar": "--atlas-color-text-on-action",
     "layer": "semantic",
     "type": "color",
     "description": "Text on solid primary and destructive actions.",
@@ -4564,7 +4564,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.link",
-    "cssVar": "--nova-color-text-link",
+    "cssVar": "--atlas-color-text-link",
     "layer": "semantic",
     "type": "color",
     "description": "Inline links.",
@@ -4581,7 +4581,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.link-hover",
-    "cssVar": "--nova-color-text-link-hover",
+    "cssVar": "--atlas-color-text-link-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Inline links on hover.",
@@ -4598,7 +4598,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.text.selected",
-    "cssVar": "--nova-color-text-selected",
+    "cssVar": "--atlas-color-text-selected",
     "layer": "semantic",
     "type": "color",
     "description": "Text in selected navigation items.",
@@ -4615,7 +4615,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.icon.primary",
-    "cssVar": "--nova-color-icon-primary",
+    "cssVar": "--atlas-color-icon-primary",
     "layer": "semantic",
     "type": "color",
     "description": "Default icon colour.",
@@ -4632,7 +4632,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.icon.secondary",
-    "cssVar": "--nova-color-icon-secondary",
+    "cssVar": "--atlas-color-icon-secondary",
     "layer": "semantic",
     "type": "color",
     "description": "De-emphasised icons.",
@@ -4649,7 +4649,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.icon.disabled",
-    "cssVar": "--nova-color-icon-disabled",
+    "cssVar": "--atlas-color-icon-disabled",
     "layer": "semantic",
     "type": "color",
     "description": "Icons in disabled controls.",
@@ -4666,7 +4666,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.icon.inverse",
-    "cssVar": "--nova-color-icon-inverse",
+    "cssVar": "--atlas-color-icon-inverse",
     "layer": "semantic",
     "type": "color",
     "description": "Icons on inverse backgrounds.",
@@ -4683,7 +4683,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.default",
-    "cssVar": "--nova-color-border-default",
+    "cssVar": "--atlas-color-border-default",
     "layer": "semantic",
     "type": "color",
     "description": "Decorative dividers and container outlines.",
@@ -4700,7 +4700,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.subtle",
-    "cssVar": "--nova-color-border-subtle",
+    "cssVar": "--atlas-color-border-subtle",
     "layer": "semantic",
     "type": "color",
     "description": "Low-emphasis separators inside containers.",
@@ -4717,7 +4717,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.strong",
-    "cssVar": "--nova-color-border-strong",
+    "cssVar": "--atlas-color-border-strong",
     "layer": "semantic",
     "type": "color",
     "description": "Boundaries of interactive controls. Meets 3:1 against background.primary.",
@@ -4734,7 +4734,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.hover",
-    "cssVar": "--nova-color-border-hover",
+    "cssVar": "--atlas-color-border-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Control boundary on hover.",
@@ -4751,7 +4751,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.focus",
-    "cssVar": "--nova-color-border-focus",
+    "cssVar": "--atlas-color-border-focus",
     "layer": "semantic",
     "type": "color",
     "description": "Focus indicator. Meets 3:1 against all backgrounds.",
@@ -4768,7 +4768,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.selected",
-    "cssVar": "--nova-color-border-selected",
+    "cssVar": "--atlas-color-border-selected",
     "layer": "semantic",
     "type": "color",
     "description": "Selected control boundary.",
@@ -4785,7 +4785,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.disabled",
-    "cssVar": "--nova-color-border-disabled",
+    "cssVar": "--atlas-color-border-disabled",
     "layer": "semantic",
     "type": "color",
     "description": "Disabled control boundary.",
@@ -4802,7 +4802,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.border.error",
-    "cssVar": "--nova-color-border-error",
+    "cssVar": "--atlas-color-border-error",
     "layer": "semantic",
     "type": "color",
     "description": "Invalid control boundary.",
@@ -4819,7 +4819,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.primary.default",
-    "cssVar": "--nova-color-action-primary-default",
+    "cssVar": "--atlas-color-action-primary-default",
     "layer": "semantic",
     "type": "color",
     "description": "Primary action fill.",
@@ -4836,7 +4836,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.primary.hover",
-    "cssVar": "--nova-color-action-primary-hover",
+    "cssVar": "--atlas-color-action-primary-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Primary action fill on hover.",
@@ -4853,7 +4853,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.primary.active",
-    "cssVar": "--nova-color-action-primary-active",
+    "cssVar": "--atlas-color-action-primary-active",
     "layer": "semantic",
     "type": "color",
     "description": "Primary action fill when pressed.",
@@ -4870,7 +4870,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.secondary.default",
-    "cssVar": "--nova-color-action-secondary-default",
+    "cssVar": "--atlas-color-action-secondary-default",
     "layer": "semantic",
     "type": "color",
     "description": "Secondary (tinted) action fill.",
@@ -4887,7 +4887,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.secondary.hover",
-    "cssVar": "--nova-color-action-secondary-hover",
+    "cssVar": "--atlas-color-action-secondary-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Secondary action fill on hover.",
@@ -4904,7 +4904,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.secondary.active",
-    "cssVar": "--nova-color-action-secondary-active",
+    "cssVar": "--atlas-color-action-secondary-active",
     "layer": "semantic",
     "type": "color",
     "description": "Secondary action fill when pressed.",
@@ -4921,7 +4921,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.secondary.text",
-    "cssVar": "--nova-color-action-secondary-text",
+    "cssVar": "--atlas-color-action-secondary-text",
     "layer": "semantic",
     "type": "color",
     "description": "Text on secondary actions.",
@@ -4938,7 +4938,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.neutral.default",
-    "cssVar": "--nova-color-action-neutral-default",
+    "cssVar": "--atlas-color-action-neutral-default",
     "layer": "semantic",
     "type": "color",
     "description": "Neutral (tertiary) action fill.",
@@ -4955,7 +4955,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.neutral.hover",
-    "cssVar": "--nova-color-action-neutral-hover",
+    "cssVar": "--atlas-color-action-neutral-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Neutral action fill on hover.",
@@ -4972,7 +4972,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.neutral.active",
-    "cssVar": "--nova-color-action-neutral-active",
+    "cssVar": "--atlas-color-action-neutral-active",
     "layer": "semantic",
     "type": "color",
     "description": "Neutral action fill when pressed.",
@@ -4989,7 +4989,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.ghost.hover",
-    "cssVar": "--nova-color-action-ghost-hover",
+    "cssVar": "--atlas-color-action-ghost-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Transparent action fill on hover. Translucent so it works on any surface.",
@@ -5006,7 +5006,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.ghost.active",
-    "cssVar": "--nova-color-action-ghost-active",
+    "cssVar": "--atlas-color-action-ghost-active",
     "layer": "semantic",
     "type": "color",
     "description": "Transparent action fill when pressed.",
@@ -5023,7 +5023,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.destructive.default",
-    "cssVar": "--nova-color-action-destructive-default",
+    "cssVar": "--atlas-color-action-destructive-default",
     "layer": "semantic",
     "type": "color",
     "description": "Destructive action fill.",
@@ -5040,7 +5040,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.destructive.hover",
-    "cssVar": "--nova-color-action-destructive-hover",
+    "cssVar": "--atlas-color-action-destructive-hover",
     "layer": "semantic",
     "type": "color",
     "description": "Destructive action fill on hover.",
@@ -5057,7 +5057,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.action.destructive.active",
-    "cssVar": "--nova-color-action-destructive-active",
+    "cssVar": "--atlas-color-action-destructive-active",
     "layer": "semantic",
     "type": "color",
     "description": "Destructive action fill when pressed.",
@@ -5074,7 +5074,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.background",
-    "cssVar": "--nova-color-feedback-success-background",
+    "cssVar": "--atlas-color-feedback-success-background",
     "layer": "semantic",
     "type": "color",
     "description": "Subtle success surface.",
@@ -5091,7 +5091,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.border",
-    "cssVar": "--nova-color-feedback-success-border",
+    "cssVar": "--atlas-color-feedback-success-border",
     "layer": "semantic",
     "type": "color",
     "description": "Success container border.",
@@ -5108,7 +5108,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.text",
-    "cssVar": "--nova-color-feedback-success-text",
+    "cssVar": "--atlas-color-feedback-success-text",
     "layer": "semantic",
     "type": "color",
     "description": "Success text on the subtle surface.",
@@ -5125,7 +5125,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.icon",
-    "cssVar": "--nova-color-feedback-success-icon",
+    "cssVar": "--atlas-color-feedback-success-icon",
     "layer": "semantic",
     "type": "color",
     "description": "Success icon.",
@@ -5142,7 +5142,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.solid",
-    "cssVar": "--nova-color-feedback-success-solid",
+    "cssVar": "--atlas-color-feedback-success-solid",
     "layer": "semantic",
     "type": "color",
     "description": "High-emphasis success fill (solid badges, progress).",
@@ -5159,7 +5159,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.success.on-solid",
-    "cssVar": "--nova-color-feedback-success-on-solid",
+    "cssVar": "--atlas-color-feedback-success-on-solid",
     "layer": "semantic",
     "type": "color",
     "description": "Text on the solid success fill.",
@@ -5176,7 +5176,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.background",
-    "cssVar": "--nova-color-feedback-error-background",
+    "cssVar": "--atlas-color-feedback-error-background",
     "layer": "semantic",
     "type": "color",
     "description": "Subtle error surface.",
@@ -5193,7 +5193,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.border",
-    "cssVar": "--nova-color-feedback-error-border",
+    "cssVar": "--atlas-color-feedback-error-border",
     "layer": "semantic",
     "type": "color",
     "description": "Error container border.",
@@ -5210,7 +5210,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.text",
-    "cssVar": "--nova-color-feedback-error-text",
+    "cssVar": "--atlas-color-feedback-error-text",
     "layer": "semantic",
     "type": "color",
     "description": "Error text on the subtle surface.",
@@ -5227,7 +5227,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.icon",
-    "cssVar": "--nova-color-feedback-error-icon",
+    "cssVar": "--atlas-color-feedback-error-icon",
     "layer": "semantic",
     "type": "color",
     "description": "Error icon.",
@@ -5244,7 +5244,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.solid",
-    "cssVar": "--nova-color-feedback-error-solid",
+    "cssVar": "--atlas-color-feedback-error-solid",
     "layer": "semantic",
     "type": "color",
     "description": "High-emphasis error fill (solid badges, progress).",
@@ -5261,7 +5261,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.error.on-solid",
-    "cssVar": "--nova-color-feedback-error-on-solid",
+    "cssVar": "--atlas-color-feedback-error-on-solid",
     "layer": "semantic",
     "type": "color",
     "description": "Text on the solid error fill.",
@@ -5278,7 +5278,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.background",
-    "cssVar": "--nova-color-feedback-warning-background",
+    "cssVar": "--atlas-color-feedback-warning-background",
     "layer": "semantic",
     "type": "color",
     "description": "Subtle warning surface.",
@@ -5295,7 +5295,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.border",
-    "cssVar": "--nova-color-feedback-warning-border",
+    "cssVar": "--atlas-color-feedback-warning-border",
     "layer": "semantic",
     "type": "color",
     "description": "Warning container border.",
@@ -5312,7 +5312,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.text",
-    "cssVar": "--nova-color-feedback-warning-text",
+    "cssVar": "--atlas-color-feedback-warning-text",
     "layer": "semantic",
     "type": "color",
     "description": "Warning text on the subtle surface.",
@@ -5329,7 +5329,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.icon",
-    "cssVar": "--nova-color-feedback-warning-icon",
+    "cssVar": "--atlas-color-feedback-warning-icon",
     "layer": "semantic",
     "type": "color",
     "description": "Warning icon.",
@@ -5346,7 +5346,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.solid",
-    "cssVar": "--nova-color-feedback-warning-solid",
+    "cssVar": "--atlas-color-feedback-warning-solid",
     "layer": "semantic",
     "type": "color",
     "description": "High-emphasis warning fill (solid badges, progress).",
@@ -5363,7 +5363,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.warning.on-solid",
-    "cssVar": "--nova-color-feedback-warning-on-solid",
+    "cssVar": "--atlas-color-feedback-warning-on-solid",
     "layer": "semantic",
     "type": "color",
     "description": "Text on the solid warning fill.",
@@ -5380,7 +5380,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.background",
-    "cssVar": "--nova-color-feedback-info-background",
+    "cssVar": "--atlas-color-feedback-info-background",
     "layer": "semantic",
     "type": "color",
     "description": "Subtle info surface.",
@@ -5397,7 +5397,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.border",
-    "cssVar": "--nova-color-feedback-info-border",
+    "cssVar": "--atlas-color-feedback-info-border",
     "layer": "semantic",
     "type": "color",
     "description": "Info container border.",
@@ -5414,7 +5414,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.text",
-    "cssVar": "--nova-color-feedback-info-text",
+    "cssVar": "--atlas-color-feedback-info-text",
     "layer": "semantic",
     "type": "color",
     "description": "Info text on the subtle surface.",
@@ -5431,7 +5431,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.icon",
-    "cssVar": "--nova-color-feedback-info-icon",
+    "cssVar": "--atlas-color-feedback-info-icon",
     "layer": "semantic",
     "type": "color",
     "description": "Info icon.",
@@ -5448,7 +5448,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.solid",
-    "cssVar": "--nova-color-feedback-info-solid",
+    "cssVar": "--atlas-color-feedback-info-solid",
     "layer": "semantic",
     "type": "color",
     "description": "High-emphasis info fill (solid badges, progress).",
@@ -5465,7 +5465,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "color.feedback.info.on-solid",
-    "cssVar": "--nova-color-feedback-info-on-solid",
+    "cssVar": "--atlas-color-feedback-info-on-solid",
     "layer": "semantic",
     "type": "color",
     "description": "Text on the solid info fill.",
@@ -5482,7 +5482,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "elevation.0",
-    "cssVar": "--nova-elevation-0",
+    "cssVar": "--atlas-elevation-0",
     "layer": "semantic",
     "type": "shadow",
     "description": "Flat. Content sits on the surface.",
@@ -5497,7 +5497,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "elevation.1",
-    "cssVar": "--nova-elevation-1",
+    "cssVar": "--atlas-elevation-1",
     "layer": "semantic",
     "type": "shadow",
     "description": "Resting cards and raised controls.",
@@ -5514,7 +5514,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "elevation.2",
-    "cssVar": "--nova-elevation-2",
+    "cssVar": "--atlas-elevation-2",
     "layer": "semantic",
     "type": "shadow",
     "description": "Sticky headers, hover-lifted cards.",
@@ -5532,7 +5532,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "elevation.3",
-    "cssVar": "--nova-elevation-3",
+    "cssVar": "--atlas-elevation-3",
     "layer": "semantic",
     "type": "shadow",
     "description": "Menus, popovers, dropdowns.",
@@ -5550,7 +5550,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "elevation.4",
-    "cssVar": "--nova-elevation-4",
+    "cssVar": "--atlas-elevation-4",
     "layer": "semantic",
     "type": "shadow",
     "description": "Dialogs, drawers, toasts.",
@@ -5568,7 +5568,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.primary.background",
-    "cssVar": "--nova-button-primary-background",
+    "cssVar": "--atlas-button-primary-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5584,7 +5584,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.primary.background-hover",
-    "cssVar": "--nova-button-primary-background-hover",
+    "cssVar": "--atlas-button-primary-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5600,7 +5600,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.primary.background-active",
-    "cssVar": "--nova-button-primary-background-active",
+    "cssVar": "--atlas-button-primary-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5616,7 +5616,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.primary.text",
-    "cssVar": "--nova-button-primary-text",
+    "cssVar": "--atlas-button-primary-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5632,7 +5632,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.primary.border",
-    "cssVar": "--nova-button-primary-border",
+    "cssVar": "--atlas-button-primary-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5646,7 +5646,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.secondary.background",
-    "cssVar": "--nova-button-secondary-background",
+    "cssVar": "--atlas-button-secondary-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5662,7 +5662,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.secondary.background-hover",
-    "cssVar": "--nova-button-secondary-background-hover",
+    "cssVar": "--atlas-button-secondary-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5678,7 +5678,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.secondary.background-active",
-    "cssVar": "--nova-button-secondary-background-active",
+    "cssVar": "--atlas-button-secondary-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5694,7 +5694,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.secondary.text",
-    "cssVar": "--nova-button-secondary-text",
+    "cssVar": "--atlas-button-secondary-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5710,7 +5710,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.secondary.border",
-    "cssVar": "--nova-button-secondary-border",
+    "cssVar": "--atlas-button-secondary-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5724,7 +5724,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.tertiary.background",
-    "cssVar": "--nova-button-tertiary-background",
+    "cssVar": "--atlas-button-tertiary-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5740,7 +5740,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.tertiary.background-hover",
-    "cssVar": "--nova-button-tertiary-background-hover",
+    "cssVar": "--atlas-button-tertiary-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5756,7 +5756,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.tertiary.background-active",
-    "cssVar": "--nova-button-tertiary-background-active",
+    "cssVar": "--atlas-button-tertiary-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5772,7 +5772,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.tertiary.text",
-    "cssVar": "--nova-button-tertiary-text",
+    "cssVar": "--atlas-button-tertiary-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5788,7 +5788,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.tertiary.border",
-    "cssVar": "--nova-button-tertiary-border",
+    "cssVar": "--atlas-button-tertiary-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5802,7 +5802,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.outline.background",
-    "cssVar": "--nova-button-outline-background",
+    "cssVar": "--atlas-button-outline-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5818,7 +5818,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.outline.background-hover",
-    "cssVar": "--nova-button-outline-background-hover",
+    "cssVar": "--atlas-button-outline-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5834,7 +5834,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.outline.background-active",
-    "cssVar": "--nova-button-outline-background-active",
+    "cssVar": "--atlas-button-outline-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5850,7 +5850,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.outline.text",
-    "cssVar": "--nova-button-outline-text",
+    "cssVar": "--atlas-button-outline-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5866,7 +5866,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.outline.border",
-    "cssVar": "--nova-button-outline-border",
+    "cssVar": "--atlas-button-outline-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5882,7 +5882,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.ghost.background",
-    "cssVar": "--nova-button-ghost-background",
+    "cssVar": "--atlas-button-ghost-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5896,7 +5896,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.ghost.background-hover",
-    "cssVar": "--nova-button-ghost-background-hover",
+    "cssVar": "--atlas-button-ghost-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5912,7 +5912,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.ghost.background-active",
-    "cssVar": "--nova-button-ghost-background-active",
+    "cssVar": "--atlas-button-ghost-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5928,7 +5928,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.ghost.text",
-    "cssVar": "--nova-button-ghost-text",
+    "cssVar": "--atlas-button-ghost-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5944,7 +5944,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.ghost.border",
-    "cssVar": "--nova-button-ghost-border",
+    "cssVar": "--atlas-button-ghost-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5958,7 +5958,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.destructive.background",
-    "cssVar": "--nova-button-destructive-background",
+    "cssVar": "--atlas-button-destructive-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5974,7 +5974,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.destructive.background-hover",
-    "cssVar": "--nova-button-destructive-background-hover",
+    "cssVar": "--atlas-button-destructive-background-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -5990,7 +5990,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.destructive.background-active",
-    "cssVar": "--nova-button-destructive-background-active",
+    "cssVar": "--atlas-button-destructive-background-active",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6006,7 +6006,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.destructive.text",
-    "cssVar": "--nova-button-destructive-text",
+    "cssVar": "--atlas-button-destructive-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6022,7 +6022,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.destructive.border",
-    "cssVar": "--nova-button-destructive-border",
+    "cssVar": "--atlas-button-destructive-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6036,7 +6036,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.disabled.background",
-    "cssVar": "--nova-button-disabled-background",
+    "cssVar": "--atlas-button-disabled-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6052,7 +6052,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.disabled.text",
-    "cssVar": "--nova-button-disabled-text",
+    "cssVar": "--atlas-button-disabled-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6068,7 +6068,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.small.height",
-    "cssVar": "--nova-button-small-height",
+    "cssVar": "--atlas-button-small-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6084,7 +6084,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.small.padding-inline",
-    "cssVar": "--nova-button-small-padding-inline",
+    "cssVar": "--atlas-button-small-padding-inline",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6100,7 +6100,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.small.font-size",
-    "cssVar": "--nova-button-small-font-size",
+    "cssVar": "--atlas-button-small-font-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6116,7 +6116,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.small.gap",
-    "cssVar": "--nova-button-small-gap",
+    "cssVar": "--atlas-button-small-gap",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6132,7 +6132,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.small.icon-size",
-    "cssVar": "--nova-button-small-icon-size",
+    "cssVar": "--atlas-button-small-icon-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6148,7 +6148,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.medium.height",
-    "cssVar": "--nova-button-medium-height",
+    "cssVar": "--atlas-button-medium-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6164,7 +6164,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.medium.padding-inline",
-    "cssVar": "--nova-button-medium-padding-inline",
+    "cssVar": "--atlas-button-medium-padding-inline",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6180,7 +6180,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.medium.font-size",
-    "cssVar": "--nova-button-medium-font-size",
+    "cssVar": "--atlas-button-medium-font-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6196,7 +6196,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.medium.gap",
-    "cssVar": "--nova-button-medium-gap",
+    "cssVar": "--atlas-button-medium-gap",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6212,7 +6212,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.medium.icon-size",
-    "cssVar": "--nova-button-medium-icon-size",
+    "cssVar": "--atlas-button-medium-icon-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6228,7 +6228,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.large.height",
-    "cssVar": "--nova-button-large-height",
+    "cssVar": "--atlas-button-large-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6244,7 +6244,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.large.padding-inline",
-    "cssVar": "--nova-button-large-padding-inline",
+    "cssVar": "--atlas-button-large-padding-inline",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6260,7 +6260,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.large.font-size",
-    "cssVar": "--nova-button-large-font-size",
+    "cssVar": "--atlas-button-large-font-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6276,7 +6276,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.large.gap",
-    "cssVar": "--nova-button-large-gap",
+    "cssVar": "--atlas-button-large-gap",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6292,7 +6292,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.large.icon-size",
-    "cssVar": "--nova-button-large-icon-size",
+    "cssVar": "--atlas-button-large-icon-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6308,7 +6308,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.radius",
-    "cssVar": "--nova-button-radius",
+    "cssVar": "--atlas-button-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6324,7 +6324,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.font-weight",
-    "cssVar": "--nova-button-font-weight",
+    "cssVar": "--atlas-button-font-weight",
     "layer": "component",
     "type": "fontWeight",
     "description": "",
@@ -6340,7 +6340,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "button.focus-ring",
-    "cssVar": "--nova-button-focus-ring",
+    "cssVar": "--atlas-button-focus-ring",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6356,7 +6356,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.background",
-    "cssVar": "--nova-card-background",
+    "cssVar": "--atlas-card-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6372,7 +6372,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.border",
-    "cssVar": "--nova-card-border",
+    "cssVar": "--atlas-card-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6388,7 +6388,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.radius",
-    "cssVar": "--nova-card-radius",
+    "cssVar": "--atlas-card-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6404,7 +6404,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.padding",
-    "cssVar": "--nova-card-padding",
+    "cssVar": "--atlas-card-padding",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6420,7 +6420,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.shadow",
-    "cssVar": "--nova-card-shadow",
+    "cssVar": "--atlas-card-shadow",
     "layer": "component",
     "type": "shadow",
     "description": "",
@@ -6436,7 +6436,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.shadow-hover",
-    "cssVar": "--nova-card-shadow-hover",
+    "cssVar": "--atlas-card-shadow-hover",
     "layer": "component",
     "type": "shadow",
     "description": "",
@@ -6452,7 +6452,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "card.filled-background",
-    "cssVar": "--nova-card-filled-background",
+    "cssVar": "--atlas-card-filled-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6468,7 +6468,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "panel.background",
-    "cssVar": "--nova-panel-background",
+    "cssVar": "--atlas-panel-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6484,7 +6484,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "panel.header-background",
-    "cssVar": "--nova-panel-header-background",
+    "cssVar": "--atlas-panel-header-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6500,7 +6500,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "panel.border",
-    "cssVar": "--nova-panel-border",
+    "cssVar": "--atlas-panel-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6516,7 +6516,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "panel.radius",
-    "cssVar": "--nova-panel-radius",
+    "cssVar": "--atlas-panel-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6532,7 +6532,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "badge.radius",
-    "cssVar": "--nova-badge-radius",
+    "cssVar": "--atlas-badge-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6548,7 +6548,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "badge.neutral.background",
-    "cssVar": "--nova-badge-neutral-background",
+    "cssVar": "--atlas-badge-neutral-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6564,7 +6564,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "badge.neutral.text",
-    "cssVar": "--nova-badge-neutral-text",
+    "cssVar": "--atlas-badge-neutral-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6580,7 +6580,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "badge.brand.background",
-    "cssVar": "--nova-badge-brand-background",
+    "cssVar": "--atlas-badge-brand-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6596,7 +6596,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "badge.brand.text",
-    "cssVar": "--nova-badge-brand-text",
+    "cssVar": "--atlas-badge-brand-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6612,7 +6612,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "avatar.background",
-    "cssVar": "--nova-avatar-background",
+    "cssVar": "--atlas-avatar-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6628,7 +6628,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "avatar.text",
-    "cssVar": "--nova-avatar-text",
+    "cssVar": "--atlas-avatar-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6644,7 +6644,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "avatar.ring",
-    "cssVar": "--nova-avatar-ring",
+    "cssVar": "--atlas-avatar-ring",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6660,7 +6660,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tooltip.background",
-    "cssVar": "--nova-tooltip-background",
+    "cssVar": "--atlas-tooltip-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6676,7 +6676,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tooltip.text",
-    "cssVar": "--nova-tooltip-text",
+    "cssVar": "--atlas-tooltip-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6692,7 +6692,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tooltip.radius",
-    "cssVar": "--nova-tooltip-radius",
+    "cssVar": "--atlas-tooltip-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6708,7 +6708,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tooltip.max-width",
-    "cssVar": "--nova-tooltip-max-width",
+    "cssVar": "--atlas-tooltip-max-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6724,7 +6724,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "progress.track",
-    "cssVar": "--nova-progress-track",
+    "cssVar": "--atlas-progress-track",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6740,7 +6740,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "progress.fill",
-    "cssVar": "--nova-progress-fill",
+    "cssVar": "--atlas-progress-fill",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6756,7 +6756,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "progress.height",
-    "cssVar": "--nova-progress-height",
+    "cssVar": "--atlas-progress-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6772,7 +6772,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "skeleton.base",
-    "cssVar": "--nova-skeleton-base",
+    "cssVar": "--atlas-skeleton-base",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6788,7 +6788,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "skeleton.highlight",
-    "cssVar": "--nova-skeleton-highlight",
+    "cssVar": "--atlas-skeleton-highlight",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6804,7 +6804,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.header-background",
-    "cssVar": "--nova-table-header-background",
+    "cssVar": "--atlas-table-header-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6820,7 +6820,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.header-text",
-    "cssVar": "--nova-table-header-text",
+    "cssVar": "--atlas-table-header-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6836,7 +6836,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.row-border",
-    "cssVar": "--nova-table-row-border",
+    "cssVar": "--atlas-table-row-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6852,7 +6852,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.row-hover",
-    "cssVar": "--nova-table-row-hover",
+    "cssVar": "--atlas-table-row-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6868,7 +6868,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.row-selected",
-    "cssVar": "--nova-table-row-selected",
+    "cssVar": "--atlas-table-row-selected",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6884,7 +6884,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.cell-padding-block",
-    "cssVar": "--nova-table-cell-padding-block",
+    "cssVar": "--atlas-table-cell-padding-block",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6900,7 +6900,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "table.cell-padding-inline",
-    "cssVar": "--nova-table-cell-padding-inline",
+    "cssVar": "--atlas-table-cell-padding-inline",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6916,7 +6916,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "divider.color",
-    "cssVar": "--nova-divider-color",
+    "cssVar": "--atlas-divider-color",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6932,7 +6932,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "alert.radius",
-    "cssVar": "--nova-alert-radius",
+    "cssVar": "--atlas-alert-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6948,7 +6948,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "alert.padding",
-    "cssVar": "--nova-alert-padding",
+    "cssVar": "--atlas-alert-padding",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -6964,7 +6964,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "toast.background",
-    "cssVar": "--nova-toast-background",
+    "cssVar": "--atlas-toast-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6980,7 +6980,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "toast.text",
-    "cssVar": "--nova-toast-text",
+    "cssVar": "--atlas-toast-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -6996,7 +6996,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "toast.radius",
-    "cssVar": "--nova-toast-radius",
+    "cssVar": "--atlas-toast-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7012,7 +7012,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "toast.shadow",
-    "cssVar": "--nova-toast-shadow",
+    "cssVar": "--atlas-toast-shadow",
     "layer": "component",
     "type": "shadow",
     "description": "",
@@ -7028,7 +7028,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "toast.width",
-    "cssVar": "--nova-toast-width",
+    "cssVar": "--atlas-toast-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7044,7 +7044,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.background",
-    "cssVar": "--nova-modal-background",
+    "cssVar": "--atlas-modal-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7060,7 +7060,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.scrim",
-    "cssVar": "--nova-modal-scrim",
+    "cssVar": "--atlas-modal-scrim",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7076,7 +7076,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.radius",
-    "cssVar": "--nova-modal-radius",
+    "cssVar": "--atlas-modal-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7092,7 +7092,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.shadow",
-    "cssVar": "--nova-modal-shadow",
+    "cssVar": "--atlas-modal-shadow",
     "layer": "component",
     "type": "shadow",
     "description": "",
@@ -7108,7 +7108,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.padding",
-    "cssVar": "--nova-modal-padding",
+    "cssVar": "--atlas-modal-padding",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7124,7 +7124,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.width.small",
-    "cssVar": "--nova-modal-width-small",
+    "cssVar": "--atlas-modal-width-small",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7140,7 +7140,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.width.medium",
-    "cssVar": "--nova-modal-width-medium",
+    "cssVar": "--atlas-modal-width-medium",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7156,7 +7156,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "modal.width.large",
-    "cssVar": "--nova-modal-width-large",
+    "cssVar": "--atlas-modal-width-large",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7172,7 +7172,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "drawer.width",
-    "cssVar": "--nova-drawer-width",
+    "cssVar": "--atlas-drawer-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7188,7 +7188,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "notification.unread-indicator",
-    "cssVar": "--nova-notification-unread-indicator",
+    "cssVar": "--atlas-notification-unread-indicator",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7204,7 +7204,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "notification.unread-background",
-    "cssVar": "--nova-notification-unread-background",
+    "cssVar": "--atlas-notification-unread-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7220,7 +7220,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.background",
-    "cssVar": "--nova-input-background",
+    "cssVar": "--atlas-input-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7236,7 +7236,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.background-disabled",
-    "cssVar": "--nova-input-background-disabled",
+    "cssVar": "--atlas-input-background-disabled",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7252,7 +7252,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.text",
-    "cssVar": "--nova-input-text",
+    "cssVar": "--atlas-input-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7268,7 +7268,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.placeholder",
-    "cssVar": "--nova-input-placeholder",
+    "cssVar": "--atlas-input-placeholder",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7284,7 +7284,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.border.default",
-    "cssVar": "--nova-input-border-default",
+    "cssVar": "--atlas-input-border-default",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7300,7 +7300,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.border.hover",
-    "cssVar": "--nova-input-border-hover",
+    "cssVar": "--atlas-input-border-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7316,7 +7316,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.border.focus",
-    "cssVar": "--nova-input-border-focus",
+    "cssVar": "--atlas-input-border-focus",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7332,7 +7332,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.border.error",
-    "cssVar": "--nova-input-border-error",
+    "cssVar": "--atlas-input-border-error",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7348,7 +7348,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.border.disabled",
-    "cssVar": "--nova-input-border-disabled",
+    "cssVar": "--atlas-input-border-disabled",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7364,7 +7364,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.radius",
-    "cssVar": "--nova-input-radius",
+    "cssVar": "--atlas-input-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7380,7 +7380,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.padding-inline",
-    "cssVar": "--nova-input-padding-inline",
+    "cssVar": "--atlas-input-padding-inline",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7396,7 +7396,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.height.small",
-    "cssVar": "--nova-input-height-small",
+    "cssVar": "--atlas-input-height-small",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7412,7 +7412,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.height.medium",
-    "cssVar": "--nova-input-height-medium",
+    "cssVar": "--atlas-input-height-medium",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7428,7 +7428,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.height.large",
-    "cssVar": "--nova-input-height-large",
+    "cssVar": "--atlas-input-height-large",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7444,7 +7444,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "input.icon",
-    "cssVar": "--nova-input-icon",
+    "cssVar": "--atlas-input-icon",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7460,7 +7460,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "field.label",
-    "cssVar": "--nova-field-label",
+    "cssVar": "--atlas-field-label",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7476,7 +7476,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "field.helper",
-    "cssVar": "--nova-field-helper",
+    "cssVar": "--atlas-field-helper",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7492,7 +7492,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "field.error",
-    "cssVar": "--nova-field-error",
+    "cssVar": "--atlas-field-error",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7508,7 +7508,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "field.required",
-    "cssVar": "--nova-field-required",
+    "cssVar": "--atlas-field-required",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7524,7 +7524,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "field.gap",
-    "cssVar": "--nova-field-gap",
+    "cssVar": "--atlas-field-gap",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7540,7 +7540,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tabs.indicator",
-    "cssVar": "--nova-tabs-indicator",
+    "cssVar": "--atlas-tabs-indicator",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7556,7 +7556,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tabs.text",
-    "cssVar": "--nova-tabs-text",
+    "cssVar": "--atlas-tabs-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7572,7 +7572,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tabs.text-selected",
-    "cssVar": "--nova-tabs-text-selected",
+    "cssVar": "--atlas-tabs-text-selected",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7588,7 +7588,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "tabs.border",
-    "cssVar": "--nova-tabs-border",
+    "cssVar": "--atlas-tabs-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7604,7 +7604,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.background",
-    "cssVar": "--nova-menu-background",
+    "cssVar": "--atlas-menu-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7620,7 +7620,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.border",
-    "cssVar": "--nova-menu-border",
+    "cssVar": "--atlas-menu-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7636,7 +7636,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.shadow",
-    "cssVar": "--nova-menu-shadow",
+    "cssVar": "--atlas-menu-shadow",
     "layer": "component",
     "type": "shadow",
     "description": "",
@@ -7652,7 +7652,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.radius",
-    "cssVar": "--nova-menu-radius",
+    "cssVar": "--atlas-menu-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7668,7 +7668,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.item-hover",
-    "cssVar": "--nova-menu-item-hover",
+    "cssVar": "--atlas-menu-item-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7684,7 +7684,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "menu.min-width",
-    "cssVar": "--nova-menu-min-width",
+    "cssVar": "--atlas-menu-min-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7700,7 +7700,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.background",
-    "cssVar": "--nova-sidebar-background",
+    "cssVar": "--atlas-sidebar-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7716,7 +7716,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.border",
-    "cssVar": "--nova-sidebar-border",
+    "cssVar": "--atlas-sidebar-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7732,7 +7732,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.width",
-    "cssVar": "--nova-sidebar-width",
+    "cssVar": "--atlas-sidebar-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7748,7 +7748,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.width-collapsed",
-    "cssVar": "--nova-sidebar-width-collapsed",
+    "cssVar": "--atlas-sidebar-width-collapsed",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7764,7 +7764,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.item-hover",
-    "cssVar": "--nova-sidebar-item-hover",
+    "cssVar": "--atlas-sidebar-item-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7780,7 +7780,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.item-selected",
-    "cssVar": "--nova-sidebar-item-selected",
+    "cssVar": "--atlas-sidebar-item-selected",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7796,7 +7796,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "sidebar.item-selected-text",
-    "cssVar": "--nova-sidebar-item-selected-text",
+    "cssVar": "--atlas-sidebar-item-selected-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7812,7 +7812,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "pagination.item-selected",
-    "cssVar": "--nova-pagination-item-selected",
+    "cssVar": "--atlas-pagination-item-selected",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7828,7 +7828,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "pagination.item-selected-text",
-    "cssVar": "--nova-pagination-item-selected-text",
+    "cssVar": "--atlas-pagination-item-selected-text",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7844,7 +7844,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "breadcrumb.separator",
-    "cssVar": "--nova-breadcrumb-separator",
+    "cssVar": "--atlas-breadcrumb-separator",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7860,7 +7860,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "navbar.background",
-    "cssVar": "--nova-navbar-background",
+    "cssVar": "--atlas-navbar-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7876,7 +7876,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "navbar.border",
-    "cssVar": "--nova-navbar-border",
+    "cssVar": "--atlas-navbar-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7892,7 +7892,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "navbar.height",
-    "cssVar": "--nova-navbar-height",
+    "cssVar": "--atlas-navbar-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7908,7 +7908,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.size",
-    "cssVar": "--nova-checkbox-size",
+    "cssVar": "--atlas-checkbox-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7924,7 +7924,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.radius",
-    "cssVar": "--nova-checkbox-radius",
+    "cssVar": "--atlas-checkbox-radius",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -7940,7 +7940,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.border",
-    "cssVar": "--nova-checkbox-border",
+    "cssVar": "--atlas-checkbox-border",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7956,7 +7956,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.background",
-    "cssVar": "--nova-checkbox-background",
+    "cssVar": "--atlas-checkbox-background",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7972,7 +7972,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.background-checked",
-    "cssVar": "--nova-checkbox-background-checked",
+    "cssVar": "--atlas-checkbox-background-checked",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -7988,7 +7988,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.background-checked-hover",
-    "cssVar": "--nova-checkbox-background-checked-hover",
+    "cssVar": "--atlas-checkbox-background-checked-hover",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -8004,7 +8004,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "checkbox.mark",
-    "cssVar": "--nova-checkbox-mark",
+    "cssVar": "--atlas-checkbox-mark",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -8020,7 +8020,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radio.size",
-    "cssVar": "--nova-radio-size",
+    "cssVar": "--atlas-radio-size",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -8036,7 +8036,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "radio.dot",
-    "cssVar": "--nova-radio-dot",
+    "cssVar": "--atlas-radio-dot",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -8052,7 +8052,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "switch.width",
-    "cssVar": "--nova-switch-width",
+    "cssVar": "--atlas-switch-width",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -8068,7 +8068,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "switch.height",
-    "cssVar": "--nova-switch-height",
+    "cssVar": "--atlas-switch-height",
     "layer": "component",
     "type": "dimension",
     "description": "",
@@ -8084,7 +8084,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "switch.track-off",
-    "cssVar": "--nova-switch-track-off",
+    "cssVar": "--atlas-switch-track-off",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -8100,7 +8100,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "switch.track-on",
-    "cssVar": "--nova-switch-track-on",
+    "cssVar": "--atlas-switch-track-on",
     "layer": "component",
     "type": "color",
     "description": "",
@@ -8116,7 +8116,7 @@ export const tokens: TokenRecord[] = [
   },
   {
     "name": "switch.thumb",
-    "cssVar": "--nova-switch-thumb",
+    "cssVar": "--atlas-switch-thumb",
     "layer": "component",
     "type": "color",
     "description": "",

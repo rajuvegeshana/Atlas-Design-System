@@ -1,5 +1,5 @@
 {
-  "$schema": "NOVA figma-variables v1: consumed by the Figma sync (use_figma) and future Tokens Studio / REST API pipelines",
+  "$schema": "Atlas figma-variables v1: consumed by the Figma sync (use_figma) and future Tokens Studio / REST API pipelines",
   "collections": [
     {
       "name": "Primitives",

@@ -26,14 +26,14 @@ export function FigmaMapping() {
           <ul>
             <li>Every Semantic and Component variable is an <strong>alias</strong>, exactly as in CSS (the only raw values are six transparent button fills and borders, and the Layout column counts). Switching a frame to Dark mode in Figma does what <code>data-theme="dark"</code> does in code.</li>
             <li>Variable <strong>scopes</strong> are set (fills, strokes, text, gap, radius) so the picker only offers relevant variables.</li>
-            <li>Code syntax is set on each variable (<code>var(--nova-…)</code>) so Dev Mode shows the real CSS variable.</li>
+            <li>Code syntax is set on each variable (<code>var(--atlas-…)</code>) so Dev Mode shows the real CSS variable.</li>
           </ul>
         </Prose>
       </DocSection>
       <DocSection title="Worked example: Button" description="Figma: Button component set → React: <Button>.">
         <Grid columns={{ mobile: 1, desktop: 2 }} gap="md">
           <Card padding="compact">
-            <h3 className="nova-text-heading-sm">Figma</h3>
+            <h3 className="atlas-text-heading-sm">Figma</h3>
             <CodeBlock language="text" label="Figma structure" code={`Component set: Button
   Variant  = Primary | Secondary | Tertiary | Outline | Ghost | Destructive
   Size     = Small | Medium | Large
@@ -50,7 +50,7 @@ Radius: button/radius
 Height: button/medium/height`} />
           </Card>
           <Card padding="compact">
-            <h3 className="nova-text-heading-sm">React</h3>
+            <h3 className="atlas-text-heading-sm">React</h3>
             <CodeBlock label="React equivalent" code={`<Button
   variant="primary"        // Variant
   size="medium"            // Size

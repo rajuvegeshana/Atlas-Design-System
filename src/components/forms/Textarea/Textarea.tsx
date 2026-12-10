@@ -31,11 +31,11 @@ const TextareaControl = forwardRef<HTMLTextAreaElement, Omit<TextareaProps, keyo
   const count = value !== undefined ? String(value).length : length;
   const countId = field.id ? `${field.id}-count` : undefined;
   return (
-    <div className="nova-textarea-wrap">
-      <div className={cx('nova-input-shell', 'nova-textarea-shell', field.invalid && 'nova-input-shell--invalid', field.disabled && 'nova-input-shell--disabled', className)}>
+    <div className="atlas-textarea-wrap">
+      <div className={cx('atlas-input-shell', 'atlas-textarea-shell', field.invalid && 'atlas-input-shell--invalid', field.disabled && 'atlas-input-shell--disabled', className)}>
         <textarea
           ref={ref}
-          className={cx('nova-input', 'nova-textarea', `nova-textarea--resize-${resize}`)}
+          className={cx('atlas-input', 'atlas-textarea', `atlas-textarea--resize-${resize}`)}
           rows={rows}
           id={field.id}
           required={field.required}
@@ -53,7 +53,7 @@ const TextareaControl = forwardRef<HTMLTextAreaElement, Omit<TextareaProps, keyo
         />
       </div>
       {showCount && maxLength !== undefined && (
-        <span id={countId} className="nova-textarea__count" aria-live="polite">
+        <span id={countId} className="atlas-textarea__count" aria-live="polite">
           {count} / {maxLength}
         </span>
       )}

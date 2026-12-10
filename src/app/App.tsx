@@ -48,9 +48,9 @@ function Shell() {
       </a>
       <header className="docs-header">
         {!isDesktop && <IconButton icon={<Menu />} label="Open navigation" onClick={() => setDrawerOpen(true)} />}
-        <a href="#/" className="docs-brand" aria-label="NOVA Design System home">
+        <a href="#/" className="docs-brand" aria-label="Atlas Design System home">
           <span className="docs-brand__mark" aria-hidden="true">N</span>
-          <span className="docs-brand__name">NOVA</span>
+          <span className="docs-brand__name">Atlas</span>
           <Badge size="small" tone="brand">v{pkg.version}</Badge>
         </a>
         <div className="docs-header__search">
@@ -64,7 +64,7 @@ function Shell() {
         {isDesktop ? (
           <aside className="docs-sidebar">{nav}</aside>
         ) : (
-          <Drawer open={drawerOpen} onClose={() => setDrawerOpen(false)} side="start" title="NOVA Design System">
+          <Drawer open={drawerOpen} onClose={() => setDrawerOpen(false)} side="start" title="Atlas Design System">
             <div className="docs-drawer-nav">{nav}</div>
           </Drawer>
         )}

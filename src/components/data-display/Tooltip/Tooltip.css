@@ -1,23 +1,23 @@
-.nova-tooltip-anchor { position: relative; display: inline-flex; }
-.nova-tooltip {
+.atlas-tooltip-anchor { position: relative; display: inline-flex; }
+.atlas-tooltip {
   position: absolute;
-  z-index: var(--nova-layer-tooltip);
+  z-index: var(--atlas-layer-tooltip);
   width: max-content;
-  max-width: var(--nova-tooltip-max-width);
-  padding: var(--nova-space-inset-xs) var(--nova-space-inset-sm);
-  border-radius: var(--nova-tooltip-radius);
-  background: var(--nova-tooltip-background);
-  color: var(--nova-tooltip-text);
-  font-size: var(--nova-typography-body-sm-font-size);
-  line-height: var(--nova-typography-body-sm-line-height);
-  font-weight: var(--nova-typography-label-sm-font-weight);
+  max-width: var(--atlas-tooltip-max-width);
+  padding: var(--atlas-space-inset-xs) var(--atlas-space-inset-sm);
+  border-radius: var(--atlas-tooltip-radius);
+  background: var(--atlas-tooltip-background);
+  color: var(--atlas-tooltip-text);
+  font-size: var(--atlas-typography-body-sm-font-size);
+  line-height: var(--atlas-typography-body-sm-line-height);
+  font-weight: var(--atlas-typography-label-sm-font-weight);
   text-align: center;
-  box-shadow: var(--nova-elevation-2);
-  animation: nova-tooltip-in var(--nova-motion-duration-fast) var(--nova-motion-easing-enter);
+  box-shadow: var(--atlas-elevation-2);
+  animation: atlas-tooltip-in var(--atlas-motion-duration-fast) var(--atlas-motion-easing-enter);
 }
-.nova-tooltip[hidden] { display: none; }
-.nova-tooltip--top { inset-block-end: calc(100% + var(--nova-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
-.nova-tooltip--bottom { inset-block-start: calc(100% + var(--nova-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
-.nova-tooltip--start { inset-inline-end: calc(100% + var(--nova-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
-.nova-tooltip--end { inset-inline-start: calc(100% + var(--nova-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
-@keyframes nova-tooltip-in { from { opacity: 0; } }
+.atlas-tooltip[hidden] { display: none; }
+.atlas-tooltip--top { inset-block-end: calc(100% + var(--atlas-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
+.atlas-tooltip--bottom { inset-block-start: calc(100% + var(--atlas-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
+.atlas-tooltip--start { inset-inline-end: calc(100% + var(--atlas-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
+.atlas-tooltip--end { inset-inline-start: calc(100% + var(--atlas-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
+@keyframes atlas-tooltip-in { from { opacity: 0; } }

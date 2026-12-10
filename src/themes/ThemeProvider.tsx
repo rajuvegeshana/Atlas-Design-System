@@ -9,7 +9,7 @@ interface ThemeContextValue {
 }
 
 const ThemeContext = createContext<ThemeContextValue | null>(null);
-const STORAGE_KEY = 'nova-theme';
+const STORAGE_KEY = 'atlas-theme';
 
 function initialTheme(): ThemeName {
   if (typeof document !== 'undefined') {

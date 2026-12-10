@@ -1,15 +1,15 @@
-.nova-notification-list { display: flex; flex-direction: column; border: var(--nova-border-width-default) solid var(--nova-color-border-default); border-radius: var(--nova-radius-container); background: var(--nova-color-background-primary); overflow: hidden; }
-.nova-notification { position: relative; display: flex; gap: var(--nova-space-inline-md); padding: var(--nova-space-inset-lg); }
-.nova-notification + .nova-notification { border-block-start: var(--nova-border-width-default) solid var(--nova-color-border-subtle); }
-.nova-notification--unread { background: var(--nova-notification-unread-background); }
-.nova-notification:has(a:hover, button.nova-notification__title:hover) { background: var(--nova-color-background-hover); }
-.nova-notification__media { flex-shrink: 0; }
-.nova-notification__content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--nova-space-stack-2xs); }
-.nova-notification__title { padding: 0; border: 0; background: none; color: var(--nova-color-text-primary); font: inherit; font-weight: var(--nova-typography-label-md-font-weight); text-align: start; text-decoration: none; cursor: pointer; }
-span.nova-notification__title { cursor: default; }
-.nova-notification__title::after { content: ''; position: absolute; inset: 0; }
-span.nova-notification__title::after { content: none; }
-.nova-notification__description { color: var(--nova-color-text-secondary); }
-.nova-notification__time { color: var(--nova-color-text-tertiary); font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); }
-.nova-notification__actions { position: relative; z-index: 1; display: flex; gap: var(--nova-space-inline-sm); margin-block-start: var(--nova-space-stack-xs); }
-.nova-notification__dot { flex-shrink: 0; width: var(--nova-space-inset-sm); height: var(--nova-space-inset-sm); margin-block-start: var(--nova-space-stack-xs); border-radius: var(--nova-radius-pill); background: var(--nova-notification-unread-indicator); }
+.atlas-notification-list { display: flex; flex-direction: column; border: var(--atlas-border-width-default) solid var(--atlas-color-border-default); border-radius: var(--atlas-radius-container); background: var(--atlas-color-background-primary); overflow: hidden; }
+.atlas-notification { position: relative; display: flex; gap: var(--atlas-space-inline-md); padding: var(--atlas-space-inset-lg); }
+.atlas-notification + .atlas-notification { border-block-start: var(--atlas-border-width-default) solid var(--atlas-color-border-subtle); }
+.atlas-notification--unread { background: var(--atlas-notification-unread-background); }
+.atlas-notification:has(a:hover, button.atlas-notification__title:hover) { background: var(--atlas-color-background-hover); }
+.atlas-notification__media { flex-shrink: 0; }
+.atlas-notification__content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--atlas-space-stack-2xs); }
+.atlas-notification__title { padding: 0; border: 0; background: none; color: var(--atlas-color-text-primary); font: inherit; font-weight: var(--atlas-typography-label-md-font-weight); text-align: start; text-decoration: none; cursor: pointer; }
+span.atlas-notification__title { cursor: default; }
+.atlas-notification__title::after { content: ''; position: absolute; inset: 0; }
+span.atlas-notification__title::after { content: none; }
+.atlas-notification__description { color: var(--atlas-color-text-secondary); }
+.atlas-notification__time { color: var(--atlas-color-text-tertiary); font-size: var(--atlas-typography-body-sm-font-size); line-height: var(--atlas-typography-body-sm-line-height); }
+.atlas-notification__actions { position: relative; z-index: 1; display: flex; gap: var(--atlas-space-inline-sm); margin-block-start: var(--atlas-space-stack-xs); }
+.atlas-notification__dot { flex-shrink: 0; width: var(--atlas-space-inset-sm); height: var(--atlas-space-inset-sm); margin-block-start: var(--atlas-space-stack-xs); border-radius: var(--atlas-radius-pill); background: var(--atlas-notification-unread-indicator); }

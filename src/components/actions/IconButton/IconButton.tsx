@@ -33,10 +33,10 @@ export const IconButton = forwardRef<HTMLButtonElement, IconButtonProps>(functio
       type={type}
       aria-label={label}
       aria-pressed={pressed}
-      className={cx('nova-button', `nova-button--${variant}`, `nova-button--${size}`, 'nova-icon-button', pressed && 'nova-icon-button--pressed', className)}
+      className={cx('atlas-button', `atlas-button--${variant}`, `atlas-button--${size}`, 'atlas-icon-button', pressed && 'atlas-icon-button--pressed', className)}
       {...rest}
     >
-      <span className="nova-button__icon" aria-hidden="true">
+      <span className="atlas-button__icon" aria-hidden="true">
         {icon}
       </span>
     </button>

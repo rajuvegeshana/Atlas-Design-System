@@ -30,22 +30,22 @@ export function Avatar({ name, src, size = 'medium', shape = 'circle', status, d
   const text = initials(name);
   return (
     <span
-      className={cx('nova-avatar', `nova-avatar--${size}`, `nova-avatar--${shape}`, className)}
+      className={cx('atlas-avatar', `atlas-avatar--${size}`, `atlas-avatar--${shape}`, className)}
       role={decorative ? undefined : 'img'}
       aria-label={decorative ? undefined : label}
       aria-hidden={decorative || undefined}
       {...rest}
     >
       {src && !failed ? (
-        <img src={src} alt="" className="nova-avatar__image" onError={() => setFailed(true)} />
+        <img src={src} alt="" className="atlas-avatar__image" onError={() => setFailed(true)} />
       ) : text ? (
-        <span className="nova-avatar__initials" aria-hidden="true">
+        <span className="atlas-avatar__initials" aria-hidden="true">
           {text}
         </span>
       ) : (
-        <User className="nova-avatar__icon" aria-hidden="true" />
+        <User className="atlas-avatar__icon" aria-hidden="true" />
       )}
-      {status && <span className={cx('nova-avatar__status', `nova-avatar__status--${status}`)} aria-hidden="true" />}
+      {status && <span className={cx('atlas-avatar__status', `atlas-avatar__status--${status}`)} aria-hidden="true" />}
     </span>
   );
 }
@@ -62,11 +62,11 @@ export function AvatarGroup({ children, max = 4, size = 'medium', ...rest }: Ava
   const visible = children.slice(0, max);
   const overflow = children.length - visible.length;
   return (
-    <div className="nova-avatar-group" role="group" aria-label={rest['aria-label']}>
+    <div className="atlas-avatar-group" role="group" aria-label={rest['aria-label']}>
       {visible}
       {overflow > 0 && (
-        <span className={cx('nova-avatar', `nova-avatar--${size}`, 'nova-avatar--circle', 'nova-avatar--overflow')} role="img" aria-label={`${overflow} more`}>
-          <span className="nova-avatar__initials" aria-hidden="true">
+        <span className={cx('atlas-avatar', `atlas-avatar--${size}`, 'atlas-avatar--circle', 'atlas-avatar--overflow')} role="img" aria-label={`${overflow} more`}>
+          <span className="atlas-avatar__initials" aria-hidden="true">
             +{overflow}
           </span>
         </span>

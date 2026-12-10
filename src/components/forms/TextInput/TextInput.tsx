@@ -32,16 +32,16 @@ const TextInputControl = forwardRef<HTMLInputElement, Omit<TextInputProps, keyof
 ) {
   const field = useFieldControlProps({ id, required, disabled, invalid, 'aria-describedby': ariaDescribedBy });
   return (
-    <div className={cx('nova-input-shell', `nova-input-shell--${size}`, field.invalid && 'nova-input-shell--invalid', field.disabled && 'nova-input-shell--disabled', className)}>
+    <div className={cx('atlas-input-shell', `atlas-input-shell--${size}`, field.invalid && 'atlas-input-shell--invalid', field.disabled && 'atlas-input-shell--disabled', className)}>
       {leadingIcon && (
-        <span className="nova-input-shell__icon" aria-hidden="true">
+        <span className="atlas-input-shell__icon" aria-hidden="true">
           {leadingIcon}
         </span>
       )}
       <input
         ref={ref}
         type={type}
-        className="nova-input"
+        className="atlas-input"
         id={field.id}
         required={field.required}
         disabled={field.disabled}
@@ -49,9 +49,9 @@ const TextInputControl = forwardRef<HTMLInputElement, Omit<TextInputProps, keyof
         aria-describedby={field['aria-describedby']}
         {...rest}
       />
-      {suffix && <span className="nova-input-shell__suffix">{suffix}</span>}
+      {suffix && <span className="atlas-input-shell__suffix">{suffix}</span>}
       {trailingIcon && (
-        <span className="nova-input-shell__icon" aria-hidden="true">
+        <span className="atlas-input-shell__icon" aria-hidden="true">
           {trailingIcon}
         </span>
       )}

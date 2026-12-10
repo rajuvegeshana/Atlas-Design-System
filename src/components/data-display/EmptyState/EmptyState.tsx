@@ -21,16 +21,16 @@ export interface EmptyStateProps {
 export function EmptyState({ icon, title, description, action, secondaryAction, kind = 'first-use', size = 'default', headingLevel = 3 }: EmptyStateProps) {
   const H = `h${headingLevel}` as const;
   return (
-    <div className={cx('nova-empty', `nova-empty--${kind}`, `nova-empty--${size}`)}>
+    <div className={cx('atlas-empty', `atlas-empty--${kind}`, `atlas-empty--${size}`)}>
       {icon && (
-        <div className="nova-empty__icon" aria-hidden="true">
+        <div className="atlas-empty__icon" aria-hidden="true">
           {icon}
         </div>
       )}
-      <H className="nova-empty__title">{title}</H>
-      {description && <p className="nova-empty__description">{description}</p>}
+      <H className="atlas-empty__title">{title}</H>
+      {description && <p className="atlas-empty__description">{description}</p>}
       {(action || secondaryAction) && (
-        <div className="nova-empty__actions">
+        <div className="atlas-empty__actions">
           {action}
           {secondaryAction}
         </div>

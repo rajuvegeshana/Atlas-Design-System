@@ -1,8 +1,8 @@
-.nova-button-group { display: inline-flex; flex-wrap: wrap; gap: var(--nova-space-inline-sm); }
-.nova-button-group--vertical { flex-direction: column; align-items: stretch; }
-.nova-button-group--attached { gap: 0; flex-wrap: nowrap; }
-.nova-button-group--attached.nova-button-group--horizontal > .nova-button:not(:first-child) { border-start-start-radius: 0; border-end-start-radius: 0; margin-inline-start: calc(var(--nova-border-width-default) * -1); }
-.nova-button-group--attached.nova-button-group--horizontal > .nova-button:not(:last-child) { border-start-end-radius: 0; border-end-end-radius: 0; }
-.nova-button-group--attached.nova-button-group--vertical > .nova-button:not(:first-child) { border-start-start-radius: 0; border-start-end-radius: 0; margin-block-start: calc(var(--nova-border-width-default) * -1); }
-.nova-button-group--attached.nova-button-group--vertical > .nova-button:not(:last-child) { border-end-start-radius: 0; border-end-end-radius: 0; }
-.nova-button-group--attached > .nova-button:focus-visible { z-index: 1; }
+.atlas-button-group { display: inline-flex; flex-wrap: wrap; gap: var(--atlas-space-inline-sm); }
+.atlas-button-group--vertical { flex-direction: column; align-items: stretch; }
+.atlas-button-group--attached { gap: 0; flex-wrap: nowrap; }
+.atlas-button-group--attached.atlas-button-group--horizontal > .atlas-button:not(:first-child) { border-start-start-radius: 0; border-end-start-radius: 0; margin-inline-start: calc(var(--atlas-border-width-default) * -1); }
+.atlas-button-group--attached.atlas-button-group--horizontal > .atlas-button:not(:last-child) { border-start-end-radius: 0; border-end-end-radius: 0; }
+.atlas-button-group--attached.atlas-button-group--vertical > .atlas-button:not(:first-child) { border-start-start-radius: 0; border-start-end-radius: 0; margin-block-start: calc(var(--atlas-border-width-default) * -1); }
+.atlas-button-group--attached.atlas-button-group--vertical > .atlas-button:not(:last-child) { border-end-start-radius: 0; border-end-end-radius: 0; }
+.atlas-button-group--attached > .atlas-button:focus-visible { z-index: 1; }

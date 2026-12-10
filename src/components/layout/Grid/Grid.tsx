@@ -25,7 +25,7 @@ export function Grid({ columns = { mobile: 1, tablet: 2, desktop: 3 }, minItemWi
   const tablet = c.tablet ?? mobile;
   const desktop = c.desktop ?? tablet;
   const vars = { '--_cols-m': mobile, '--_cols-t': tablet, '--_cols-d': desktop, ...(minItemWidth ? { '--_min': minItemWidth } : null), ...style } as CSSProperties;
-  return <Tag className={cx('nova-grid', `nova-grid--gap-${gap}`, minItemWidth && 'nova-grid--auto', className)} style={vars} {...rest} />;
+  return <Tag className={cx('atlas-grid', `atlas-grid--gap-${gap}`, minItemWidth && 'atlas-grid--auto', className)} style={vars} {...rest} />;
 }
 
 export interface GridItemProps extends HTMLAttributes<HTMLDivElement> {
@@ -36,5 +36,5 @@ export interface GridItemProps extends HTMLAttributes<HTMLDivElement> {
 export function GridItem({ span = 1, className, style, ...rest }: GridItemProps) {
   const s = typeof span === 'number' ? { mobile: span, tablet: span, desktop: span } : span;
   const vars = { '--_span-m': s.mobile ?? 1, '--_span-t': s.tablet ?? s.mobile ?? 1, '--_span-d': s.desktop ?? s.tablet ?? s.mobile ?? 1, ...style } as CSSProperties;
-  return <div className={cx('nova-grid__item', className)} style={vars} {...rest} />;
+  return <div className={cx('atlas-grid__item', className)} style={vars} {...rest} />;
 }

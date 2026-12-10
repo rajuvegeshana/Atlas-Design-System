@@ -25,9 +25,9 @@ export default meta;
 
 export const SideBySide: StoryObj = {
   render: () => (
-    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 22rem), 1fr))', gap: 'var(--nova-space-stack-lg)' }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 22rem), 1fr))', gap: 'var(--atlas-space-stack-lg)' }}>
       {(['light', 'dark'] as const).map((t) => (
-        <div key={t} data-theme={t} style={{ padding: 'var(--nova-space-inset-xl)', background: 'var(--nova-color-background-secondary)', borderRadius: 'var(--nova-radius-container)' }}>
+        <div key={t} data-theme={t} style={{ padding: 'var(--atlas-space-inset-xl)', background: 'var(--atlas-color-background-secondary)', borderRadius: 'var(--atlas-radius-container)' }}>
           <Sample />
         </div>
       ))}

@@ -143,8 +143,8 @@ export function changeSummary(version = changelog[0].version, audience: 'designe
   const deprecated = entry.changes.filter((c) => c.kind === 'Deprecated');
   const fixed = entry.changes.filter((c) => c.kind === 'Fixed');
   if (audience === 'leadership')
-    return `NOVA ${entry.version} (${entry.type}) shipped ${entry.date}. ${added.length} additions, ${fixed.length} fixes, ${breaking.length} breaking changes. ${breaking.length ? 'Teams need to plan migration work.' : 'No migration work required.'}`;
-  const lines = [`NOVA ${entry.version} — ${entry.summary}`, ''];
+    return `Atlas ${entry.version} (${entry.type}) shipped ${entry.date}. ${added.length} additions, ${fixed.length} fixes, ${breaking.length} breaking changes. ${breaking.length ? 'Teams need to plan migration work.' : 'No migration work required.'}`;
+  const lines = [`Atlas ${entry.version} — ${entry.summary}`, ''];
   if (breaking.length) lines.push('⚠ Action required:', ...breaking.map((c) => `• ${c.text}`), '');
   if (added.length) lines.push(audience === 'designers' ? 'New in the Figma library and code:' : 'New:', ...added.map((c) => `• ${c.text}`), '');
   if (deprecated.length) lines.push('Deprecated (still works, plan to migrate):', ...deprecated.map((c) => `• ${c.text}`), '');
@@ -196,7 +196,7 @@ export function designCodeConsistency(list: ComponentDoc[] = registry): Finding[
 export const promptTemplates: Record<string, string> = {
   docs: `You are a design-system technical writer. Using ONLY the facts in <registry>, write usage documentation for {{component}} with sections: Overview, When to use, When not to use, Do/Don't, Accessibility, Figma↔React mapping. Do not invent props. Flag any gaps as TODO.\n<registry>{{registry_json}}</registry>`,
   naming: `Given the raw value {{value}} used for "{{context}}", and the token list in <tokens>, recommend the best existing SEMANTIC token. If none fits, propose a new semantic name following category.concept.variant.state and justify it. Never recommend a primitive for component use.\n<tokens>{{semantic_tokens}}</tokens>`,
-  audit: `Audit these component docs against the NOVA review checklist. Return JSON findings {severity, component, message}. Treat the deterministic findings in <baseline> as ground truth and add only issues they cannot detect (unclear guidance, inconsistent tone, missing edge cases).\n<baseline>{{rule_findings}}</baseline>`,
+  audit: `Audit these component docs against the Atlas review checklist. Return JSON findings {severity, component, message}. Treat the deterministic findings in <baseline> as ground truth and add only issues they cannot detect (unclear guidance, inconsistent tone, missing edge cases).\n<baseline>{{rule_findings}}</baseline>`,
   duplicates: `Here are two component specs. Decide if they solve the same user problem. Answer: DUPLICATE, OVERLAP (recommend composition), or DISTINCT, with a one-paragraph rationale referencing props and use cases.`,
   a11y: `Generate a WCAG 2.2 AA test checklist for {{component}} ({{wai_pattern}} pattern). Include keyboard, screen reader (VoiceOver/NVDA expected announcements), contrast, target size, reflow and motion checks. Base it on <baseline>.`,
   changes: `Rewrite this changelog for {{audience}}. Lead with required actions, keep each bullet under 20 words, no marketing language.\n<changelog>{{entry}}</changelog>`,

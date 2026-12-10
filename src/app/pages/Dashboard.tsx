@@ -9,9 +9,9 @@ import { DemoLabel, PageHeader, StatusBadge } from '../docs-ui';
 function Metric({ label, value, hint, demo }: { label: string; value: string | number; hint?: string; demo?: boolean }) {
   return (
     <Card padding="compact" className="docs-metric">
-      <p className="nova-text-label-sm nova-text-secondary">{label}</p>
+      <p className="atlas-text-label-sm atlas-text-secondary">{label}</p>
       <p className="docs-metric__value">{value}</p>
-      {hint && <p className="nova-text-body-sm nova-text-secondary">{hint}</p>}
+      {hint && <p className="atlas-text-body-sm atlas-text-secondary">{hint}</p>}
       {demo && <DemoLabel>Demo data</DemoLabel>}
     </Card>
   );
@@ -61,7 +61,7 @@ export function Dashboard() {
       <PageHeader
         eyebrow="Management"
         title="System dashboard"
-        lead="Health of the NOVA library: lifecycle, coverage, adoption and incoming work."
+        lead="Health of the Atlas library: lifecycle, coverage, adoption and incoming work."
         meta={<DemoLabel>Adoption, dates, owners and proposals are demonstration data. Counts are computed from source.</DemoLabel>}
       />
       <Grid columns={{ mobile: 2, tablet: 3, desktop: 6 }} gap="md">
@@ -76,13 +76,13 @@ export function Dashboard() {
         <Panel title="Documentation coverage">
           <Stack gap="md">
             <Progress label="Complete documentation" value={docsComplete} max={registry.length} showValue valueText={`${docsComplete} of ${registry.length} (${pct(docsComplete)}%)`} tone="success" />
-            <p className="nova-text-secondary">Partial: {registry.filter((d) => d.meta.docs === 'partial').map((d) => d.name).join(', ') || 'none'}.</p>
+            <p className="atlas-text-secondary">Partial: {registry.filter((d) => d.meta.docs === 'partial').map((d) => d.name).join(', ') || 'none'}.</p>
           </Stack>
         </Panel>
         <Panel title="Accessibility review">
           <Stack gap="md">
             <Progress label="Review passed" value={a11yPassed} max={registry.length} showValue valueText={`${a11yPassed} of ${registry.length} (${pct(a11yPassed)}%)`} tone={a11yPassed === registry.length ? 'success' : 'warning'} />
-            <p className="nova-text-secondary">In review: {registry.filter((d) => d.meta.a11y === 'in-review').map((d) => d.name).join(', ') || 'none'}.</p>
+            <p className="atlas-text-secondary">In review: {registry.filter((d) => d.meta.a11y === 'in-review').map((d) => d.name).join(', ') || 'none'}.</p>
           </Stack>
         </Panel>
         <Panel title="Pending proposals" flush>
@@ -109,9 +109,9 @@ export function Dashboard() {
             {recent.map((d) => (
               <li key={d.id}>
                 <span>
-                  <Link href={`#/components/${d.id}`}>{d.name}</Link> <span className="nova-text-secondary">v{d.version}</span>
+                  <Link href={`#/components/${d.id}`}>{d.name}</Link> <span className="atlas-text-secondary">v{d.version}</span>
                 </span>
-                <time className="nova-text-secondary" dateTime={d.lastUpdated}>{d.lastUpdated}</time>
+                <time className="atlas-text-secondary" dateTime={d.lastUpdated}>{d.lastUpdated}</time>
               </li>
             ))}
             <li>
@@ -128,7 +128,7 @@ export function Dashboard() {
           <Select size="small" label="Documentation" hideLabel value={docs} onChange={(e) => setDocs(e.target.value)} options={[{ value: 'all', label: 'Any docs status' }, { value: 'complete', label: 'Docs complete' }, { value: 'partial', label: 'Docs partial' }, { value: 'missing', label: 'Docs missing' }]} />
           <Select size="small" label="Accessibility" hideLabel value={a11y} onChange={(e) => setA11y(e.target.value)} options={[{ value: 'all', label: 'Any a11y status' }, { value: 'passed', label: 'A11y passed' }, { value: 'in-review', label: 'A11y in review' }, { value: 'not-started', label: 'A11y not started' }]} />
         </div>
-        <p className="nova-visually-hidden" aria-live="polite">{filtered.length} components match</p>
+        <p className="atlas-visually-hidden" aria-live="polite">{filtered.length} components match</p>
         <Table<ComponentDoc>
           caption="Component inventory"
           hideCaption
@@ -151,7 +151,7 @@ export function Dashboard() {
         />
       </Panel>
       <Alert tone="info" title="How these numbers would be produced in production">
-        Lifecycle, version and docs status come from the registry in this repo. Adoption would come from a nightly scan of product repositories for <code>@nova/design-system</code> imports plus Figma Library Analytics (inserts and detaches per component), joined by component name.
+        Lifecycle, version and docs status come from the registry in this repo. Adoption would come from a nightly scan of product repositories for <code>@atlas/design-system</code> imports plus Figma Library Analytics (inserts and detaches per component), joined by component name.
       </Alert>
     </div>
   );

@@ -25,20 +25,20 @@ export interface NotificationProps {
 export function Notification({ title, description, timestamp, dateTime, unread, media, actions, href, onClick }: NotificationProps) {
   const Title = href ? 'a' : onClick ? 'button' : 'span';
   return (
-    <article className={cx('nova-notification', unread && 'nova-notification--unread')}>
-      {media && <div className="nova-notification__media">{media}</div>}
-      <div className="nova-notification__content">
-        <Title className="nova-notification__title" {...(href ? { href } : {})} {...(onClick ? { onClick, type: 'button' as const } : {})}>
-          {unread && <span className="nova-visually-hidden">Unread: </span>}
+    <article className={cx('atlas-notification', unread && 'atlas-notification--unread')}>
+      {media && <div className="atlas-notification__media">{media}</div>}
+      <div className="atlas-notification__content">
+        <Title className="atlas-notification__title" {...(href ? { href } : {})} {...(onClick ? { onClick, type: 'button' as const } : {})}>
+          {unread && <span className="atlas-visually-hidden">Unread: </span>}
           {title}
         </Title>
-        {description && <p className="nova-notification__description">{description}</p>}
-        <time className="nova-notification__time" dateTime={dateTime}>
+        {description && <p className="atlas-notification__description">{description}</p>}
+        <time className="atlas-notification__time" dateTime={dateTime}>
           {timestamp}
         </time>
-        {actions && <div className="nova-notification__actions">{actions}</div>}
+        {actions && <div className="atlas-notification__actions">{actions}</div>}
       </div>
-      {unread && <span className="nova-notification__dot" aria-hidden="true" />}
+      {unread && <span className="atlas-notification__dot" aria-hidden="true" />}
     </article>
   );
 }
@@ -51,7 +51,7 @@ export interface NotificationListProps {
 /** Semantic feed container for Notification items. */
 export function NotificationList({ label, children }: NotificationListProps) {
   return (
-    <div role="feed" aria-label={label} className="nova-notification-list">
+    <div role="feed" aria-label={label} className="atlas-notification-list">
       {children}
     </div>
   );

@@ -73,7 +73,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
         { name: 'footer', type: 'boolean', default: true },
       ],
       render: (p) => (
-        <div style={{ maxWidth: 'var(--nova-modal-width-small)' }}>
+        <div style={{ maxWidth: 'var(--atlas-modal-width-small)' }}>
           <Card variant={p.variant as never} padding={p.padding as never} interactive={p.interactive as boolean}>
             <CardHeader
               title={String(p.title)}
@@ -188,7 +188,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
         { name: 'placement', type: 'select', options: ['top', 'bottom', 'start', 'end'], default: 'top' },
       ],
       render: (p) => (
-        <div style={{ padding: 'var(--nova-space-stack-xl)' }}>
+        <div style={{ padding: 'var(--atlas-space-stack-xl)' }}>
           <Tooltip content={String(p.content)} placement={p.placement as never}>
             <IconButton icon={<Copy />} label="Copy API key" variant="outline" />
           </Tooltip>

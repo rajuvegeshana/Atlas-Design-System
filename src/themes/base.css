@@ -1,4 +1,4 @@
-/* NOVA base layer: reset + global typography + focus. Only tokens, no raw values. */
+/* Atlas base layer: reset + global typography + focus. Only tokens, no raw values. */
 @import '../tokens/generated/tokens.css';
 
 *,
@@ -14,11 +14,11 @@ html {
 
 body {
   margin: 0;
-  font-family: var(--nova-font-role-body);
-  font-size: var(--nova-typography-body-md-font-size);
-  line-height: var(--nova-typography-body-md-line-height);
-  color: var(--nova-color-text-primary);
-  background: var(--nova-color-background-secondary);
+  font-family: var(--atlas-font-role-body);
+  font-size: var(--atlas-typography-body-md-font-size);
+  line-height: var(--atlas-typography-body-md-line-height);
+  color: var(--atlas-color-text-primary);
+  background: var(--atlas-color-background-secondary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-feature-settings: 'cv11', 'ss01';
@@ -39,14 +39,14 @@ img, svg {
 }
 
 code, kbd, pre {
-  font-family: var(--nova-font-role-code);
-  font-size: var(--nova-typography-code-font-size);
+  font-family: var(--atlas-font-role-code);
+  font-size: var(--atlas-typography-code-font-size);
 }
 
 /* One focus treatment for the whole system: visible only for keyboard users. */
 :focus-visible {
-  outline: var(--nova-focus-ring-width) solid var(--nova-color-border-focus);
-  outline-offset: var(--nova-focus-ring-offset);
+  outline: var(--atlas-focus-ring-width) solid var(--atlas-color-border-focus);
+  outline-offset: var(--atlas-focus-ring-offset);
 }
 
 :focus:not(:focus-visible) {
@@ -54,16 +54,16 @@ code, kbd, pre {
 }
 
 ::selection {
-  background: var(--nova-color-background-selected);
-  color: var(--nova-color-text-primary);
+  background: var(--atlas-color-background-selected);
+  color: var(--atlas-color-text-primary);
 }
 
-.nova-visually-hidden {
+.atlas-visually-hidden {
   position: absolute !important;
-  width: 1px; /* nova-allow: visually-hidden pattern */
-  height: 1px; /* nova-allow: visually-hidden pattern */
+  width: 1px; /* atlas-allow: visually-hidden pattern */
+  height: 1px; /* atlas-allow: visually-hidden pattern */
   padding: 0;
-  margin: -1px; /* nova-allow: visually-hidden pattern */
+  margin: -1px; /* atlas-allow: visually-hidden pattern */
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
@@ -71,15 +71,15 @@ code, kbd, pre {
 }
 
 /* Typography utility classes mirror the semantic type roles 1:1 (and the Figma text styles). */
-.nova-text-display { font-size: var(--nova-typography-display-font-size); line-height: var(--nova-typography-display-line-height); font-weight: var(--nova-typography-display-font-weight); letter-spacing: var(--nova-typography-display-letter-spacing); }
-.nova-text-heading-xl { font-size: var(--nova-typography-heading-xl-font-size); line-height: var(--nova-typography-heading-xl-line-height); font-weight: var(--nova-typography-heading-xl-font-weight); letter-spacing: var(--nova-typography-heading-xl-letter-spacing); }
-.nova-text-heading-lg { font-size: var(--nova-typography-heading-lg-font-size); line-height: var(--nova-typography-heading-lg-line-height); font-weight: var(--nova-typography-heading-lg-font-weight); letter-spacing: var(--nova-typography-heading-lg-letter-spacing); }
-.nova-text-heading-md { font-size: var(--nova-typography-heading-md-font-size); line-height: var(--nova-typography-heading-md-line-height); font-weight: var(--nova-typography-heading-md-font-weight); letter-spacing: var(--nova-typography-heading-md-letter-spacing); }
-.nova-text-heading-sm { font-size: var(--nova-typography-heading-sm-font-size); line-height: var(--nova-typography-heading-sm-line-height); font-weight: var(--nova-typography-heading-sm-font-weight); }
-.nova-text-body-lg { font-size: var(--nova-typography-body-lg-font-size); line-height: var(--nova-typography-body-lg-line-height); }
-.nova-text-body-md { font-size: var(--nova-typography-body-md-font-size); line-height: var(--nova-typography-body-md-line-height); }
-.nova-text-body-sm { font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); }
-.nova-text-label-md { font-size: var(--nova-typography-label-md-font-size); line-height: var(--nova-typography-label-md-line-height); font-weight: var(--nova-typography-label-md-font-weight); }
-.nova-text-label-sm { font-size: var(--nova-typography-label-sm-font-size); line-height: var(--nova-typography-label-sm-line-height); font-weight: var(--nova-typography-label-sm-font-weight); }
-.nova-text-overline { font-size: var(--nova-typography-overline-font-size); line-height: var(--nova-typography-overline-line-height); font-weight: var(--nova-typography-overline-font-weight); letter-spacing: var(--nova-typography-overline-letter-spacing); text-transform: uppercase; }
-.nova-text-secondary { color: var(--nova-color-text-secondary); }
+.atlas-text-display { font-size: var(--atlas-typography-display-font-size); line-height: var(--atlas-typography-display-line-height); font-weight: var(--atlas-typography-display-font-weight); letter-spacing: var(--atlas-typography-display-letter-spacing); }
+.atlas-text-heading-xl { font-size: var(--atlas-typography-heading-xl-font-size); line-height: var(--atlas-typography-heading-xl-line-height); font-weight: var(--atlas-typography-heading-xl-font-weight); letter-spacing: var(--atlas-typography-heading-xl-letter-spacing); }
+.atlas-text-heading-lg { font-size: var(--atlas-typography-heading-lg-font-size); line-height: var(--atlas-typography-heading-lg-line-height); font-weight: var(--atlas-typography-heading-lg-font-weight); letter-spacing: var(--atlas-typography-heading-lg-letter-spacing); }
+.atlas-text-heading-md { font-size: var(--atlas-typography-heading-md-font-size); line-height: var(--atlas-typography-heading-md-line-height); font-weight: var(--atlas-typography-heading-md-font-weight); letter-spacing: var(--atlas-typography-heading-md-letter-spacing); }
+.atlas-text-heading-sm { font-size: var(--atlas-typography-heading-sm-font-size); line-height: var(--atlas-typography-heading-sm-line-height); font-weight: var(--atlas-typography-heading-sm-font-weight); }
+.atlas-text-body-lg { font-size: var(--atlas-typography-body-lg-font-size); line-height: var(--atlas-typography-body-lg-line-height); }
+.atlas-text-body-md { font-size: var(--atlas-typography-body-md-font-size); line-height: var(--atlas-typography-body-md-line-height); }
+.atlas-text-body-sm { font-size: var(--atlas-typography-body-sm-font-size); line-height: var(--atlas-typography-body-sm-line-height); }
+.atlas-text-label-md { font-size: var(--atlas-typography-label-md-font-size); line-height: var(--atlas-typography-label-md-line-height); font-weight: var(--atlas-typography-label-md-font-weight); }
+.atlas-text-label-sm { font-size: var(--atlas-typography-label-sm-font-size); line-height: var(--atlas-typography-label-sm-line-height); font-weight: var(--atlas-typography-label-sm-font-weight); }
+.atlas-text-overline { font-size: var(--atlas-typography-overline-font-size); line-height: var(--atlas-typography-overline-line-height); font-weight: var(--atlas-typography-overline-font-weight); letter-spacing: var(--atlas-typography-overline-letter-spacing); text-transform: uppercase; }
+.atlas-text-secondary { color: var(--atlas-color-text-secondary); }

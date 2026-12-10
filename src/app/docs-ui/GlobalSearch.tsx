@@ -100,7 +100,7 @@ export function GlobalSearch() {
           ))}
         </ul>
       )}
-      <span className="nova-visually-hidden" aria-live="polite">
+      <span className="atlas-visually-hidden" aria-live="polite">
         {open && query ? `${results.length} results` : ''}
       </span>
     </div>

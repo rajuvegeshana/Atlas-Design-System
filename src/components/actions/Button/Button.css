@@ -1,14 +1,14 @@
-.nova-button {
-  --_bg: var(--nova-button-primary-background);
-  --_bg-hover: var(--nova-button-primary-background-hover);
-  --_bg-active: var(--nova-button-primary-background-active);
-  --_fg: var(--nova-button-primary-text);
-  --_border: var(--nova-button-primary-border);
-  --_height: var(--nova-button-medium-height);
-  --_px: var(--nova-button-medium-padding-inline);
-  --_fs: var(--nova-button-medium-font-size);
-  --_gap: var(--nova-button-medium-gap);
-  --_icon: var(--nova-button-medium-icon-size);
+.atlas-button {
+  --_bg: var(--atlas-button-primary-background);
+  --_bg-hover: var(--atlas-button-primary-background-hover);
+  --_bg-active: var(--atlas-button-primary-background-active);
+  --_fg: var(--atlas-button-primary-text);
+  --_border: var(--atlas-button-primary-border);
+  --_height: var(--atlas-button-medium-height);
+  --_px: var(--atlas-button-medium-padding-inline);
+  --_fs: var(--atlas-button-medium-font-size);
+  --_gap: var(--atlas-button-medium-gap);
+  --_icon: var(--atlas-button-medium-icon-size);
 
   position: relative;
   display: inline-flex;
@@ -17,57 +17,57 @@
   gap: var(--_gap);
   min-height: var(--_height);
   padding-inline: var(--_px);
-  border: var(--nova-border-width-default) solid var(--_border);
-  border-radius: var(--nova-button-radius);
+  border: var(--atlas-border-width-default) solid var(--_border);
+  border-radius: var(--atlas-button-radius);
   background: var(--_bg);
   color: var(--_fg);
   font-size: var(--_fs);
-  font-weight: var(--nova-button-font-weight);
-  line-height: var(--nova-typography-label-md-line-height);
+  font-weight: var(--atlas-button-font-weight);
+  line-height: var(--atlas-typography-label-md-line-height);
   white-space: nowrap;
   cursor: pointer;
   user-select: none;
   text-decoration: none;
   transition:
-    background-color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard),
-    border-color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard),
-    color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard);
+    background-color var(--atlas-motion-duration-fast) var(--atlas-motion-easing-standard),
+    border-color var(--atlas-motion-duration-fast) var(--atlas-motion-easing-standard),
+    color var(--atlas-motion-duration-fast) var(--atlas-motion-easing-standard);
 }
 
-.nova-button:hover:not(:disabled):not([aria-disabled='true']) { background: var(--_bg-hover); }
-.nova-button:active:not(:disabled):not([aria-disabled='true']) { background: var(--_bg-active); }
-.nova-button:focus-visible { outline-color: var(--nova-button-focus-ring); }
+.atlas-button:hover:not(:disabled):not([aria-disabled='true']) { background: var(--_bg-hover); }
+.atlas-button:active:not(:disabled):not([aria-disabled='true']) { background: var(--_bg-active); }
+.atlas-button:focus-visible { outline-color: var(--atlas-button-focus-ring); }
 
-.nova-button:disabled {
-  background: var(--nova-button-disabled-background);
-  color: var(--nova-button-disabled-text);
+.atlas-button:disabled {
+  background: var(--atlas-button-disabled-background);
+  color: var(--atlas-button-disabled-text);
   border-color: transparent;
   cursor: not-allowed;
 }
-.nova-button--ghost:disabled { background: transparent; }
-.nova-button--loading { cursor: progress; }
+.atlas-button--ghost:disabled { background: transparent; }
+.atlas-button--loading { cursor: progress; }
 
-.nova-button__icon {
+.atlas-button__icon {
   display: inline-flex;
   flex-shrink: 0;
   width: var(--_icon);
   height: var(--_icon);
 }
-.nova-button__icon svg { width: 100%; height: 100%; }
-.nova-button__label { overflow: hidden; text-overflow: ellipsis; }
-.nova-button--full-width { display: flex; width: 100%; }
+.atlas-button__icon svg { width: 100%; height: 100%; }
+.atlas-button__label { overflow: hidden; text-overflow: ellipsis; }
+.atlas-button--full-width { display: flex; width: 100%; }
 
 /* Variants: each just remaps the private custom properties to its component tokens. */
-.nova-button--secondary { --_bg: var(--nova-button-secondary-background); --_bg-hover: var(--nova-button-secondary-background-hover); --_bg-active: var(--nova-button-secondary-background-active); --_fg: var(--nova-button-secondary-text); --_border: var(--nova-button-secondary-border); }
-.nova-button--tertiary { --_bg: var(--nova-button-tertiary-background); --_bg-hover: var(--nova-button-tertiary-background-hover); --_bg-active: var(--nova-button-tertiary-background-active); --_fg: var(--nova-button-tertiary-text); --_border: var(--nova-button-tertiary-border); }
-.nova-button--outline { --_bg: var(--nova-button-outline-background); --_bg-hover: var(--nova-button-outline-background-hover); --_bg-active: var(--nova-button-outline-background-active); --_fg: var(--nova-button-outline-text); --_border: var(--nova-button-outline-border); }
-.nova-button--ghost { --_bg: var(--nova-button-ghost-background); --_bg-hover: var(--nova-button-ghost-background-hover); --_bg-active: var(--nova-button-ghost-background-active); --_fg: var(--nova-button-ghost-text); --_border: var(--nova-button-ghost-border); }
-.nova-button--destructive { --_bg: var(--nova-button-destructive-background); --_bg-hover: var(--nova-button-destructive-background-hover); --_bg-active: var(--nova-button-destructive-background-active); --_fg: var(--nova-button-destructive-text); --_border: var(--nova-button-destructive-border); }
+.atlas-button--secondary { --_bg: var(--atlas-button-secondary-background); --_bg-hover: var(--atlas-button-secondary-background-hover); --_bg-active: var(--atlas-button-secondary-background-active); --_fg: var(--atlas-button-secondary-text); --_border: var(--atlas-button-secondary-border); }
+.atlas-button--tertiary { --_bg: var(--atlas-button-tertiary-background); --_bg-hover: var(--atlas-button-tertiary-background-hover); --_bg-active: var(--atlas-button-tertiary-background-active); --_fg: var(--atlas-button-tertiary-text); --_border: var(--atlas-button-tertiary-border); }
+.atlas-button--outline { --_bg: var(--atlas-button-outline-background); --_bg-hover: var(--atlas-button-outline-background-hover); --_bg-active: var(--atlas-button-outline-background-active); --_fg: var(--atlas-button-outline-text); --_border: var(--atlas-button-outline-border); }
+.atlas-button--ghost { --_bg: var(--atlas-button-ghost-background); --_bg-hover: var(--atlas-button-ghost-background-hover); --_bg-active: var(--atlas-button-ghost-background-active); --_fg: var(--atlas-button-ghost-text); --_border: var(--atlas-button-ghost-border); }
+.atlas-button--destructive { --_bg: var(--atlas-button-destructive-background); --_bg-hover: var(--atlas-button-destructive-background-hover); --_bg-active: var(--atlas-button-destructive-background-active); --_fg: var(--atlas-button-destructive-text); --_border: var(--atlas-button-destructive-border); }
 
 /* Sizes */
-.nova-button--small { --_height: var(--nova-button-small-height); --_px: var(--nova-button-small-padding-inline); --_fs: var(--nova-button-small-font-size); --_gap: var(--nova-button-small-gap); --_icon: var(--nova-button-small-icon-size); }
-.nova-button--large { --_height: var(--nova-button-large-height); --_px: var(--nova-button-large-padding-inline); --_fs: var(--nova-button-large-font-size); --_gap: var(--nova-button-large-gap); --_icon: var(--nova-button-large-icon-size); }
+.atlas-button--small { --_height: var(--atlas-button-small-height); --_px: var(--atlas-button-small-padding-inline); --_fs: var(--atlas-button-small-font-size); --_gap: var(--atlas-button-small-gap); --_icon: var(--atlas-button-small-icon-size); }
+.atlas-button--large { --_height: var(--atlas-button-large-height); --_px: var(--atlas-button-large-padding-inline); --_fs: var(--atlas-button-large-font-size); --_gap: var(--atlas-button-large-gap); --_icon: var(--atlas-button-large-icon-size); }
 
 @media (forced-colors: active) {
-  .nova-button { border-color: ButtonText; }
+  .atlas-button { border-color: ButtonText; }
 }

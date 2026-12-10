@@ -40,14 +40,14 @@ export function SplitButton({
   className,
 }: SplitButtonProps) {
   return (
-    <div role="group" className={cx('nova-split-button', className)}>
-      <Button variant={variant} size={size} leadingIcon={leadingIcon} onClick={onClick} disabled={disabled} loading={loading} className="nova-split-button__main">
+    <div role="group" className={cx('atlas-split-button', className)}>
+      <Button variant={variant} size={size} leadingIcon={leadingIcon} onClick={onClick} disabled={disabled} loading={loading} className="atlas-split-button__main">
         {children}
       </Button>
       <DropdownMenu
         align="end"
         items={items}
-        trigger={<IconButton icon={<ChevronDown />} label={menuLabel} variant={variant} size={size} disabled={disabled || loading} className="nova-split-button__toggle" />}
+        trigger={<IconButton icon={<ChevronDown />} label={menuLabel} variant={variant} size={size} disabled={disabled || loading} className="atlas-split-button__toggle" />}
       />
     </div>
   );

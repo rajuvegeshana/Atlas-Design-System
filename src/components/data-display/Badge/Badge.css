@@ -1,36 +1,36 @@
-.nova-badge {
-  --_bg: var(--nova-badge-neutral-background);
-  --_fg: var(--nova-badge-neutral-text);
-  --_solid: var(--nova-color-background-inverse);
-  --_on-solid: var(--nova-color-text-inverse);
-  --_border: var(--nova-color-border-default);
-  --_dot: var(--nova-color-icon-secondary);
+.atlas-badge {
+  --_bg: var(--atlas-badge-neutral-background);
+  --_fg: var(--atlas-badge-neutral-text);
+  --_solid: var(--atlas-color-background-inverse);
+  --_on-solid: var(--atlas-color-text-inverse);
+  --_border: var(--atlas-color-border-default);
+  --_dot: var(--atlas-color-icon-secondary);
   display: inline-flex;
   align-items: center;
-  gap: var(--nova-space-inline-xs);
+  gap: var(--atlas-space-inline-xs);
   max-width: 100%;
-  padding-inline: var(--nova-space-inset-sm);
-  min-height: var(--nova-control-icon-lg);
-  border: var(--nova-border-width-default) solid transparent;
-  border-radius: var(--nova-badge-radius);
+  padding-inline: var(--atlas-space-inset-sm);
+  min-height: var(--atlas-control-icon-lg);
+  border: var(--atlas-border-width-default) solid transparent;
+  border-radius: var(--atlas-badge-radius);
   background: var(--_bg);
   color: var(--_fg);
-  font-size: var(--nova-typography-label-sm-font-size);
-  line-height: var(--nova-typography-label-sm-line-height);
-  font-weight: var(--nova-typography-label-sm-font-weight);
+  font-size: var(--atlas-typography-label-sm-font-size);
+  line-height: var(--atlas-typography-label-sm-line-height);
+  font-weight: var(--atlas-typography-label-sm-font-weight);
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-.nova-badge--small { padding-inline: var(--nova-space-inset-xs); min-height: var(--nova-control-icon-md); }
-.nova-badge--solid { background: var(--_solid); color: var(--_on-solid); }
-.nova-badge--outline { background: transparent; border-color: var(--_border); }
-.nova-badge__dot { width: var(--nova-space-inset-sm); height: var(--nova-space-inset-sm); border-radius: var(--nova-radius-pill); background: var(--_dot); }
-.nova-badge--solid .nova-badge__dot { background: currentColor; }
-.nova-badge__icon { display: inline-flex; width: var(--nova-typography-label-sm-line-height); height: var(--nova-typography-label-sm-line-height); }
-.nova-badge__icon svg { width: 100%; height: 100%; }
-.nova-badge--brand { --_bg: var(--nova-badge-brand-background); --_fg: var(--nova-badge-brand-text); --_solid: var(--nova-color-action-primary-default); --_on-solid: var(--nova-color-text-on-action); --_border: var(--nova-color-border-selected); --_dot: var(--nova-color-action-primary-default); }
-.nova-badge--success { --_bg: var(--nova-color-feedback-success-background); --_fg: var(--nova-color-feedback-success-text); --_solid: var(--nova-color-feedback-success-solid); --_on-solid: var(--nova-color-feedback-success-on-solid); --_border: var(--nova-color-feedback-success-border); --_dot: var(--nova-color-feedback-success-icon); }
-.nova-badge--warning { --_bg: var(--nova-color-feedback-warning-background); --_fg: var(--nova-color-feedback-warning-text); --_solid: var(--nova-color-feedback-warning-solid); --_on-solid: var(--nova-color-feedback-warning-on-solid); --_border: var(--nova-color-feedback-warning-border); --_dot: var(--nova-color-feedback-warning-icon); }
-.nova-badge--error { --_bg: var(--nova-color-feedback-error-background); --_fg: var(--nova-color-feedback-error-text); --_solid: var(--nova-color-feedback-error-solid); --_on-solid: var(--nova-color-feedback-error-on-solid); --_border: var(--nova-color-feedback-error-border); --_dot: var(--nova-color-feedback-error-icon); }
-.nova-badge--info { --_bg: var(--nova-color-feedback-info-background); --_fg: var(--nova-color-feedback-info-text); --_solid: var(--nova-color-feedback-info-solid); --_on-solid: var(--nova-color-feedback-info-on-solid); --_border: var(--nova-color-feedback-info-border); --_dot: var(--nova-color-feedback-info-icon); }
-.nova-badge--outline { color: var(--_fg); }
+.atlas-badge--small { padding-inline: var(--atlas-space-inset-xs); min-height: var(--atlas-control-icon-md); }
+.atlas-badge--solid { background: var(--_solid); color: var(--_on-solid); }
+.atlas-badge--outline { background: transparent; border-color: var(--_border); }
+.atlas-badge__dot { width: var(--atlas-space-inset-sm); height: var(--atlas-space-inset-sm); border-radius: var(--atlas-radius-pill); background: var(--_dot); }
+.atlas-badge--solid .atlas-badge__dot { background: currentColor; }
+.atlas-badge__icon { display: inline-flex; width: var(--atlas-typography-label-sm-line-height); height: var(--atlas-typography-label-sm-line-height); }
+.atlas-badge__icon svg { width: 100%; height: 100%; }
+.atlas-badge--brand { --_bg: var(--atlas-badge-brand-background); --_fg: var(--atlas-badge-brand-text); --_solid: var(--atlas-color-action-primary-default); --_on-solid: var(--atlas-color-text-on-action); --_border: var(--atlas-color-border-selected); --_dot: var(--atlas-color-action-primary-default); }
+.atlas-badge--success { --_bg: var(--atlas-color-feedback-success-background); --_fg: var(--atlas-color-feedback-success-text); --_solid: var(--atlas-color-feedback-success-solid); --_on-solid: var(--atlas-color-feedback-success-on-solid); --_border: var(--atlas-color-feedback-success-border); --_dot: var(--atlas-color-feedback-success-icon); }
+.atlas-badge--warning { --_bg: var(--atlas-color-feedback-warning-background); --_fg: var(--atlas-color-feedback-warning-text); --_solid: var(--atlas-color-feedback-warning-solid); --_on-solid: var(--atlas-color-feedback-warning-on-solid); --_border: var(--atlas-color-feedback-warning-border); --_dot: var(--atlas-color-feedback-warning-icon); }
+.atlas-badge--error { --_bg: var(--atlas-color-feedback-error-background); --_fg: var(--atlas-color-feedback-error-text); --_solid: var(--atlas-color-feedback-error-solid); --_on-solid: var(--atlas-color-feedback-error-on-solid); --_border: var(--atlas-color-feedback-error-border); --_dot: var(--atlas-color-feedback-error-icon); }
+.atlas-badge--info { --_bg: var(--atlas-color-feedback-info-background); --_fg: var(--atlas-color-feedback-info-text); --_solid: var(--atlas-color-feedback-info-solid); --_on-solid: var(--atlas-color-feedback-info-on-solid); --_border: var(--atlas-color-feedback-info-border); --_dot: var(--atlas-color-feedback-info-icon); }
+.atlas-badge--outline { color: var(--_fg); }

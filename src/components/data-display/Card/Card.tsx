@@ -27,7 +27,7 @@ let warned = false;
 export function warnDeprecatedElevated() {
   if (!warned && import.meta.env?.DEV) {
     warned = true;
-    console.warn('[NOVA] Card `elevated` is deprecated since 1.4.0 and will be removed in 2.0.0. Use variant="elevated". See /governance/migration.');
+    console.warn('[Atlas] Card `elevated` is deprecated since 1.4.0 and will be removed in 2.0.0. Use variant="elevated". See /governance/migration.');
   }
 }
 
@@ -41,7 +41,7 @@ export const Card = forwardRef<HTMLElement, CardProps>(function Card(
   return (
     <Tag
       ref={ref as never}
-      className={cx('nova-card', `nova-card--${variant}`, `nova-card--padding-${padding}`, interactive && 'nova-card--interactive', className)}
+      className={cx('atlas-card', `atlas-card--${variant}`, `atlas-card--padding-${padding}`, interactive && 'atlas-card--interactive', className)}
       {...rest}
     >
       {children}
@@ -65,29 +65,29 @@ export interface CardHeaderProps extends Omit<HTMLAttributes<HTMLDivElement>, 't
 export function CardHeader({ title, subtitle, action, media, href, headingLevel = 3, className, ...rest }: CardHeaderProps) {
   const H = `h${headingLevel}` as const;
   return (
-    <div className={cx('nova-card__header', className)} {...rest}>
-      {media && <div className="nova-card__media">{media}</div>}
-      <div className="nova-card__titles">
-        <H className="nova-card__title">
+    <div className={cx('atlas-card__header', className)} {...rest}>
+      {media && <div className="atlas-card__media">{media}</div>}
+      <div className="atlas-card__titles">
+        <H className="atlas-card__title">
           {href ? (
-            <a href={href} className="nova-card__link">
+            <a href={href} className="atlas-card__link">
               {title}
             </a>
           ) : (
             title
           )}
         </H>
-        {subtitle && <p className="nova-card__subtitle">{subtitle}</p>}
+        {subtitle && <p className="atlas-card__subtitle">{subtitle}</p>}
       </div>
-      {action && <div className="nova-card__action">{action}</div>}
+      {action && <div className="atlas-card__action">{action}</div>}
     </div>
   );
 }
 
 export function CardBody({ className, ...rest }: HTMLAttributes<HTMLDivElement>) {
-  return <div className={cx('nova-card__body', className)} {...rest} />;
+  return <div className={cx('atlas-card__body', className)} {...rest} />;
 }
 
 export function CardFooter({ className, ...rest }: HTMLAttributes<HTMLDivElement>) {
-  return <div className={cx('nova-card__footer', className)} {...rest} />;
+  return <div className={cx('atlas-card__footer', className)} {...rest} />;
 }

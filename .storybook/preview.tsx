@@ -6,7 +6,7 @@ import { ToastProvider } from '../src/components';
 const preview: Preview = {
   globalTypes: {
     theme: {
-      description: 'NOVA theme (sets data-theme, exactly as the app does)',
+      description: 'Atlas theme (sets data-theme, exactly as the app does)',
       toolbar: { title: 'Theme', icon: 'mirror', items: [{ value: 'light', title: 'Light' }, { value: 'dark', title: 'Dark' }], dynamicTitle: true },
     },
   },
@@ -17,7 +17,7 @@ const preview: Preview = {
       document.documentElement.setAttribute('data-theme', theme);
       return (
         <ToastProvider>
-          <div style={{ padding: 'var(--nova-space-inset-xl)', background: 'var(--nova-color-background-primary)', color: 'var(--nova-color-text-primary)', minHeight: '100%' }}>
+          <div style={{ padding: 'var(--atlas-space-inset-xl)', background: 'var(--atlas-color-background-primary)', color: 'var(--atlas-color-text-primary)', minHeight: '100%' }}>
             <Story />
           </div>
         </ToastProvider>

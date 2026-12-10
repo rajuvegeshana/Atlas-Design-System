@@ -52,11 +52,11 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       ref={ref}
       type={type}
       className={cx(
-        'nova-button',
-        `nova-button--${variant}`,
-        `nova-button--${size}`,
-        fullWidth && 'nova-button--full-width',
-        loading && 'nova-button--loading',
+        'atlas-button',
+        `atlas-button--${variant}`,
+        `atlas-button--${size}`,
+        fullWidth && 'atlas-button--full-width',
+        loading && 'atlas-button--loading',
         className,
       )}
       disabled={disabled}
@@ -72,17 +72,17 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       {...rest}
     >
       {loading ? (
-        <Spinner size={size} className="nova-button__icon" label={loadingLabel} />
+        <Spinner size={size} className="atlas-button__icon" label={loadingLabel} />
       ) : (
         leadingIcon && (
-          <span className="nova-button__icon" aria-hidden="true">
+          <span className="atlas-button__icon" aria-hidden="true">
             {leadingIcon}
           </span>
         )
       )}
-      <span className="nova-button__label">{children}</span>
+      <span className="atlas-button__label">{children}</span>
       {trailingIcon && !loading && (
-        <span className="nova-button__icon" aria-hidden="true">
+        <span className="atlas-button__icon" aria-hidden="true">
           {trailingIcon}
         </span>
       )}

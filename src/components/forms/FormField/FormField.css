@@ -1,20 +1,20 @@
-.nova-field { display: flex; flex-direction: column; gap: var(--nova-field-gap); min-width: 0; }
-.nova-field__label {
-  font-size: var(--nova-typography-label-md-font-size);
-  line-height: var(--nova-typography-label-md-line-height);
-  font-weight: var(--nova-typography-label-md-font-weight);
-  color: var(--nova-field-label);
+.atlas-field { display: flex; flex-direction: column; gap: var(--atlas-field-gap); min-width: 0; }
+.atlas-field__label {
+  font-size: var(--atlas-typography-label-md-font-size);
+  line-height: var(--atlas-typography-label-md-line-height);
+  font-weight: var(--atlas-typography-label-md-font-weight);
+  color: var(--atlas-field-label);
 }
-.nova-field__required { color: var(--nova-field-required); }
-.nova-field__optional { color: var(--nova-field-helper); font-weight: var(--nova-typography-body-md-font-weight); }
-.nova-field__helper,
-.nova-field__error {
+.atlas-field__required { color: var(--atlas-field-required); }
+.atlas-field__optional { color: var(--atlas-field-helper); font-weight: var(--atlas-typography-body-md-font-weight); }
+.atlas-field__helper,
+.atlas-field__error {
   display: flex;
-  gap: var(--nova-space-inline-xs);
-  font-size: var(--nova-typography-body-sm-font-size);
-  line-height: var(--nova-typography-body-sm-line-height);
-  color: var(--nova-field-helper);
+  gap: var(--atlas-space-inline-xs);
+  font-size: var(--atlas-typography-body-sm-font-size);
+  line-height: var(--atlas-typography-body-sm-line-height);
+  color: var(--atlas-field-helper);
 }
-.nova-field__error { color: var(--nova-field-error); font-weight: var(--nova-typography-label-sm-font-weight); }
-.nova-field__error-icon { flex-shrink: 0; width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); }
-.nova-field--disabled .nova-field__label { color: var(--nova-color-text-disabled); }
+.atlas-field__error { color: var(--atlas-field-error); font-weight: var(--atlas-typography-label-sm-font-weight); }
+.atlas-field__error-icon { flex-shrink: 0; width: var(--atlas-control-icon-sm); height: var(--atlas-control-icon-sm); }
+.atlas-field--disabled .atlas-field__label { color: var(--atlas-color-text-disabled); }

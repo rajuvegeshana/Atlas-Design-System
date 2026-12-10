@@ -32,7 +32,7 @@ function SettingsForm() {
         )}
         <Grid columns={{ mobile: 1, tablet: 2 }} gap="md">
           <TextInput id="pattern-name" name="name" label="Workspace name" required error={errors.name} defaultValue="" />
-          <TextInput id="pattern-slug" name="slug" label="URL slug" required suffix=".nova.app" error={errors.slug} helperText="Lowercase letters, numbers and hyphens." />
+          <TextInput id="pattern-slug" name="slug" label="URL slug" required suffix=".atlas.app" error={errors.slug} helperText="Lowercase letters, numbers and hyphens." />
         </Grid>
         <Select name="region" label="Data region" defaultValue="eu" options={[{ value: 'eu', label: 'Europe (Frankfurt)' }, { value: 'us', label: 'United States (Virginia)' }]} />
         <Textarea name="description" label="Description" showOptional showCount maxLength={160} />
@@ -149,9 +149,9 @@ export function Patterns() {
             ['Page-level', 'Product-owned layouts that assemble patterns with real data. Not part of the library.', 'Billing settings page, Service overview'],
           ].map(([t, b, e]) => (
             <Card key={t} padding="compact" variant="filled">
-              <h3 className="nova-text-heading-sm">{t}</h3>
-              <p className="nova-text-secondary">{b}</p>
-              <p className="nova-text-body-sm"><strong>e.g.</strong> {e}</p>
+              <h3 className="atlas-text-heading-sm">{t}</h3>
+              <p className="atlas-text-secondary">{b}</p>
+              <p className="atlas-text-body-sm"><strong>e.g.</strong> {e}</p>
             </Card>
           ))}
         </Grid>
@@ -163,7 +163,7 @@ export function Patterns() {
   {errors && <Alert tone="error" live="assertive" title="Fix 2 fields to continue">…links to fields…</Alert>}
   <Grid columns={{ mobile: 1, tablet: 2 }} gap="md">
     <TextInput label="Workspace name" required error={errors.name} />
-    <TextInput label="URL slug" suffix=".nova.app" error={errors.slug} />
+    <TextInput label="URL slug" suffix=".atlas.app" error={errors.slug} />
   </Grid>
   <ButtonGroup aria-label="Form actions">…</ButtonGroup>
 </form>`} label="Form pattern" />

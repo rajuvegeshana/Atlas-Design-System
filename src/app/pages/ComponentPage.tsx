@@ -33,7 +33,7 @@ function Playground({ doc }: { doc: ComponentDoc }) {
     <div className="docs-playground">
       <div className="docs-playground__stage">
         <div className="docs-playground__toolbar">
-          <span className="nova-text-label-sm nova-text-secondary">Preview</span>
+          <span className="atlas-text-label-sm atlas-text-secondary">Preview</span>
           <Stack direction="horizontal" gap="sm">
             <Select
               size="small"
@@ -57,7 +57,7 @@ function Playground({ doc }: { doc: ComponentDoc }) {
         </div>
       </div>
       <aside className="docs-playground__controls">
-        <h2 className="nova-text-label-md">Properties</h2>
+        <h2 className="atlas-text-label-md">Properties</h2>
         <Controls doc={doc} values={values} onChange={(name, v) => setValues((s) => ({ ...s, [name]: v }))} />
       </aside>
       <div className="docs-playground__code">
@@ -72,7 +72,7 @@ function TokenTab({ doc }: { doc: ComponentDoc }) {
   if (!list.length) return <p>No dedicated tokens.</p>;
   return (
     <Stack gap="md">
-      <p className="nova-text-secondary">
+      <p className="atlas-text-secondary">
         {list.length} tokens. Each component token aliases a semantic token, which aliases a primitive. Change the semantic layer and every component updates; change a component token to affect only {doc.name}.
       </p>
       <KeyValueTable
@@ -141,11 +141,11 @@ export function ComponentPage({ id }: { id: string }) {
               <Stack gap="lg">
                 <div className="docs-two-col">
                   <div>
-                    <h3 className="nova-text-heading-sm">When to use</h3>
+                    <h3 className="atlas-text-heading-sm">When to use</h3>
                     <ul className="docs-list">{doc.whenToUse.map((w) => <li key={w}>{w}</li>)}</ul>
                   </div>
                   <div>
-                    <h3 className="nova-text-heading-sm">When not to use</h3>
+                    <h3 className="atlas-text-heading-sm">When not to use</h3>
                     <ul className="docs-list">{doc.whenNotToUse.map((w) => <li key={w}>{w}</li>)}</ul>
                   </div>
                 </div>
@@ -167,7 +167,7 @@ export function ComponentPage({ id }: { id: string }) {
                   <KeyValueTable caption="Keyboard interactions" head={['Keys', 'Action']} rows={doc.accessibility.keyboard.map((k) => [<kbd key="k">{k.keys}</kbd>, k.action])} />
                 )}
                 <ul className="docs-list">{doc.accessibility.notes.map((n) => <li key={n}>{n}</li>)}</ul>
-                <p className="nova-text-secondary">
+                <p className="atlas-text-secondary">
                   Review status: <strong>{doc.meta.a11y}</strong>. Automated checks run in Storybook (axe) and unit tests; see the <Link href="#/accessibility">accessibility report</Link> for what was tested manually.
                 </p>
               </Stack>
@@ -181,7 +181,7 @@ export function ComponentPage({ id }: { id: string }) {
               <Stack gap="md">
                 {FIGMA_BUILT[doc.figma.componentSet] ? (
                   <Alert tone="success" title="Built in the Figma library">
-                    {FIGMA_BUILT[doc.figma.componentSet]} variants, bound to NOVA variables. {FIGMA_FILE_URL && <Link href={FIGMA_FILE_URL} external>Open the Figma file</Link>}
+                    {FIGMA_BUILT[doc.figma.componentSet]} variants, bound to Atlas variables. {FIGMA_FILE_URL && <Link href={FIGMA_FILE_URL} external>Open the Figma file</Link>}
                   </Alert>
                 ) : (
                   <Alert tone="info" title="Specification only">This component set is specified here but not yet built in the Figma file.</Alert>
@@ -207,7 +207,7 @@ export function ComponentPage({ id }: { id: string }) {
             label: 'API',
             content: (
               <Stack gap="md">
-                <p className="nova-text-secondary">Playground-exposed props. Full TypeScript interfaces (with JSDoc) are generated in Storybook’s Docs tab.</p>
+                <p className="atlas-text-secondary">Playground-exposed props. Full TypeScript interfaces (with JSDoc) are generated in Storybook’s Docs tab.</p>
                 <KeyValueTable
                   caption={`${doc.name} props`}
                   head={['Prop', 'Type', 'Default']}

@@ -308,13 +308,13 @@ export const feedbackDocs: ComponentDoc[] = [
             unread={p.unread as boolean}
             media={<Avatar name="Jonas Weber" size="medium" decorative />}
             title="Jonas Weber requested your review on “Migrate tokens to v2”"
-            description="3 files changed in nova-tokens"
+            description="3 files changed in atlas-tokens"
             timestamp="12 minutes ago"
             dateTime="2026-12-10T13:50:00Z"
             href="#pr"
             actions={p.actions ? <><Button size="small" variant="outline">Review</Button><Button size="small" variant="ghost">Dismiss</Button></> : undefined}
           />
-          <Notification media={<Avatar name="System" size="medium" decorative />} title="NOVA 1.4.0 was released" description="Adds Split Button (experimental) and dark-mode elevation fixes." timestamp="Yesterday" href="#release" />
+          <Notification media={<Avatar name="System" size="medium" decorative />} title="Atlas 1.4.0 was released" description="Adds Split Button (experimental) and dark-mode elevation fixes." timestamp="Yesterday" href="#release" />
           <Notification media={<GitPullRequest />} title="Proposal “Combobox” moved to Design review" timestamp="2 days ago" href="#proposal" />
         </NotificationList>
       ),

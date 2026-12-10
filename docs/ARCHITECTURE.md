@@ -39,7 +39,7 @@ figma/                build ledger: node and collection IDs in the Figma file
 
 | Tier | Rule | Examples |
 | --- | --- | --- |
-| Primitive | Renders one semantic element and owns its tokens. No other NOVA components inside. | Button, Badge, Checkbox, Spinner, Divider |
+| Primitive | Renders one semantic element and owns its tokens. No other Atlas components inside. | Button, Badge, Checkbox, Spinner, Divider |
 | Composite | Composes primitives and adds behaviour. | IconButton, SplitButton, TextInput (FormField + input), Table (Checkbox + Spinner), Modal (Overlay + IconButton) |
 | Pattern | A documented arrangement of composites for a recurring problem, sometimes shipped as a component. | ConfirmationDialog, EmptyState, NavigationMenu, form validation pattern |
 | Page level | Templates in the docs portal: dashboard, settings and list pages. Not exported. | `src/app/pages/*` |
@@ -61,7 +61,7 @@ Internal primitives that are not exported keep complex behaviour in one place. `
 
 ## Theming and modes
 
-- `data-theme="light" | "dark"` on `<html>` is set before first paint by an inline script that reads `localStorage['nova-theme']`, falling back to `prefers-color-scheme`. `ThemeProvider` keeps it in sync.
+- `data-theme="light" | "dark"` on `<html>` is set before first paint by an inline script that reads `localStorage['atlas-theme']`, falling back to `prefers-color-scheme`. `ThemeProvider` keeps it in sync.
 - Responsive tokens (page margin, gutter, section gap, display type) change at the md and lg breakpoints through media queries. Figma mirrors these as Layout modes (Mobile, Tablet, Desktop).
 - `prefers-reduced-motion` maps motion durations to 0, except `motion.duration.loop` (spinners), which slows rather than stops so loading stays perceivable.
 

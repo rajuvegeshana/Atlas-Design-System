@@ -42,10 +42,10 @@ const SelectControl = forwardRef<HTMLSelectElement, Omit<SelectProps, keyof Fiel
   const field = useFieldControlProps({ id, required, disabled, invalid, 'aria-describedby': ariaDescribedBy });
   const uncontrolledDefault = value === undefined && defaultValue === undefined && placeholder ? '' : defaultValue;
   return (
-    <div className={cx('nova-input-shell', 'nova-select-shell', `nova-input-shell--${size}`, field.invalid && 'nova-input-shell--invalid', field.disabled && 'nova-input-shell--disabled', className)}>
+    <div className={cx('atlas-input-shell', 'atlas-select-shell', `atlas-input-shell--${size}`, field.invalid && 'atlas-input-shell--invalid', field.disabled && 'atlas-input-shell--disabled', className)}>
       <select
         ref={ref}
-        className="nova-input nova-select"
+        className="atlas-input atlas-select"
         id={field.id}
         required={field.required}
         disabled={field.disabled}
@@ -66,7 +66,7 @@ const SelectControl = forwardRef<HTMLSelectElement, Omit<SelectProps, keyof Fiel
           </option>
         ))}
       </select>
-      <ChevronDown className="nova-select__chevron" aria-hidden="true" />
+      <ChevronDown className="atlas-select__chevron" aria-hidden="true" />
     </div>
   );
 });

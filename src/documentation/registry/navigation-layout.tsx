@@ -5,13 +5,13 @@ import type { ComponentDoc } from './types';
 import { sampleRowActions } from './actions';
 
 const demoBox = (label: string) => (
-  <div style={{ padding: 'var(--nova-space-inset-md)', background: 'var(--nova-color-background-selected)', color: 'var(--nova-color-text-selected)', borderRadius: 'var(--nova-radius-control)', textAlign: 'center', fontWeight: 'var(--nova-typography-label-md-font-weight)' as never }}>{label}</div>
+  <div style={{ padding: 'var(--atlas-space-inset-md)', background: 'var(--atlas-color-background-selected)', color: 'var(--atlas-color-text-selected)', borderRadius: 'var(--atlas-radius-control)', textAlign: 'center', fontWeight: 'var(--atlas-typography-label-md-font-weight)' as never }}>{label}</div>
 );
 
 function SidebarDemo({ collapsed }: { collapsed: boolean }) {
   const [active, setActive] = useState('overview');
   return (
-    <div style={{ height: 'calc(var(--nova-width-overlay-sm) - var(--nova-space-stack-xl))', border: 'var(--nova-border-width-default) solid var(--nova-color-border-default)', borderRadius: 'var(--nova-radius-container)', overflow: 'hidden', display: 'inline-flex' }}>
+    <div style={{ height: 'calc(var(--atlas-width-overlay-sm) - var(--atlas-space-stack-xl))', border: 'var(--atlas-border-width-default) solid var(--atlas-color-border-default)', borderRadius: 'var(--atlas-radius-container)', overflow: 'hidden', display: 'inline-flex' }}>
       <SidebarNav
         collapsed={collapsed}
         activeId={active}
@@ -197,7 +197,7 @@ export const navigationDocs: ComponentDoc[] = [
     playground: {
       controls: [{ name: 'actions', type: 'boolean', default: true }],
       render: (p) => (
-        <div style={{ border: 'var(--nova-border-width-default) solid var(--nova-color-border-default)', borderRadius: 'var(--nova-radius-container)', minHeight: 'var(--nova-width-tooltip)' }}>
+        <div style={{ border: 'var(--atlas-border-width-default) solid var(--atlas-color-border-default)', borderRadius: 'var(--atlas-radius-container)', minHeight: 'var(--atlas-width-tooltip)' }}>
           <NavigationMenu
             brand={<strong>Acme Cloud</strong>}
             activeId="products"
@@ -236,7 +236,7 @@ export const layoutDocs: ComponentDoc[] = [
     tokens: ['layout.page-margin'],
     figma: { componentSet: 'Layout / Container', properties: [{ name: 'Size', type: 'VARIANT', values: ['Small', 'Medium', 'Large', 'Full'], reactProp: 'size' }], nested: ['Uses Layout collection variables (Mobile/Tablet/Desktop modes) for padding'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 15 },
-    playground: { controls: [{ name: 'size', type: 'select', options: ['small', 'medium', 'large', 'full'], default: 'small' }], render: (p) => <div style={{ background: 'var(--nova-color-background-tertiary)', paddingBlock: 'var(--nova-space-inset-md)' }}><Container size={p.size as never}>{demoBox(`Container: ${p.size}`)}</Container></div>, code: (p) => `<Container as="main" size="${p.size}">\n  …\n</Container>` },
+    playground: { controls: [{ name: 'size', type: 'select', options: ['small', 'medium', 'large', 'full'], default: 'small' }], render: (p) => <div style={{ background: 'var(--atlas-color-background-tertiary)', paddingBlock: 'var(--atlas-space-inset-md)' }}><Container size={p.size as never}>{demoBox(`Container: ${p.size}`)}</Container></div>, code: (p) => `<Container as="main" size="${p.size}">\n  …\n</Container>` },
   },
   {
     id: 'stack',

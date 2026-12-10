@@ -1,6 +1,6 @@
-.nova-textarea-wrap { display: flex; flex-direction: column; gap: var(--nova-space-stack-xs); }
-.nova-textarea-shell { align-items: stretch; padding-block: var(--nova-space-inset-sm); }
-.nova-textarea { height: auto; min-height: var(--nova-control-height-lg); }
-.nova-textarea--resize-vertical { resize: vertical; }
-.nova-textarea--resize-none { resize: none; }
-.nova-textarea__count { align-self: flex-end; font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); color: var(--nova-color-text-secondary); font-variant-numeric: tabular-nums; }
+.atlas-textarea-wrap { display: flex; flex-direction: column; gap: var(--atlas-space-stack-xs); }
+.atlas-textarea-shell { align-items: stretch; padding-block: var(--atlas-space-inset-sm); }
+.atlas-textarea { height: auto; min-height: var(--atlas-control-height-lg); }
+.atlas-textarea--resize-vertical { resize: vertical; }
+.atlas-textarea--resize-none { resize: none; }
+.atlas-textarea__count { align-self: flex-end; font-size: var(--atlas-typography-body-sm-font-size); line-height: var(--atlas-typography-body-sm-line-height); color: var(--atlas-color-text-secondary); font-variant-numeric: tabular-nums; }

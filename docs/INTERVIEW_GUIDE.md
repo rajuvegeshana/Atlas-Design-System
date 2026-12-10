@@ -1,14 +1,14 @@
 # Interview guide: Senior Design System Designer
 
-How to present NOVA in an interview, what to show, and how to answer the questions it will raise. Every number here is measured from the repo or the Figma file. Adoption figures in the dashboard are demonstration data; say so if asked.
+How to present Atlas in an interview, what to show, and how to answer the questions it will raise. Every number here is measured from the repo or the Figma file. Adoption figures in the dashboard are demonstration data; say so if asked.
 
 ## The 60-second pitch
 
-> "NOVA is an enterprise design system I built end to end: foundations, a three-layer token architecture, 42 accessible React components, a documentation portal, Storybook, and a Figma library generated from the same tokens. The idea running through it is that drift between design and code should be impossible by construction, not caught in review. Tokens are authored once in the W3C format and compiled to CSS, TypeScript and Figma variables. One component registry drives the docs playground, the Storybook stories, the Figma property mapping and the accessibility tests. On top of that there is governance: contribution, versioning, deprecation and a management dashboard. Everything that can be checked automatically is: contrast, token layering, raw values in CSS, keyboard behaviour, axe, and a real-browser smoke test."
+> "Atlas is an enterprise design system I built end to end: foundations, a three-layer token architecture, 42 accessible React components, a documentation portal, Storybook, and a Figma library generated from the same tokens. The idea running through it is that drift between design and code should be impossible by construction, not caught in review. Tokens are authored once in the W3C format and compiled to CSS, TypeScript and Figma variables. One component registry drives the docs playground, the Storybook stories, the Figma property mapping and the accessibility tests. On top of that there is governance: contribution, versioning, deprecation and a management dashboard. Everything that can be checked automatically is: contrast, token layering, raw values in CSS, keyboard behaviour, axe, and a real-browser smoke test."
 
 ## A 10-minute walkthrough
 
-1. **Figma file, Cover → Foundations (2 min).** Show Semantic colour in Light and Dark. The same layers render both themes because the frame pins the collection mode. Open a variable: scopes and `var(--nova-…)` code syntax.
+1. **Figma file, Cover → Foundations (2 min).** Show Semantic colour in Light and Dark. The same layers render both themes because the frame pins the collection mode. Open a variable: scopes and `var(--atlas-…)` code syntax.
 2. **Button component set (2 min).** 90 variants, Variant × Size × State. Open the properties panel: Label, icon booleans with instance swap limited to the icon library, Loading. Select a fill: `button/primary/background` → `color/action/primary/default` → `blue/600`. Show the Light vs Dark frame.
 3. **Docs portal → Button page (2 min).** Change props in the playground and watch the code update. Open the Tokens tab (alias chains) and the Figma tab (property-to-prop table, marked "Built in the Figma library").
 4. **Tokens page (1 min).** Explorer, "How changes propagate", build rules.

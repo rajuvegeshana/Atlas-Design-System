@@ -34,7 +34,7 @@ One semantic version covers the package, the tokens and the Figma library.
 - Components are nouns in PascalCase (`DropdownMenu`). Figma uses the Title Case equivalent (`Dropdown Menu`).
 - Props are camelCase. Booleans read as adjectives (`disabled`, `fullWidth`). Variants use shared unions (`size: 'small' | 'medium' | 'large'`).
 - Tokens follow `{category}.{role}.{variant}.{state}` (see `docs/TOKENS.md`).
-- CSS classes are `nova-{block}__{element}--{modifier}`. Private custom properties are `--_name`.
+- CSS classes are `atlas-{block}__{element}--{modifier}`. Private custom properties are `--_name`.
 
 ## Review checklist (abbreviated)
 

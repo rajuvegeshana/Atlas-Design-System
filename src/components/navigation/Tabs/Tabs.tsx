@@ -44,10 +44,10 @@ export function Tabs({ items, value, defaultValue, onChange, activation = 'autom
   const onKeyDown = useRovingFocus({ orientation: 'horizontal', itemSelector: '[role="tab"]', onFocusItem });
 
   return (
-    <div className={cx('nova-tabs', `nova-tabs--${variant}`, fitted && 'nova-tabs--fitted', className)}>
+    <div className={cx('atlas-tabs', `atlas-tabs--${variant}`, fitted && 'atlas-tabs--fitted', className)}>
       {/* Tabs inside the list carry roving tabindex; the list itself is not a focus stop (APG tabs pattern). */}
       {/* eslint-disable-next-line jsx-a11y/interactive-supports-focus */}
-      <div ref={listRef} role="tablist" aria-label={rest['aria-label']} className="nova-tabs__list" onKeyDown={onKeyDown}>
+      <div ref={listRef} role="tablist" aria-label={rest['aria-label']} className="atlas-tabs__list" onKeyDown={onKeyDown}>
         {items.map((item) => {
           const isSelected = item.id === selected;
           return (
@@ -61,16 +61,16 @@ export function Tabs({ items, value, defaultValue, onChange, activation = 'autom
               aria-controls={`${base}-panel-${item.id}`}
               tabIndex={isSelected ? 0 : -1}
               disabled={item.disabled}
-              className="nova-tabs__tab"
+              className="atlas-tabs__tab"
               onClick={() => setSelected(item.id)}
             >
               {item.icon && (
-                <span className="nova-tabs__icon" aria-hidden="true">
+                <span className="atlas-tabs__icon" aria-hidden="true">
                   {item.icon}
                 </span>
               )}
               {item.label}
-              {item.count !== undefined && <span className="nova-tabs__count">{item.count}</span>}
+              {item.count !== undefined && <span className="atlas-tabs__count">{item.count}</span>}
             </button>
           );
         })}
@@ -83,7 +83,7 @@ export function Tabs({ items, value, defaultValue, onChange, activation = 'autom
           aria-labelledby={`${base}-tab-${item.id}`}
           hidden={item.id !== selected}
           tabIndex={0}
-          className="nova-tabs__panel"
+          className="atlas-tabs__panel"
         >
           {item.id === selected && item.content}
         </div>

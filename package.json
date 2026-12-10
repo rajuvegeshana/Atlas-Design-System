@@ -1,8 +1,8 @@
 {
-  "name": "@nova/design-system",
+  "name": "@atlas/design-system",
   "version": "1.4.0",
   "private": true,
-  "description": "NOVA Design System: tokens, React component library, documentation portal and governance model.",
+  "description": "Atlas Design System: tokens, React component library, documentation portal and governance model.",
   "type": "module",
   "scripts": {
     "dev": "npm run tokens && vite",

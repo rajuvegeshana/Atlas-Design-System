@@ -30,36 +30,36 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Che
   }, [indeterminate]);
 
   return (
-    <div className={cx('nova-check', disabled && 'nova-check--disabled', className)}>
-      <span className="nova-check__control">
+    <div className={cx('atlas-check', disabled && 'atlas-check--disabled', className)}>
+      <span className="atlas-check__control">
         <input
           ref={composeRefs(inner, ref)}
           type="checkbox"
           id={inputId}
-          className="nova-check__input"
+          className="atlas-check__input"
           disabled={disabled}
           aria-describedby={[errId, descId].filter(Boolean).join(' ') || undefined}
           aria-invalid={error ? true : undefined}
           {...rest}
         />
-        <span className={cx('nova-check__box', Boolean(error) && 'nova-check__box--invalid')} aria-hidden="true">
-          {indeterminate ? <Minus className="nova-check__mark" /> : <Check className="nova-check__mark" />}
+        <span className={cx('atlas-check__box', Boolean(error) && 'atlas-check__box--invalid')} aria-hidden="true">
+          {indeterminate ? <Minus className="atlas-check__mark" /> : <Check className="atlas-check__mark" />}
         </span>
       </span>
       {(label || description || error) && (
-        <span className="nova-check__text">
+        <span className="atlas-check__text">
           {label && (
-            <label htmlFor={inputId} className="nova-check__label">
+            <label htmlFor={inputId} className="atlas-check__label">
               {label}
             </label>
           )}
           {description && (
-            <span id={descId} className="nova-check__description">
+            <span id={descId} className="atlas-check__description">
               {description}
             </span>
           )}
           {error && (
-            <span id={errId} className="nova-check__error">
+            <span id={errId} className="atlas-check__error">
               {error}
             </span>
           )}

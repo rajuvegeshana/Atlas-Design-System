@@ -22,19 +22,19 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
   return (
     <a
       ref={ref}
-      className={cx('nova-link', `nova-link--${variant}`, className)}
+      className={cx('atlas-link', `atlas-link--${variant}`, className)}
       {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : null)}
       {...rest}
     >
       {children}
       {external ? (
         <>
-          <ExternalLink className="nova-link__icon" aria-hidden="true" />
-          <span className="nova-visually-hidden"> (opens in a new tab)</span>
+          <ExternalLink className="atlas-link__icon" aria-hidden="true" />
+          <span className="atlas-visually-hidden"> (opens in a new tab)</span>
         </>
       ) : (
         trailingIcon && (
-          <span className="nova-link__icon" aria-hidden="true">
+          <span className="atlas-link__icon" aria-hidden="true">
             {trailingIcon}
           </span>
         )

@@ -1,5 +1,5 @@
 /**
- * NOVA Design System public API. Import from '@nova/design-system' (here: '@/components').
+ * Atlas Design System public API. Import from '@atlas/design-system' (here: '@/components').
  * Internal primitives (Overlay, Spinner) are exported for composition but documented as internal.
  */
 // Actions

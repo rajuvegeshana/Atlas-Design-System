@@ -12,13 +12,13 @@ Components and app CSS use **semantic or component tokens only**. Primitives exi
 
 ## Naming
 
-`{category}.{role}.{variant}.{state}`, written in dot notation in JSON, `--nova-` kebab case in CSS and slash notation in Figma.
+`{category}.{role}.{variant}.{state}`, written in dot notation in JSON, `--atlas-` kebab case in CSS and slash notation in Figma.
 
 | JSON | CSS | Figma |
 | --- | --- | --- |
-| `color.text.secondary` | `--nova-color-text-secondary` | `Semantic / color/text/secondary` |
-| `button.medium.padding-inline` | `--nova-button-medium-padding-inline` | `Component / button/medium/padding-inline` |
-| `space.stack.md` | `--nova-space-stack-md` | `Layout / space/stack/md` |
+| `color.text.secondary` | `--atlas-color-text-secondary` | `Semantic / color/text/secondary` |
+| `button.medium.padding-inline` | `--atlas-button-medium-padding-inline` | `Component / button/medium/padding-inline` |
+| `space.stack.md` | `--atlas-space-stack-md` | `Layout / space/stack/md` |
 
 Rules: lower case. Roles before states (`border.focus`, not `focus.border`). Size scales are t-shirt sizes on semantic tokens and pixel values on primitives (`spacing.16`), so a primitive never lies about its value.
 
@@ -49,7 +49,7 @@ The build **fails** when:
 4. Two tokens share a name.
 5. An alias cannot be resolved.
 
-`npm run lint:tokens` then fails on any `--nova-*` reference in source that no token defines, and warns about unused tokens and duplicate primitive values.
+`npm run lint:tokens` then fails on any `--atlas-*` reference in source that no token defines, and warns about unused tokens and duplicate primitive values.
 
 ## Outputs
 

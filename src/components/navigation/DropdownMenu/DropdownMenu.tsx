@@ -158,7 +158,7 @@ export function DropdownMenu({ trigger, items, align = 'start', open: openProp, 
   };
 
   return (
-    <div ref={wrapperRef} className={cx('nova-menu-anchor', className)}>
+    <div ref={wrapperRef} className={cx('atlas-menu-anchor', className)}>
       {cloneElement(trigger, {
         ref: composeRefs(triggerRef, (trigger as unknown as { ref?: React.Ref<HTMLElement> }).ref),
         id: triggerId,
@@ -180,14 +180,14 @@ export function DropdownMenu({ trigger, items, align = 'start', open: openProp, 
           aria-labelledby={rest['aria-label'] ? undefined : triggerId}
           aria-label={rest['aria-label']}
           tabIndex={-1}
-          className={cx('nova-menu', `nova-menu--align-${align}`)}
+          className={cx('atlas-menu', `atlas-menu--align-${align}`)}
           onKeyDown={onMenuKeyDown}
         >
           {items.map((item) => {
-            if (item.type === 'separator') return <div key={item.id} role="separator" className="nova-menu__separator" />;
+            if (item.type === 'separator') return <div key={item.id} role="separator" className="atlas-menu__separator" />;
             if (item.type === 'label')
               return (
-                <div key={item.id} className="nova-menu__label" role="presentation">
+                <div key={item.id} className="atlas-menu__label" role="presentation">
                   {item.label}
                 </div>
               );
@@ -197,7 +197,7 @@ export function DropdownMenu({ trigger, items, align = 'start', open: openProp, 
                 role="menuitem"
                 tabIndex={-1}
                 aria-disabled={item.disabled || undefined}
-                className={cx('nova-menu__item', item.destructive && 'nova-menu__item--destructive')}
+                className={cx('atlas-menu__item', item.destructive && 'atlas-menu__item--destructive')}
                 onClick={() => select(item)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
@@ -207,16 +207,16 @@ export function DropdownMenu({ trigger, items, align = 'start', open: openProp, 
                 }}
               >
                 {item.icon && (
-                  <span className="nova-menu__icon" aria-hidden="true">
+                  <span className="atlas-menu__icon" aria-hidden="true">
                     {item.icon}
                   </span>
                 )}
-                <span className="nova-menu__text">
+                <span className="atlas-menu__text">
                   <span>{item.label}</span>
-                  {item.description && <span className="nova-menu__description">{item.description}</span>}
+                  {item.description && <span className="atlas-menu__description">{item.description}</span>}
                 </span>
                 {item.shortcut && (
-                  <kbd className="nova-menu__shortcut" aria-hidden="true">
+                  <kbd className="atlas-menu__shortcut" aria-hidden="true">
                     {item.shortcut}
                   </kbd>
                 )}

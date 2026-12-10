@@ -151,7 +151,7 @@
         "$value": "{duration.100}",
         "$description": "Hover and colour changes.",
         "$extensions": {
-          "nova": {
+          "atlas": {
             "reducedMotion": "0ms"
           }
         }
@@ -160,7 +160,7 @@
         "$value": "{duration.200}",
         "$description": "Small components entering: menus, tooltips.",
         "$extensions": {
-          "nova": {
+          "atlas": {
             "reducedMotion": "0ms"
           }
         }
@@ -169,7 +169,7 @@
         "$value": "{duration.300}",
         "$description": "Large surfaces entering: dialogs, drawers.",
         "$extensions": {
-          "nova": {
+          "atlas": {
             "reducedMotion": "0ms"
           }
         }
@@ -178,7 +178,7 @@
         "$value": "{duration.800}",
         "$description": "One cycle of a looping indicator (spinner, skeleton shimmer). Slowed, not removed, under reduced motion.",
         "$extensions": {
-          "nova": {
+          "atlas": {
             "reducedMotion": "1600ms"
           }
         }

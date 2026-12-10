@@ -16,7 +16,7 @@ describe('Button', () => {
 
   it('maps variant and size props to modifier classes', () => {
     render(<Button variant="destructive" size="large">Delete</Button>);
-    expect(screen.getByRole('button')).toHaveClass('nova-button--destructive', 'nova-button--large');
+    expect(screen.getByRole('button')).toHaveClass('atlas-button--destructive', 'atlas-button--large');
   });
 
   it('is activated with Enter and Space', async () => {
@@ -48,7 +48,7 @@ describe('Button', () => {
 
   it('hides decorative icons from assistive technology', () => {
     const { container } = render(<Button leadingIcon={<Plus />}>Add</Button>);
-    expect(container.querySelector('.nova-button__icon')).toHaveAttribute('aria-hidden', 'true');
+    expect(container.querySelector('.atlas-button__icon')).toHaveAttribute('aria-hidden', 'true');
     expect(screen.getByRole('button', { name: 'Add' })).toBeInTheDocument();
   });
 });

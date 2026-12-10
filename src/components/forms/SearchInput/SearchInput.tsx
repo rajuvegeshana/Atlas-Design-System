@@ -45,14 +45,14 @@ const SearchControl = forwardRef<HTMLInputElement, Omit<SearchInputProps, keyof 
     onChange?.(v);
   };
   return (
-    <div role="search" className={cx('nova-input-shell', `nova-input-shell--${size}`, 'nova-search', field.disabled && 'nova-input-shell--disabled', className)}>
-      <span className="nova-input-shell__icon" aria-hidden="true">
+    <div role="search" className={cx('atlas-input-shell', `atlas-input-shell--${size}`, 'atlas-search', field.disabled && 'atlas-input-shell--disabled', className)}>
+      <span className="atlas-input-shell__icon" aria-hidden="true">
         <Search />
       </span>
       <input
         ref={composeRefs(inputRef, ref)}
         type="search"
-        className="nova-input"
+        className="atlas-input"
         id={field.id}
         disabled={field.disabled}
         required={field.required}
@@ -74,7 +74,7 @@ const SearchControl = forwardRef<HTMLInputElement, Omit<SearchInputProps, keyof 
       {current && !field.disabled && (
         <button
           type="button"
-          className="nova-search__clear"
+          className="atlas-search__clear"
           aria-label={clearLabel}
           onClick={() => {
             update('');

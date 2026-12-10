@@ -20,12 +20,12 @@ export interface DataListProps {
 /** Key–value pairs (record details, metadata). Semantic <dl> so pairs are announced together. */
 export function DataList({ items, orientation = 'auto', dividers = true, className }: DataListProps) {
   return (
-    <dl className={cx('nova-data-list', `nova-data-list--${orientation}`, dividers && 'nova-data-list--dividers', className)}>
+    <dl className={cx('atlas-data-list', `atlas-data-list--${orientation}`, dividers && 'atlas-data-list--dividers', className)}>
       {items.map((item, i) => (
-        <div className="nova-data-list__row" key={i}>
-          <dt className="nova-data-list__label">{item.label}</dt>
-          <dd className="nova-data-list__value">{item.value}</dd>
-          {item.action && <dd className="nova-data-list__action">{item.action}</dd>}
+        <div className="atlas-data-list__row" key={i}>
+          <dt className="atlas-data-list__label">{item.label}</dt>
+          <dd className="atlas-data-list__value">{item.value}</dd>
+          {item.action && <dd className="atlas-data-list__action">{item.action}</dd>}
         </div>
       ))}
     </dl>

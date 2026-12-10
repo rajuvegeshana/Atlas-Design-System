@@ -27,7 +27,7 @@ export const Switch = forwardRef<HTMLButtonElement, SwitchProps>(function Switch
   const descId = description ? `${switchId}-desc` : undefined;
   const [on, setOn] = useControllableState(checked, defaultChecked, onChange);
   return (
-    <div className={cx('nova-switch', `nova-switch--label-${labelPosition}`, disabled && 'nova-switch--disabled', className)}>
+    <div className={cx('atlas-switch', `atlas-switch--label-${labelPosition}`, disabled && 'atlas-switch--disabled', className)}>
       <button
         ref={ref}
         type="button"
@@ -37,19 +37,19 @@ export const Switch = forwardRef<HTMLButtonElement, SwitchProps>(function Switch
         aria-labelledby={labelId}
         aria-describedby={descId}
         disabled={disabled}
-        className="nova-switch__track"
+        className="atlas-switch__track"
         onClick={() => setOn(!on)}
         {...rest}
       >
-        <span className="nova-switch__thumb" aria-hidden="true" />
+        <span className="atlas-switch__thumb" aria-hidden="true" />
       </button>
-      <span className="nova-switch__text">
+      <span className="atlas-switch__text">
         {/* Clicking the label toggles, matching native checkbox behaviour. */}
-        <label id={labelId} htmlFor={switchId} className="nova-switch__label">
+        <label id={labelId} htmlFor={switchId} className="atlas-switch__label">
           {label}
         </label>
         {description && (
-          <span id={descId} className="nova-switch__description">
+          <span id={descId} className="atlas-switch__description">
             {description}
           </span>
         )}

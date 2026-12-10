@@ -1,6 +1,6 @@
 # Accessibility
 
-**Target:** WCAG 2.2 Level AA. **Claim:** NOVA does not claim WCAG conformance. Conformance applies to complete pages and products, not to a component library. What is claimed is limited to the checks below.
+**Target:** WCAG 2.2 Level AA. **Claim:** Atlas does not claim WCAG conformance. Conformance applies to complete pages and products, not to a component library. What is claimed is limited to the checks below.
 
 ## Built into the primitives
 

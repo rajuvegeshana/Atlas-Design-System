@@ -55,8 +55,8 @@ export function Overlay({
 
   if (!open) return null;
   return createPortal(
-    <div ref={portalRef} className={cx('nova-overlay', `nova-overlay--${placement}`)}>
-      <div className="nova-overlay__scrim" aria-hidden="true" onClick={closeOnScrimClick ? onClose : undefined} />
+    <div ref={portalRef} className={cx('atlas-overlay', `atlas-overlay--${placement}`)}>
+      <div className="atlas-overlay__scrim" aria-hidden="true" onClick={closeOnScrimClick ? onClose : undefined} />
       <div
         ref={panelRef}
         role={role}
@@ -64,7 +64,7 @@ export function Overlay({
         aria-labelledby={labelledBy}
         aria-describedby={describedBy}
         tabIndex={-1}
-        className={cx('nova-overlay__panel', panelClassName)}
+        className={cx('atlas-overlay__panel', panelClassName)}
         onKeyDown={(e) => {
           if (e.key === 'Escape' && closeOnEscape) {
             e.stopPropagation();

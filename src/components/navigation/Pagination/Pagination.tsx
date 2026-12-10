@@ -35,38 +35,38 @@ export function Pagination({ totalPages, page, defaultPage = 1, onChange, siblin
   const range = getPageRange(current, totalPages, siblingCount);
   const go = (p: number) => setCurrent(Math.min(totalPages, Math.max(1, p)));
   return (
-    <nav aria-label="Pagination" className={cx('nova-pagination', className)}>
+    <nav aria-label="Pagination" className={cx('atlas-pagination', className)}>
       {totalItems !== undefined && pageSize && (
-        <p className="nova-pagination__summary" aria-live="polite">
+        <p className="atlas-pagination__summary" aria-live="polite">
           Showing {(current - 1) * pageSize + 1}–{Math.min(current * pageSize, totalItems)} of {totalItems}
         </p>
       )}
-      <ul className="nova-pagination__list">
+      <ul className="atlas-pagination__list">
         <li>
-          <button type="button" className="nova-pagination__item nova-pagination__step" onClick={() => go(current - 1)} disabled={current === 1} aria-label="Previous page">
+          <button type="button" className="atlas-pagination__item atlas-pagination__step" onClick={() => go(current - 1)} disabled={current === 1} aria-label="Previous page">
             <ChevronLeft aria-hidden="true" />
-            <span className="nova-pagination__step-label">Previous</span>
+            <span className="atlas-pagination__step-label">Previous</span>
           </button>
         </li>
         {range.map((p, i) =>
           p === 'ellipsis' ? (
-            <li key={`e${i}`} className="nova-pagination__ellipsis" aria-hidden="true">
+            <li key={`e${i}`} className="atlas-pagination__ellipsis" aria-hidden="true">
               …
             </li>
           ) : (
-            <li key={p} className="nova-pagination__page">
-              <button type="button" className="nova-pagination__item" aria-current={p === current ? 'page' : undefined} aria-label={`Page ${p}`} onClick={() => go(p)}>
+            <li key={p} className="atlas-pagination__page">
+              <button type="button" className="atlas-pagination__item" aria-current={p === current ? 'page' : undefined} aria-label={`Page ${p}`} onClick={() => go(p)}>
                 {p}
               </button>
             </li>
           ),
         )}
-        <li className="nova-pagination__mobile-status" aria-hidden="true">
+        <li className="atlas-pagination__mobile-status" aria-hidden="true">
           Page {current} of {totalPages}
         </li>
         <li>
-          <button type="button" className="nova-pagination__item nova-pagination__step" onClick={() => go(current + 1)} disabled={current === totalPages} aria-label="Next page">
-            <span className="nova-pagination__step-label">Next</span>
+          <button type="button" className="atlas-pagination__item atlas-pagination__step" onClick={() => go(current + 1)} disabled={current === totalPages} aria-label="Next page">
+            <span className="atlas-pagination__step-label">Next</span>
             <ChevronRight aria-hidden="true" />
           </button>
         </li>

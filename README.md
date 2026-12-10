@@ -1,4 +1,4 @@
-# NOVA Design System
+# Atlas Design System
 
 An enterprise design system: tokens, an accessible React component library, a documentation portal, Storybook and a generated Figma library. All of them come from one token source and one component registry.
 
@@ -9,7 +9,7 @@ An enterprise design system: tokens, an accessible React component library, a do
 | Area | What it contains | Where |
 | --- | --- | --- |
 | Tokens | 523 tokens in three layers (177 primitive → 185 semantic → 161 component), light and dark themes, mobile, tablet and desktop modes, reduced motion. Source format is W3C DTCG JSON. | `tokens/`, `scripts/build-tokens.mjs` |
-| Components | 42 React + TypeScript components in 6 categories (actions, forms, data display, feedback, navigation, layout). Plain CSS that uses only `--nova-*` variables. | `src/components/` |
+| Components | 42 React + TypeScript components in 6 categories (actions, forms, data display, feedback, navigation, layout). Plain CSS that uses only `--atlas-*` variables. | `src/components/` |
 | Docs portal | Foundations, token explorer, interactive playground for every component, patterns, accessibility, governance, management dashboard, AI-ops workflows and the Figma mapping. | `src/app/` (`npm run dev`) |
 | Storybook | 110 stories and 45 docs pages generated from the component registry, with a11y and interactions addons and a theme toolbar. | `src/stories/` (`npm run storybook`) |
 | Figma library | 493 variables in 4 collections, 12 text styles, 8 effect styles, 14 icons and 9 component sets (191 variants), all bound to variables. | [Figma file](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx), `docs/FIGMA_GUIDE.md` |
@@ -39,8 +39,8 @@ import { Button, ThemeProvider } from '@/components';
 | Script | What it does |
 | --- | --- |
 | `npm run tokens` | Builds CSS variables, TS metadata, the Figma variables JSON and resolved JSON from `tokens/`. Fails on layer violations, missing theme values, duplicate names or unresolved aliases. |
-| `npm run lint:tokens` | Fails on undefined `--nova-*` references in source or on duplicate token names. Warns on unused tokens and duplicate primitive values. |
-| `npm run lint:styles` | Fails on raw colours, lengths or durations in component and app CSS. Exceptions need `/* nova-allow: reason */`. |
+| `npm run lint:tokens` | Fails on undefined `--atlas-*` references in source or on duplicate token names. Warns on unused tokens and duplicate primitive values. |
+| `npm run lint:styles` | Fails on raw colours, lengths or durations in component and app CSS. Exceptions need `/* atlas-allow: reason */`. |
 | `npm run typecheck` / `npm run lint` | TypeScript strict mode, then ESLint (typescript-eslint, react-hooks, jsx-a11y). |
 | `npm test` | Vitest: contrast, token architecture, component keyboard and ARIA behaviour, axe on all 42 components, AI-ops helpers. |
 | `npm run e2e` | Playwright smoke test against the production build: every route at 375, 768 and 1280px, plus keyboard, theme and drawer checks. Run `npm run build` first. Set `CHROME_PATH` to use a system Chrome. |
@@ -75,4 +75,4 @@ What was **not** tested: screen readers (VoiceOver, NVDA, TalkBack), testing wit
 
 ## Tech stack
 
-React 18, TypeScript 5 (strict), Vite 6, Storybook 8, Vitest and Testing Library, axe-core, Playwright, ESLint 9 with jsx-a11y, and Lucide icons. There is no CSS framework: styles are plain CSS using custom properties and BEM-style `nova-` class names.
+React 18, TypeScript 5 (strict), Vite 6, Storybook 8, Vitest and Testing Library, axe-core, Playwright, ESLint 9 with jsx-a11y, and Lucide icons. There is no CSS framework: styles are plain CSS using custom properties and BEM-style `atlas-` class names.

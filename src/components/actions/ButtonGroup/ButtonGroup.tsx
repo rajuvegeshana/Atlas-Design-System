@@ -24,7 +24,7 @@ export function ButtonGroup({ appearance = 'spaced', orientation = 'horizontal',
   return (
     <div
       role="group"
-      className={cx('nova-button-group', `nova-button-group--${appearance}`, `nova-button-group--${orientation}`, className)}
+      className={cx('atlas-button-group', `atlas-button-group--${appearance}`, `atlas-button-group--${orientation}`, className)}
       {...rest}
     >
       {Children.map(children, (child) => {

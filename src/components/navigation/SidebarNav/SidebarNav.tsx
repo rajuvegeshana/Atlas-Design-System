@@ -45,17 +45,17 @@ const containsActive = (item: SidebarNavItem, activeId?: string): boolean =>
  */
 export function SidebarNav({ sections, activeId, onNavigate, collapsed = false, header, footer, className, ...rest }: SidebarNavProps) {
   return (
-    <nav aria-label={rest['aria-label'] ?? 'Main'} className={cx('nova-sidebar', collapsed && 'nova-sidebar--collapsed', className)}>
-      {header && <div className="nova-sidebar__header">{header}</div>}
-      <div className="nova-sidebar__scroll">
+    <nav aria-label={rest['aria-label'] ?? 'Main'} className={cx('atlas-sidebar', collapsed && 'atlas-sidebar--collapsed', className)}>
+      {header && <div className="atlas-sidebar__header">{header}</div>}
+      <div className="atlas-sidebar__scroll">
         {sections.map((section) => (
-          <div key={section.id} className="nova-sidebar__section">
+          <div key={section.id} className="atlas-sidebar__section">
             {section.title && !collapsed && (
-              <h2 className="nova-sidebar__section-title" id={`sb-${section.id}`}>
+              <h2 className="atlas-sidebar__section-title" id={`sb-${section.id}`}>
                 {section.title}
               </h2>
             )}
-            <ul className="nova-sidebar__list" aria-labelledby={section.title && !collapsed ? `sb-${section.id}` : undefined}>
+            <ul className="atlas-sidebar__list" aria-labelledby={section.title && !collapsed ? `sb-${section.id}` : undefined}>
               {section.items.map((item) => (
                 <SidebarEntry key={item.id} item={item} activeId={activeId} onNavigate={onNavigate} collapsed={collapsed} />
               ))}
@@ -63,7 +63,7 @@ export function SidebarNav({ sections, activeId, onNavigate, collapsed = false, 
           </div>
         ))}
       </div>
-      {footer && <div className="nova-sidebar__footer">{footer}</div>}
+      {footer && <div className="atlas-sidebar__footer">{footer}</div>}
     </nav>
   );
 }
@@ -74,12 +74,12 @@ function SidebarEntry({ item, activeId, onNavigate, collapsed, depth = 0 }: { it
   const label = (
     <>
       {item.icon && (
-        <span className="nova-sidebar__icon" aria-hidden="true">
+        <span className="atlas-sidebar__icon" aria-hidden="true">
           {item.icon}
         </span>
       )}
-      <span className={cx('nova-sidebar__label', collapsed && 'nova-visually-hidden')}>{item.label}</span>
-      {item.badge && !collapsed && <span className="nova-sidebar__badge">{item.badge}</span>}
+      <span className={cx('atlas-sidebar__label', collapsed && 'atlas-visually-hidden')}>{item.label}</span>
+      {item.badge && !collapsed && <span className="atlas-sidebar__badge">{item.badge}</span>}
     </>
   );
 
@@ -87,11 +87,11 @@ function SidebarEntry({ item, activeId, onNavigate, collapsed, depth = 0 }: { it
     const groupId = `sb-group-${item.id}`;
     return (
       <li>
-        <button type="button" className={cx('nova-sidebar__item', containsActive(item, activeId) && 'nova-sidebar__item--ancestor')} aria-expanded={open} aria-controls={groupId} onClick={() => setOpen(!open)}>
+        <button type="button" className={cx('atlas-sidebar__item', containsActive(item, activeId) && 'atlas-sidebar__item--ancestor')} aria-expanded={open} aria-controls={groupId} onClick={() => setOpen(!open)}>
           {label}
-          <ChevronDown className={cx('nova-sidebar__chevron', open && 'nova-sidebar__chevron--open')} aria-hidden="true" />
+          <ChevronDown className={cx('atlas-sidebar__chevron', open && 'atlas-sidebar__chevron--open')} aria-hidden="true" />
         </button>
-        <ul id={groupId} className="nova-sidebar__list nova-sidebar__list--nested" hidden={!open}>
+        <ul id={groupId} className="atlas-sidebar__list atlas-sidebar__list--nested" hidden={!open}>
           {item.children.map((child) => (
             <SidebarEntry key={child.id} item={child} activeId={activeId} onNavigate={onNavigate} collapsed={collapsed} depth={depth + 1} />
           ))}
@@ -104,7 +104,7 @@ function SidebarEntry({ item, activeId, onNavigate, collapsed, depth = 0 }: { it
     <li>
       <a
         href={item.href ?? `#${item.id}`}
-        className={cx('nova-sidebar__item', isActive && 'nova-sidebar__item--active')}
+        className={cx('atlas-sidebar__item', isActive && 'atlas-sidebar__item--active')}
         aria-current={isActive ? 'page' : undefined}
         title={collapsed ? item.label : undefined}
         onClick={(e) => onNavigate?.(item, e)}

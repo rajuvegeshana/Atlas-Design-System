@@ -1,2 +1,2 @@
-.nova-date-input .nova-input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: var(--nova-opacity-disabled-content); }
-[data-theme='dark'] .nova-date-input .nova-input::-webkit-calendar-picker-indicator { filter: invert(1); }
+.atlas-date-input .atlas-input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: var(--atlas-opacity-disabled-content); }
+[data-theme='dark'] .atlas-date-input .atlas-input::-webkit-calendar-picker-indicator { filter: invert(1); }

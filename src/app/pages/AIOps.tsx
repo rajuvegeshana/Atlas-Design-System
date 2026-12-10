@@ -37,7 +37,7 @@ function Workflow({ steps, children, prompt }: { steps: string[]; children: Reac
       </ol>
       <Panel title="Run the rule-based step (live)">{children}</Panel>
       <div>
-        <h3 className="nova-text-heading-sm">Prompt template for the model step</h3>
+        <h3 className="atlas-text-heading-sm">Prompt template for the model step</h3>
         <CodeBlock language="text" code={prompt} label="Prompt template" />
       </div>
     </Stack>
@@ -82,7 +82,7 @@ function Audit() {
   const findings = useMemo(() => ops.auditComponents(), []);
   return (
     <Workflow prompt={ops.promptTemplates.audit} steps={['Nightly job loads the registry.', 'Deterministic rules flag lifecycle and coverage violations (below).', 'Model reviews prose quality and edge cases on top of the baseline.', 'Findings become tickets for owning teams.']}>
-      <p className="nova-text-secondary">{findings.filter((f) => f.severity === 'error').length} errors, {findings.filter((f) => f.severity === 'warning').length} warnings, {findings.filter((f) => f.severity === 'info').length} info, across {registry.length} components.</p>
+      <p className="atlas-text-secondary">{findings.filter((f) => f.severity === 'error').length} errors, {findings.filter((f) => f.severity === 'warning').length} warnings, {findings.filter((f) => f.severity === 'info').length} info, across {registry.length} components.</p>
       <Findings items={findings} caption="Component audit findings" />
     </Workflow>
   );
@@ -164,7 +164,7 @@ function Consistency() {
   const issues = findings.filter((f) => f.severity !== 'info');
   return (
     <Workflow prompt={ops.promptTemplates.consistency} steps={['Read Figma component properties (via the Figma MCP server / REST API) and React prop types.', 'Diff variant values and names (below, using the registry’s Figma mapping).', 'Model explains drift and proposes the fix on the right side.', 'Fix lands in Figma or code; check re-runs in CI.']}>
-      <p className="nova-text-secondary">{issues.length} drift warnings, {findings.length - issues.length} properties in sync.</p>
+      <p className="atlas-text-secondary">{issues.length} drift warnings, {findings.length - issues.length} properties in sync.</p>
       <Findings items={findings} caption="Design-to-code consistency findings" />
     </Workflow>
   );
@@ -173,7 +173,7 @@ function Consistency() {
 export function AIOps() {
   return (
     <div className="docs-page">
-      <PageHeader eyebrow="Practice" title="AI-assisted design operations" lead="Where AI fits in maintaining NOVA: as a drafting and checking layer on top of structured system data, with humans owning every decision." />
+      <PageHeader eyebrow="Practice" title="AI-assisted design operations" lead="Where AI fits in maintaining Atlas: as a drafting and checking layer on top of structured system data, with humans owning every decision." />
       <Alert tone="warning" title="No AI model is connected">
         Every “Run” on this page executes deterministic, rule-based code in <code>src/documentation/ai-ops.ts</code> (and is unit tested). The prompt templates show the model step a team would add in production. Rule-based output doubles as grounding context and as a guardrail to catch hallucinated props or tokens.
       </Alert>

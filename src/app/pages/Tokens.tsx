@@ -59,7 +59,7 @@ function Explorer() {
         caption="Token explorer"
         head={['Token', 'Layer', 'CSS variable', 'Light', 'Dark']}
         rows={slice.map((t) => [
-          <span key="n" className="docs-token-name"><code>{t.name}</code>{t.description && <span className="nova-text-secondary">{t.description}</span>}</span>,
+          <span key="n" className="docs-token-name"><code>{t.name}</code>{t.description && <span className="atlas-text-secondary">{t.description}</span>}</span>,
           <Badge key="l" size="small" tone={t.layer === 'component' ? 'brand' : t.layer === 'semantic' ? 'info' : 'neutral'}>{t.layer}</Badge>,
           <code key="c">{t.cssVar}</code>,
           <TokenValue key="v" value={t.modes ? `${t.modes.mobile} / ${t.modes.tablet} / ${t.modes.desktop}` : t.resolved.light} type={t.type} />,
@@ -75,7 +75,7 @@ export function Tokens() {
   const count = (l: string) => tokens.filter((t) => t.layer === l).length;
   return (
     <div className="docs-page">
-      <PageHeader eyebrow="System" title="Design tokens" lead="Every visual decision in NOVA is a token. Tokens are authored once in W3C Design Token format and compiled to CSS custom properties, TypeScript metadata and a Figma-variables payload." />
+      <PageHeader eyebrow="System" title="Design tokens" lead="Every visual decision in Atlas is a token. Tokens are authored once in W3C Design Token format and compiled to CSS custom properties, TypeScript metadata and a Figma-variables payload." />
       <Grid columns={{ mobile: 1, tablet: 3 }} gap="md">
         {[
           ['primitive', 'Layer 1: Primitives', 'Raw, context-free values: the palette, the spacing scale, type sizes. Answers “what values exist?”', 'color.blue.600 · spacing.16 · radius.medium'],
@@ -83,8 +83,8 @@ export function Tokens() {
           ['component', 'Layer 3: Component', 'Component-scoped aliases to semantic tokens. Answers “which value does this part use?”', 'button.primary.background · input.border.focus'],
         ].map(([l, title, body, ex]) => (
           <Card key={l} padding="compact">
-            <Stack direction="horizontal" justify="between"><h2 className="nova-text-heading-sm">{title}</h2><Badge>{count(l)}</Badge></Stack>
-            <p className="nova-text-secondary">{body}</p>
+            <Stack direction="horizontal" justify="between"><h2 className="atlas-text-heading-sm">{title}</h2><Badge>{count(l)}</Badge></Stack>
+            <p className="atlas-text-secondary">{body}</p>
             <code className="docs-small-code">{ex}</code>
           </Card>
         ))}
@@ -107,13 +107,13 @@ export function Tokens() {
                     <li><strong>Switch theme</strong>: <code>[data-theme='dark']</code> redefines only the 75 semantic colour tokens. Component tokens re-resolve automatically.</li>
                   </ul>
                 </Prose>
-                <h3 className="nova-text-heading-sm">Example chains</h3>
+                <h3 className="atlas-text-heading-sm">Example chains</h3>
                 <Chain name="button.primary.background" />
                 <Chain name="input.border.focus" />
                 <Chain name="card.padding" />
                 <Chain name="tabs.indicator" />
-                <h3 className="nova-text-heading-sm">Generated CSS</h3>
-                <CodeBlock language="css" label="Generated CSS" code={`:root {\n  --nova-color-blue-600: #2944D6;                                          /* primitive */\n  --nova-color-action-primary-default: var(--nova-color-blue-600);        /* semantic (light) */\n}\n[data-theme='dark'] {\n  --nova-color-action-primary-default: var(--nova-color-blue-500);        /* semantic (dark) */\n}\n:root, [data-theme] {\n  --nova-button-primary-background: var(--nova-color-action-primary-default); /* component */\n}\n.nova-button--primary { --_bg: var(--nova-button-primary-background); }`} />
+                <h3 className="atlas-text-heading-sm">Generated CSS</h3>
+                <CodeBlock language="css" label="Generated CSS" code={`:root {\n  --atlas-color-blue-600: #2944D6;                                          /* primitive */\n  --atlas-color-action-primary-default: var(--atlas-color-blue-600);        /* semantic (light) */\n}\n[data-theme='dark'] {\n  --atlas-color-action-primary-default: var(--atlas-color-blue-500);        /* semantic (dark) */\n}\n:root, [data-theme] {\n  --atlas-button-primary-background: var(--atlas-color-action-primary-default); /* component */\n}\n.atlas-button--primary { --_bg: var(--atlas-button-primary-background); }`} />
               </Stack>
             ),
           },

@@ -1,7 +1,7 @@
-.nova-section { display: flex; flex-direction: column; gap: var(--nova-space-stack-lg); }
-.nova-section + .nova-section { margin-block-start: var(--nova-layout-section-gap); }
-.nova-section__header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--nova-space-stack-md) var(--nova-space-inline-lg); }
-.nova-section__titles { display: flex; flex-direction: column; gap: var(--nova-space-stack-xs); min-width: 0; max-width: var(--nova-modal-width-large); }
-.nova-section__eyebrow { font-size: var(--nova-typography-overline-font-size); line-height: var(--nova-typography-overline-line-height); font-weight: var(--nova-typography-overline-font-weight); letter-spacing: var(--nova-typography-overline-letter-spacing); text-transform: uppercase; color: var(--nova-color-text-link); }
-.nova-section__description { color: var(--nova-color-text-secondary); font-size: var(--nova-typography-body-lg-font-size); line-height: var(--nova-typography-body-lg-line-height); }
-.nova-section__actions { display: flex; flex-wrap: wrap; gap: var(--nova-space-inline-sm); }
+.atlas-section { display: flex; flex-direction: column; gap: var(--atlas-space-stack-lg); }
+.atlas-section + .atlas-section { margin-block-start: var(--atlas-layout-section-gap); }
+.atlas-section__header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--atlas-space-stack-md) var(--atlas-space-inline-lg); }
+.atlas-section__titles { display: flex; flex-direction: column; gap: var(--atlas-space-stack-xs); min-width: 0; max-width: var(--atlas-modal-width-large); }
+.atlas-section__eyebrow { font-size: var(--atlas-typography-overline-font-size); line-height: var(--atlas-typography-overline-line-height); font-weight: var(--atlas-typography-overline-font-weight); letter-spacing: var(--atlas-typography-overline-letter-spacing); text-transform: uppercase; color: var(--atlas-color-text-link); }
+.atlas-section__description { color: var(--atlas-color-text-secondary); font-size: var(--atlas-typography-body-lg-font-size); line-height: var(--atlas-typography-body-lg-line-height); }
+.atlas-section__actions { display: flex; flex-wrap: wrap; gap: var(--atlas-space-inline-sm); }

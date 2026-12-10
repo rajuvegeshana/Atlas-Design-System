@@ -30,13 +30,13 @@ export const Radio = forwardRef<HTMLInputElement, RadioProps>(function Radio({ v
   const descId = description ? `${inputId}-desc` : undefined;
   const isDisabled = disabled ?? group?.disabled;
   return (
-    <div className={cx('nova-check', isDisabled && 'nova-check--disabled', className)}>
-      <span className="nova-check__control">
+    <div className={cx('atlas-check', isDisabled && 'atlas-check--disabled', className)}>
+      <span className="atlas-check__control">
         <input
           ref={ref}
           type="radio"
           id={inputId}
-          className="nova-check__input"
+          className="atlas-check__input"
           value={value}
           name={group?.name}
           checked={group ? group.value === value : undefined}
@@ -45,16 +45,16 @@ export const Radio = forwardRef<HTMLInputElement, RadioProps>(function Radio({ v
           aria-describedby={descId}
           {...rest}
         />
-        <span className={cx('nova-check__box', 'nova-check__box--radio', group?.invalid && 'nova-check__box--invalid')} aria-hidden="true">
-          <span className="nova-check__dot" />
+        <span className={cx('atlas-check__box', 'atlas-check__box--radio', group?.invalid && 'atlas-check__box--invalid')} aria-hidden="true">
+          <span className="atlas-check__dot" />
         </span>
       </span>
-      <span className="nova-check__text">
-        <label htmlFor={inputId} className="nova-check__label">
+      <span className="atlas-check__text">
+        <label htmlFor={inputId} className="atlas-check__label">
           {label}
         </label>
         {description && (
-          <span id={descId} className="nova-check__description">
+          <span id={descId} className="atlas-check__description">
             {description}
           </span>
         )}
@@ -91,25 +91,25 @@ export function RadioGroup({ label, name, value, defaultValue, onChange, orienta
   return (
     <RadioGroupContext.Provider value={{ name: name ?? `rg-${generated}`, value: current, setValue: setCurrent, disabled, invalid: Boolean(error) }}>
       <fieldset
-        className={cx('nova-radio-group', className)}
+        className={cx('atlas-radio-group', className)}
         aria-describedby={[errorId, helperId].filter(Boolean).join(' ') || undefined}
         aria-required={required || undefined}
         aria-invalid={error ? true : undefined}
         disabled={disabled}
       >
-        <legend className="nova-field__label nova-radio-group__legend">
+        <legend className="atlas-field__label atlas-radio-group__legend">
           {label}
-          {required && <span className="nova-field__required" aria-hidden="true"> *</span>}
+          {required && <span className="atlas-field__required" aria-hidden="true"> *</span>}
         </legend>
-        <div className={cx('nova-radio-group__options', `nova-radio-group__options--${orientation}`)}>{children}</div>
+        <div className={cx('atlas-radio-group__options', `atlas-radio-group__options--${orientation}`)}>{children}</div>
         {error && (
-          <p id={errorId} className="nova-field__error">
-            <AlertCircle aria-hidden="true" className="nova-field__error-icon" />
+          <p id={errorId} className="atlas-field__error">
+            <AlertCircle aria-hidden="true" className="atlas-field__error-icon" />
             <span>{error}</span>
           </p>
         )}
         {helperText && (
-          <p id={helperId} className="nova-field__helper">
+          <p id={helperId} className="atlas-field__helper">
             {helperText}
           </p>
         )}

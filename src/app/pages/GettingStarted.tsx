@@ -4,16 +4,16 @@ import { CodeBlock, DocSection, PageHeader, Prose } from '../docs-ui';
 export function GettingStarted() {
   return (
     <div className="docs-page">
-      <PageHeader eyebrow="Guide" title="Getting started" lead="Install, theme and compose NOVA in a React application." />
+      <PageHeader eyebrow="Guide" title="Getting started" lead="Install, theme and compose Atlas in a React application." />
       <DocSection title="1. Install and import the styles">
-        <CodeBlock language="bash" code={`npm install @nova/design-system lucide-react`} label="Install command" />
+        <CodeBlock language="bash" code={`npm install @atlas/design-system lucide-react`} label="Install command" />
         <CodeBlock code={`// main.tsx
-import '@nova/design-system/tokens.css'; // all token layers + themes
-import '@nova/design-system/base.css';   // reset, typography, focus ring`} label="Style imports" />
+import '@atlas/design-system/tokens.css'; // all token layers + themes
+import '@atlas/design-system/base.css';   // reset, typography, focus ring`} label="Style imports" />
       </DocSection>
       <DocSection title="2. Wrap your app">
         <CodeBlock
-          code={`import { ThemeProvider, ToastProvider } from '@nova/design-system';
+          code={`import { ThemeProvider, ToastProvider } from '@atlas/design-system';
 
 export function Root() {
   return (
@@ -29,7 +29,7 @@ export function Root() {
       </DocSection>
       <DocSection title="3. Compose components">
         <CodeBlock
-          code={`import { Section, Stack, TextInput, Select, Button, ButtonGroup } from '@nova/design-system';
+          code={`import { Section, Stack, TextInput, Select, Button, ButtonGroup } from '@atlas/design-system';
 
 export function InviteForm() {
   return (
@@ -50,16 +50,16 @@ export function InviteForm() {
       </DocSection>
       <DocSection title="4. Use tokens for custom UI">
         <Prose>
-          <p>When you need something NOVA does not provide, build it with semantic tokens so it themes correctly. Never use primitives (<code>--nova-color-blue-600</code>) or raw values in product code.</p>
+          <p>When you need something Atlas does not provide, build it with semantic tokens so it themes correctly. Never use primitives (<code>--atlas-color-blue-600</code>) or raw values in product code.</p>
         </Prose>
         <CodeBlock
           language="css"
           code={`.usage-meter {
-  padding: var(--nova-space-inset-lg);
-  border: var(--nova-border-width-default) solid var(--nova-color-border-default);
-  border-radius: var(--nova-radius-container);
-  background: var(--nova-color-background-primary);
-  color: var(--nova-color-text-secondary);
+  padding: var(--atlas-space-inset-lg);
+  border: var(--atlas-border-width-default) solid var(--atlas-color-border-default);
+  border-radius: var(--atlas-radius-container);
+  background: var(--atlas-color-background-primary);
+  color: var(--atlas-color-text-secondary);
 }`}
           label="Token usage in CSS"
         />

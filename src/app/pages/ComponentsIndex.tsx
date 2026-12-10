@@ -18,14 +18,14 @@ export function ComponentsIndex() {
         <SearchInput label="Filter components" hideLabel placeholder="Filter components" value={query} onChange={setQuery} fieldClassName="docs-grow" />
         <Select label="Tier" hideLabel value={tier} onChange={(e) => setTier(e.target.value)} options={[{ value: 'all', label: 'All tiers' }, { value: 'primitive', label: 'Primitives' }, { value: 'composite', label: 'Composites' }, { value: 'pattern', label: 'Patterns' }]} />
       </Stack>
-      <p className="nova-visually-hidden" aria-live="polite">{list.length} components shown</p>
+      <p className="atlas-visually-hidden" aria-live="polite">{list.length} components shown</p>
       {list.length === 0 && <EmptyState kind="no-results" icon={<SearchX />} title="No components match" description="Try a different term or tier." headingLevel={2} />}
       {categories.map((c) => {
         const items = list.filter((d) => d.category === c);
         if (!items.length) return null;
         return (
           <Section key={c} title={c} headingLevel={2}>
-            <Grid as="ul" minItemWidth="var(--nova-width-menu)">
+            <Grid as="ul" minItemWidth="var(--atlas-width-menu)">
               {items.map((d) => (
                 <li key={d.id} style={{ display: 'flex' }}>
                   <Card interactive padding="compact" style={{ width: '100%' }}>

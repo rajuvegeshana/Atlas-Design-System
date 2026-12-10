@@ -42,7 +42,7 @@ export function ToastProvider({ children, placement = 'bottom-end' }: { children
       {children}
       {typeof document !== 'undefined' &&
         createPortal(
-          <section className={cx('nova-toast-region', `nova-toast-region--${placement}`)} aria-label="Notifications" aria-live="polite" aria-relevant="additions">
+          <section className={cx('atlas-toast-region', `atlas-toast-region--${placement}`)} aria-label="Notifications" aria-live="polite" aria-relevant="additions">
             {toasts.map((t) => (
               <ToastItem key={t.id} toast={t} onDismiss={() => dismiss(t.id)} />
             ))}
@@ -82,22 +82,22 @@ function ToastItem({ toast, onDismiss }: { toast: ToastRecord; onDismiss: () => 
   const Icon = icons[tone];
   return (
     <div
-      className={cx('nova-toast', `nova-toast--${tone}`)}
+      className={cx('atlas-toast', `atlas-toast--${tone}`)}
       role={tone === 'error' ? 'alert' : 'status'}
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <Icon className="nova-toast__icon" aria-hidden="true" />
-      <div className="nova-toast__content">
-        <p className="nova-toast__title">{toast.title}</p>
-        {toast.description && <p className="nova-toast__description">{toast.description}</p>}
+      <Icon className="atlas-toast__icon" aria-hidden="true" />
+      <div className="atlas-toast__content">
+        <p className="atlas-toast__title">{toast.title}</p>
+        {toast.description && <p className="atlas-toast__description">{toast.description}</p>}
       </div>
       {toast.action && (
         <button
           type="button"
-          className="nova-toast__action"
+          className="atlas-toast__action"
           onClick={() => {
             toast.action!.onClick();
             onDismiss();
@@ -106,7 +106,7 @@ function ToastItem({ toast, onDismiss }: { toast: ToastRecord; onDismiss: () => 
           {toast.action.label}
         </button>
       )}
-      <button type="button" className="nova-toast__close" aria-label="Dismiss notification" onClick={onDismiss}>
+      <button type="button" className="atlas-toast__close" aria-label="Dismiss notification" onClick={onDismiss}>
         <X aria-hidden="true" />
       </button>
     </div>

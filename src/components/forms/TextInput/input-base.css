@@ -1,57 +1,57 @@
 /* Shared shell for TextInput, SearchInput, DateInput, Select and Textarea. */
-.nova-input-shell {
-  --_height: var(--nova-input-height-medium);
+.atlas-input-shell {
+  --_height: var(--atlas-input-height-medium);
   position: relative;
   display: flex;
   align-items: center;
-  gap: var(--nova-space-inline-sm);
+  gap: var(--atlas-space-inline-sm);
   min-height: var(--_height);
-  padding-inline: var(--nova-input-padding-inline);
-  background: var(--nova-input-background);
-  border: var(--nova-border-width-default) solid var(--nova-input-border-default);
-  border-radius: var(--nova-input-radius);
-  color: var(--nova-input-text);
-  transition: border-color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard), box-shadow var(--nova-motion-duration-fast) var(--nova-motion-easing-standard);
+  padding-inline: var(--atlas-input-padding-inline);
+  background: var(--atlas-input-background);
+  border: var(--atlas-border-width-default) solid var(--atlas-input-border-default);
+  border-radius: var(--atlas-input-radius);
+  color: var(--atlas-input-text);
+  transition: border-color var(--atlas-motion-duration-fast) var(--atlas-motion-easing-standard), box-shadow var(--atlas-motion-duration-fast) var(--atlas-motion-easing-standard);
 }
-.nova-input-shell--small { --_height: var(--nova-input-height-small); }
-.nova-input-shell--large { --_height: var(--nova-input-height-large); }
-.nova-input-shell:hover { border-color: var(--nova-input-border-hover); }
-.nova-input-shell:focus-within {
-  border-color: var(--nova-input-border-focus);
-  box-shadow: 0 0 0 var(--nova-border-width-default) var(--nova-input-border-focus);
+.atlas-input-shell--small { --_height: var(--atlas-input-height-small); }
+.atlas-input-shell--large { --_height: var(--atlas-input-height-large); }
+.atlas-input-shell:hover { border-color: var(--atlas-input-border-hover); }
+.atlas-input-shell:focus-within {
+  border-color: var(--atlas-input-border-focus);
+  box-shadow: 0 0 0 var(--atlas-border-width-default) var(--atlas-input-border-focus);
 }
-.nova-input-shell--invalid,
-.nova-input-shell--invalid:hover { border-color: var(--nova-input-border-error); }
-.nova-input-shell--invalid:focus-within { box-shadow: 0 0 0 var(--nova-border-width-default) var(--nova-input-border-error); }
-.nova-input-shell--disabled,
-.nova-input-shell--disabled:hover {
-  background: var(--nova-input-background-disabled);
-  border-color: var(--nova-input-border-disabled);
-  color: var(--nova-color-text-disabled);
+.atlas-input-shell--invalid,
+.atlas-input-shell--invalid:hover { border-color: var(--atlas-input-border-error); }
+.atlas-input-shell--invalid:focus-within { box-shadow: 0 0 0 var(--atlas-border-width-default) var(--atlas-input-border-error); }
+.atlas-input-shell--disabled,
+.atlas-input-shell--disabled:hover {
+  background: var(--atlas-input-background-disabled);
+  border-color: var(--atlas-input-border-disabled);
+  color: var(--atlas-color-text-disabled);
   cursor: not-allowed;
 }
-.nova-input-shell__icon { display: inline-flex; flex-shrink: 0; width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); color: var(--nova-input-icon); }
-.nova-input-shell__icon svg { width: 100%; height: 100%; }
-.nova-input {
+.atlas-input-shell__icon { display: inline-flex; flex-shrink: 0; width: var(--atlas-control-icon-sm); height: var(--atlas-control-icon-sm); color: var(--atlas-input-icon); }
+.atlas-input-shell__icon svg { width: 100%; height: 100%; }
+.atlas-input {
   flex: 1;
   min-width: 0;
   width: 100%;
-  height: calc(var(--_height) - var(--nova-border-width-default) * 2);
+  height: calc(var(--_height) - var(--atlas-border-width-default) * 2);
   padding: 0;
   border: 0;
   background: transparent;
   color: inherit;
-  font-size: var(--nova-typography-body-md-font-size);
-  line-height: var(--nova-typography-body-md-line-height);
+  font-size: var(--atlas-typography-body-md-font-size);
+  line-height: var(--atlas-typography-body-md-line-height);
 }
-.nova-input:focus { outline: none; }
-.nova-input::placeholder { color: var(--nova-input-placeholder); opacity: 1; }
-.nova-input:disabled { cursor: not-allowed; }
-.nova-input-shell__suffix { color: var(--nova-color-text-secondary); font-size: var(--nova-typography-body-md-font-size); white-space: nowrap; }
+.atlas-input:focus { outline: none; }
+.atlas-input::placeholder { color: var(--atlas-input-placeholder); opacity: 1; }
+.atlas-input:disabled { cursor: not-allowed; }
+.atlas-input-shell__suffix { color: var(--atlas-color-text-secondary); font-size: var(--atlas-typography-body-md-font-size); white-space: nowrap; }
 @media (pointer: coarse) {
   /* Prevent iOS zoom-on-focus by keeping inputs at the 16px reading size on touch devices. */
-  .nova-input { font-size: var(--nova-typography-body-lg-font-size); }
+  .atlas-input { font-size: var(--atlas-typography-body-lg-font-size); }
 }
 @media (forced-colors: active) {
-  .nova-input-shell:focus-within { outline: var(--nova-focus-ring-width) solid Highlight; }
+  .atlas-input-shell:focus-within { outline: var(--atlas-focus-ring-width) solid Highlight; }
 }

@@ -1,14 +1,14 @@
-.nova-progress { --_fill: var(--nova-progress-fill); display: flex; flex-direction: column; gap: var(--nova-space-stack-xs); width: 100%; }
-.nova-progress--success { --_fill: var(--nova-color-feedback-success-solid); }
-.nova-progress--warning { --_fill: var(--nova-color-feedback-warning-solid); }
-.nova-progress--error { --_fill: var(--nova-color-feedback-error-solid); }
-.nova-progress__header { display: flex; justify-content: space-between; gap: var(--nova-space-inline-md); font-size: var(--nova-typography-label-md-font-size); line-height: var(--nova-typography-label-md-line-height); }
-.nova-progress__label { font-weight: var(--nova-typography-label-md-font-weight); color: var(--nova-color-text-primary); }
-.nova-progress__value { color: var(--nova-color-text-secondary); font-variant-numeric: tabular-nums; }
-.nova-progress__track { position: relative; overflow: hidden; height: var(--nova-progress-height); border-radius: var(--nova-radius-pill); background: var(--nova-progress-track); }
-.nova-progress--small .nova-progress__track { height: calc(var(--nova-progress-height) / 1.5); }
-.nova-progress__fill { height: 100%; border-radius: inherit; background: var(--_fill); transition: width var(--nova-motion-duration-slow) var(--nova-motion-easing-standard); }
-.nova-progress__fill--indeterminate { width: 40%; animation: nova-progress-slide calc(var(--nova-motion-duration-loop) * 2) var(--nova-motion-easing-standard) infinite; }
-.nova-progress__helper { font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); color: var(--nova-color-text-secondary); }
-@keyframes nova-progress-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
-@media (forced-colors: active) { .nova-progress__fill { background: Highlight; } .nova-progress__track { border: var(--nova-border-width-default) solid CanvasText; } }
+.atlas-progress { --_fill: var(--atlas-progress-fill); display: flex; flex-direction: column; gap: var(--atlas-space-stack-xs); width: 100%; }
+.atlas-progress--success { --_fill: var(--atlas-color-feedback-success-solid); }
+.atlas-progress--warning { --_fill: var(--atlas-color-feedback-warning-solid); }
+.atlas-progress--error { --_fill: var(--atlas-color-feedback-error-solid); }
+.atlas-progress__header { display: flex; justify-content: space-between; gap: var(--atlas-space-inline-md); font-size: var(--atlas-typography-label-md-font-size); line-height: var(--atlas-typography-label-md-line-height); }
+.atlas-progress__label { font-weight: var(--atlas-typography-label-md-font-weight); color: var(--atlas-color-text-primary); }
+.atlas-progress__value { color: var(--atlas-color-text-secondary); font-variant-numeric: tabular-nums; }
+.atlas-progress__track { position: relative; overflow: hidden; height: var(--atlas-progress-height); border-radius: var(--atlas-radius-pill); background: var(--atlas-progress-track); }
+.atlas-progress--small .atlas-progress__track { height: calc(var(--atlas-progress-height) / 1.5); }
+.atlas-progress__fill { height: 100%; border-radius: inherit; background: var(--_fill); transition: width var(--atlas-motion-duration-slow) var(--atlas-motion-easing-standard); }
+.atlas-progress__fill--indeterminate { width: 40%; animation: atlas-progress-slide calc(var(--atlas-motion-duration-loop) * 2) var(--atlas-motion-easing-standard) infinite; }
+.atlas-progress__helper { font-size: var(--atlas-typography-body-sm-font-size); line-height: var(--atlas-typography-body-sm-line-height); color: var(--atlas-color-text-secondary); }
+@keyframes atlas-progress-slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+@media (forced-colors: active) { .atlas-progress__fill { background: Highlight; } .atlas-progress__track { border: var(--atlas-border-width-default) solid CanvasText; } }

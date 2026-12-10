@@ -34,14 +34,14 @@ export function Alert({ tone = 'info', title, children, actions, dismissible, on
   const Icon = icons[tone];
   const role = live === 'assertive' ? 'alert' : live === 'polite' ? 'status' : undefined;
   return (
-    <div role={role} className={cx('nova-alert', `nova-alert--${tone}`, `nova-alert--${appearance}`, className)}>
-      <Icon className="nova-alert__icon" aria-hidden="true" />
-      <div className="nova-alert__content">
+    <div role={role} className={cx('atlas-alert', `atlas-alert--${tone}`, `atlas-alert--${appearance}`, className)}>
+      <Icon className="atlas-alert__icon" aria-hidden="true" />
+      <div className="atlas-alert__content">
         {/* Tone is conveyed in text too, never by colour alone. */}
-        <span className="nova-visually-hidden">{toneLabel[tone]}: </span>
-        {title && <p className="nova-alert__title">{title}</p>}
-        {children && <div className="nova-alert__message">{children}</div>}
-        {actions && <div className="nova-alert__actions">{actions}</div>}
+        <span className="atlas-visually-hidden">{toneLabel[tone]}: </span>
+        {title && <p className="atlas-alert__title">{title}</p>}
+        {children && <div className="atlas-alert__message">{children}</div>}
+        {actions && <div className="atlas-alert__actions">{actions}</div>}
       </div>
       {dismissible && (
         <IconButton
@@ -49,7 +49,7 @@ export function Alert({ tone = 'info', title, children, actions, dismissible, on
           label="Dismiss"
           size="small"
           variant="ghost"
-          className="nova-alert__close"
+          className="atlas-alert__close"
           onClick={() => {
             setVisible(false);
             onDismiss?.();

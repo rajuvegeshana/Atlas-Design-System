@@ -25,9 +25,9 @@ export function Home() {
   return (
     <div className="docs-page">
       <PageHeader
-        eyebrow="NOVA Design System"
+        eyebrow="Atlas Design System"
         title="One language for every product surface"
-        lead="NOVA gives product teams a shared set of foundations, tokens and accessible React components, with a Figma library generated from the same tokens, so design and code describe the same thing with the same words."
+        lead="Atlas gives product teams a shared set of foundations, tokens and accessible React components, with a Figma library generated from the same tokens, so design and code describe the same thing with the same words."
         meta={
           <>
             <Badge tone="brand">{counts.components} components</Badge>
@@ -62,14 +62,14 @@ export function Home() {
             ['Design equals code', 'Figma properties and React props share names and values. If it exists in one, it exists in the other.'],
           ].map(([title, body]) => (
             <Card key={title} variant="filled" padding="compact">
-              <h3 className="nova-text-heading-sm">{title}</h3>
-              <p className="nova-text-secondary">{body}</p>
+              <h3 className="atlas-text-heading-sm">{title}</h3>
+              <p className="atlas-text-secondary">{body}</p>
             </Card>
           ))}
         </Grid>
       </Section>
       <Prose>
-        <p className="nova-text-secondary">
+        <p className="atlas-text-secondary">
           Metrics shown on this site (adoption, last updated, team names) are <strong>demonstration data</strong> for the management views. Component counts and token counts are computed from the actual source.
         </p>
       </Prose>

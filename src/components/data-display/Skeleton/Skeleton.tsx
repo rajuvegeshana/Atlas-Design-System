@@ -19,13 +19,13 @@ export interface SkeletonProps {
 export function Skeleton({ shape = 'text', width, height, lines = 1, className }: SkeletonProps) {
   if (shape === 'text' && lines > 1) {
     return (
-      <span className={cx('nova-skeleton-lines', className)} aria-hidden="true">
+      <span className={cx('atlas-skeleton-lines', className)} aria-hidden="true">
         {Array.from({ length: lines }, (_, i) => (
-          <span key={i} className="nova-skeleton nova-skeleton--text" style={{ width: i === lines - 1 ? '60%' : width }} />
+          <span key={i} className="atlas-skeleton atlas-skeleton--text" style={{ width: i === lines - 1 ? '60%' : width }} />
         ))}
       </span>
     );
   }
   const style: CSSProperties = { width, height };
-  return <span className={cx('nova-skeleton', `nova-skeleton--${shape}`, className)} style={style} aria-hidden="true" />;
+  return <span className={cx('atlas-skeleton', `atlas-skeleton--${shape}`, className)} style={style} aria-hidden="true" />;
 }

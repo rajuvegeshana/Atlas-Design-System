@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Token audit (run after `npm run tokens`).
- *  error: CSS references a --nova-* variable that no token defines (typos, deleted tokens)
+ *  error: CSS references a --atlas-* variable that no token defines (typos, deleted tokens)
  *  error: two tokens share a name (case-insensitive) after flattening
  *  warn : primitives with identical values (candidate duplicates)
  *  warn : semantic/component tokens that nothing references (CSS or other tokens)
@@ -14,8 +14,8 @@ const tokensTs = readFileSync(join(root, 'src/tokens/generated/tokens.ts'), 'utf
 const entries = JSON.parse(tokensTs.slice(tokensTs.indexOf('= [', tokensTs.indexOf('export const tokens')) + 2, tokensTs.lastIndexOf(']') + 1));
 const generatedCss = readFileSync(join(root, 'src/tokens/generated/tokens.css'), 'utf8');
 
-const defined = new Set([...generatedCss.matchAll(/(--nova-[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
-const tokenRefs = new Set([...generatedCss.matchAll(/var\((--nova-[a-z0-9-]+)/g)].map((m) => m[1]));
+const defined = new Set([...generatedCss.matchAll(/(--atlas-[a-z0-9-]+)\s*:/g)].map((m) => m[1]));
+const tokenRefs = new Set([...generatedCss.matchAll(/var\((--atlas-[a-z0-9-]+)/g)].map((m) => m[1]));
 
 const files = [];
 const walk = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (/\.(css|tsx?)$/.test(p) && !p.includes('/generated/')) files.push(p); });
@@ -27,11 +27,11 @@ const used = new Set();
 for (const f of files) {
   const text = readFileSync(f, 'utf8');
   text.split('\n').forEach((line, i) => {
-    for (const m of line.matchAll(/(--nova-[a-z0-9-]+)/g)) {
+    for (const m of line.matchAll(/(--atlas-[a-z0-9-]+)/g)) {
       const name = m[1];
       used.add(name);
-      // Ignore dynamic prefixes built in TS (e.g. `--nova-${x}`) and documentation strings ending in '-'.
-      if (name.endsWith('-') || line.includes('`--nova-')) continue;
+      // Ignore dynamic prefixes built in TS (e.g. `--atlas-${x}`) and documentation strings ending in '-'.
+      if (name.endsWith('-') || line.includes('`--atlas-')) continue;
       if (!defined.has(name)) errors.push(`${relative(root, f)}:${i + 1}  undefined variable ${name}`);
     }
   });
@@ -56,7 +56,7 @@ for (const [v, names] of byValue) {
   // Same value in different scales (size.16 vs spacing.16) is intentional; flag only within one group.
   for (const g of groups) { const inGroup = names.filter((n) => n.startsWith(g + '.')); if (inGroup.length > 1) warnings.push(`duplicate primitive value ${v}: ${inGroup.join(', ')}`); }
 }
-const cssVar = (n) => '--nova-' + n.replace(/\./g, '-');
+const cssVar = (n) => '--atlas-' + n.replace(/\./g, '-');
 const unused = entries.filter((t) => t.layer !== 'primitive' && !used.has(cssVar(t.name)) && !tokenRefs.has(cssVar(t.name)));
 unused.forEach((t) => warnings.push(`unused ${t.layer} token ${t.name}`));
 

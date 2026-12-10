@@ -5,14 +5,14 @@ import { DocSection, KeyValueTable, PageHeader, Prose } from '../docs-ui';
 export function Accessibility() {
   return (
     <div className="docs-page">
-      <PageHeader eyebrow="Practice" title="Accessibility" lead="NOVA targets WCAG 2.2 Level AA. Accessibility is built into primitives so product teams inherit it, and verified with automated and manual checks. This page states what was tested and what was not." />
+      <PageHeader eyebrow="Practice" title="Accessibility" lead="Atlas targets WCAG 2.2 Level AA. Accessibility is built into primitives so product teams inherit it, and verified with automated and manual checks. This page states what was tested and what was not." />
       <Alert tone="info" title="Compliance statement">
-        NOVA does not claim WCAG conformance: conformance applies to complete pages and products, not to a component library. What is claimed below is limited to the checks listed under “How it was tested”.
+        Atlas does not claim WCAG conformance: conformance applies to complete pages and products, not to a component library. What is claimed below is limited to the checks listed under “How it was tested”.
       </Alert>
       <DocSection title="Principles built into every component">
         <KeyValueTable
           caption="Accessibility principles"
-          head={['Principle', 'How NOVA implements it', 'WCAG']}
+          head={['Principle', 'How Atlas implements it', 'WCAG']}
           rows={[
             ['Semantic HTML first', 'Native button, a, input, select, fieldset/legend, table, dl, nav. ARIA only for patterns HTML lacks (tabs, menu, switch, dialog).', '1.3.1, 4.1.2'],
             ['Keyboard operable', 'Every interactive component has a documented keyboard model following WAI-ARIA APG; roving tabindex for composite widgets.', '2.1.1, 2.1.2'],

@@ -27,24 +27,24 @@ export function Panel({ title, actions, footer, collapsible, defaultCollapsed = 
   const id = useId();
   const H = `h${headingLevel}` as const;
   return (
-    <div className={cx('nova-panel', className)} {...rest}>
-      <div className="nova-panel__header">
-        <H className="nova-panel__title">
+    <div className={cx('atlas-panel', className)} {...rest}>
+      <div className="atlas-panel__header">
+        <H className="atlas-panel__title">
           {collapsible ? (
-            <button type="button" className="nova-panel__toggle" aria-expanded={!collapsed} aria-controls={`${id}-body`} onClick={() => setCollapsed(!collapsed)}>
-              <ChevronDown aria-hidden="true" className={cx('nova-panel__chevron', collapsed && 'nova-panel__chevron--collapsed')} />
+            <button type="button" className="atlas-panel__toggle" aria-expanded={!collapsed} aria-controls={`${id}-body`} onClick={() => setCollapsed(!collapsed)}>
+              <ChevronDown aria-hidden="true" className={cx('atlas-panel__chevron', collapsed && 'atlas-panel__chevron--collapsed')} />
               {title}
             </button>
           ) : (
             title
           )}
         </H>
-        {actions && <div className="nova-panel__actions">{actions}</div>}
+        {actions && <div className="atlas-panel__actions">{actions}</div>}
       </div>
-      <div id={`${id}-body`} className={cx('nova-panel__body', flush && 'nova-panel__body--flush')} hidden={collapsed}>
+      <div id={`${id}-body`} className={cx('atlas-panel__body', flush && 'atlas-panel__body--flush')} hidden={collapsed}>
         {children}
       </div>
-      {footer && !collapsed && <div className="nova-panel__footer">{footer}</div>}
+      {footer && !collapsed && <div className="atlas-panel__footer">{footer}</div>}
     </div>
   );
 }

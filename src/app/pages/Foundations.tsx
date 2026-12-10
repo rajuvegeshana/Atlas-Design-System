@@ -20,8 +20,8 @@ function Swatch({ t }: { t: TokenRecord }) {
       <div className="docs-swatch__color" style={{ background: hex }} />
       <figcaption>
         <code>{t.name.replace('color.', '')}</code>
-        <span className="nova-text-secondary">{hex}</span>
-        <span className="nova-text-secondary">{onWhite.toFixed(1)}:1 on white</span>
+        <span className="atlas-text-secondary">{hex}</span>
+        <span className="atlas-text-secondary">{onWhite.toFixed(1)}:1 on white</span>
       </figcaption>
     </figure>
   );
@@ -32,7 +32,7 @@ function Colors() {
     <>
       <Prose>
         <p>
-          NOVA’s palette is deliberately small: a <strong>cool neutral</strong> that carries 90% of the interface, one <strong>brand blue</strong> reserved for action, selection and focus, and four <strong>feedback hues</strong>. Restraint is what makes the accent meaningful: if blue appears, it is interactive or selected.
+          Atlas’s palette is deliberately small: a <strong>cool neutral</strong> that carries 90% of the interface, one <strong>brand blue</strong> reserved for action, selection and focus, and four <strong>feedback hues</strong>. Restraint is what makes the accent meaningful: if blue appears, it is interactive or selected.
         </p>
         <p>
           Each hue has 11–14 steps tuned so that the same step number behaves the same way across hues: <code>600</code> is the first step that passes 4.5:1 text contrast on white, <code>50</code> is a surface tint, <code>200</code> a border on that tint, and <code>700–800</code> text on that tint. That predictability is what lets semantic tokens be defined by rule rather than eye.
@@ -75,11 +75,11 @@ function Typography() {
             <div key={r} className="docs-type-row">
               <div className="docs-type-row__meta">
                 <code>{r}</code>
-                <span className="nova-text-secondary">
+                <span className="atlas-text-secondary">
                   {size?.modes ? `${size.modes.mobile} → ${size.modes.desktop}` : size?.resolved.light} / {lh?.modes ? `${lh.modes.mobile} → ${lh.modes.desktop}` : lh?.resolved.light} · {w?.resolved.light}
                 </span>
               </div>
-              <p className={`nova-text-${r}`}>Ship accessible products faster</p>
+              <p className={`atlas-text-${r}`}>Ship accessible products faster</p>
             </div>
           );
         })}
@@ -104,7 +104,7 @@ function Spacing() {
           <div key={t.name} className="docs-space-row">
             <code>{t.name}</code>
             <span className="docs-space-bar" style={{ width: String(t.resolved.light) }} />
-            <span className="nova-text-secondary">{t.resolved.light}</span>
+            <span className="atlas-text-secondary">{t.resolved.light}</span>
           </div>
         ))}
       </div>
@@ -146,12 +146,12 @@ function Radius() {
           Radius encodes <strong>scale</strong>: the bigger the surface, the larger the radius, so nested shapes look concentric. Controls use 6px, containers 8px, overlays 12px, and pills are fully rounded. Components reference roles (<code>radius.control</code>), never sizes.
         </p>
       </Prose>
-      <Grid minItemWidth="var(--nova-width-overlay-sm)" gap="md">
+      <Grid minItemWidth="var(--atlas-width-overlay-sm)" gap="md">
         {byPrefix('radius.').filter((t) => t.layer === 'semantic').map((t) => (
           <Card key={t.name} padding="compact">
             <div className="docs-radius-demo" style={{ borderRadius: `var(${t.cssVar})` }} />
             <code>{t.name}</code>
-            <span className="nova-text-secondary">{t.resolved.light} · {t.description}</span>
+            <span className="atlas-text-secondary">{t.resolved.light} · {t.description}</span>
           </Card>
         ))}
       </Grid>
@@ -164,14 +164,14 @@ function Elevation() {
     <>
       <Prose>
         <p>
-          NOVA is mostly flat: hierarchy comes from borders and background steps first. Shadows are reserved for things that <strong>float above</strong> content, in four levels. In dark mode shadows are nearly invisible against dark surfaces, so the dark elevation tokens add a faint 1px light ring and stronger shadow opacity instead of simply reusing the light values.
+          Atlas is mostly flat: hierarchy comes from borders and background steps first. Shadows are reserved for things that <strong>float above</strong> content, in four levels. In dark mode shadows are nearly invisible against dark surfaces, so the dark elevation tokens add a faint 1px light ring and stronger shadow opacity instead of simply reusing the light values.
         </p>
       </Prose>
       <div className="docs-elevation">
         {byPrefix('elevation.').map((t) => (
           <div key={t.name} className="docs-elevation__card" style={{ boxShadow: `var(${t.cssVar})` }}>
             <strong>{t.name}</strong>
-            <span className="nova-text-secondary">{t.description}</span>
+            <span className="atlas-text-secondary">{t.description}</span>
           </div>
         ))}
       </div>
@@ -186,7 +186,7 @@ function Iconography() {
     <>
       <Prose>
         <p>
-          NOVA uses <Link href="https://lucide.dev" external>Lucide</Link>: an open-source, consistent 24px grid set with 2px strokes that matches Inter’s weight. Icons render at three sizes tied to control sizes (16 / 18 / 20px via <code>control.icon.*</code>) and inherit <code>currentColor</code> so they theme automatically.
+          Atlas uses <Link href="https://lucide.dev" external>Lucide</Link>: an open-source, consistent 24px grid set with 2px strokes that matches Inter’s weight. Icons render at three sizes tied to control sizes (16 / 18 / 20px via <code>control.icon.*</code>) and inherit <code>currentColor</code> so they theme automatically.
         </p>
         <ul>
           <li>Icons inside labelled controls are decorative (<code>aria-hidden</code>).</li>
@@ -224,12 +224,12 @@ function Motion() {
       <DocSection title="Try it">
         <div className="docs-motion-demo">
           {['fast', 'moderate', 'slow'].map((d) => (
-            <button key={d} type="button" className="docs-motion-demo__item" style={{ transitionDuration: `var(--nova-motion-duration-${d})` }}>
+            <button key={d} type="button" className="docs-motion-demo__item" style={{ transitionDuration: `var(--atlas-motion-duration-${d})` }}>
               {d}
             </button>
           ))}
         </div>
-        <p className="nova-text-secondary">Hover or focus each box to see the duration.</p>
+        <p className="atlas-text-secondary">Hover or focus each box to see the duration.</p>
       </DocSection>
     </>
   );
@@ -240,7 +240,7 @@ function Breakpoints() {
     <>
       <Prose>
         <p>
-          Three layout modes cover the products NOVA serves. Breakpoints are <strong>mobile-first min-widths</strong>; components adapt their structure, not just their size, at each one.
+          Three layout modes cover the products Atlas serves. Breakpoints are <strong>mobile-first min-widths</strong>; components adapt their structure, not just their size, at each one.
         </p>
       </Prose>
       <KeyValueTable caption="Breakpoints" head={['Mode', 'Range', 'Columns', 'Typical changes']} rows={[['Mobile', '< 768px', '4', 'Single column, drawers for navigation, bottom-sheet modals, stacked tables, back-link breadcrumbs, 16px inputs to prevent zoom'], ['Tablet', '768–1023px', '8', 'Two-column grids, side-by-side form fields, hamburger top navigation'], ['Desktop', '≥ 1024px', '12', 'Persistent sidebar, full navigation bar, horizontal data lists, full pagination']]} />

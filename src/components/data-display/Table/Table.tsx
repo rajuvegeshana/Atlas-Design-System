@@ -85,13 +85,13 @@ export function Table<Row>({
     setSort((s) => (s?.key === key ? { key, direction: s.direction === 'ascending' ? 'descending' : 'ascending' } : { key, direction: 'ascending' }));
 
   return (
-    <div className={cx('nova-table-wrap', `nova-table-wrap--${responsive}`)} tabIndex={responsive === 'scroll' ? 0 : undefined} role={responsive === 'scroll' ? 'region' : undefined} aria-label={responsive === 'scroll' ? caption : undefined}>
-      <table className={cx('nova-table', `nova-table--${density}`)} aria-busy={loading || undefined}>
-        <caption className={cx('nova-table__caption', hideCaption && 'nova-visually-hidden')}>{caption}</caption>
+    <div className={cx('atlas-table-wrap', `atlas-table-wrap--${responsive}`)} tabIndex={responsive === 'scroll' ? 0 : undefined} role={responsive === 'scroll' ? 'region' : undefined} aria-label={responsive === 'scroll' ? caption : undefined}>
+      <table className={cx('atlas-table', `atlas-table--${density}`)} aria-busy={loading || undefined}>
+        <caption className={cx('atlas-table__caption', hideCaption && 'atlas-visually-hidden')}>{caption}</caption>
         <thead>
           <tr>
             {selectable && (
-              <th scope="col" className="nova-table__select">
+              <th scope="col" className="atlas-table__select">
                 <Checkbox aria-label="Select all rows" checked={allSelected} indeterminate={someSelected} onChange={toggleAll} />
               </th>
             )}
@@ -102,13 +102,13 @@ export function Table<Row>({
                   key={col.key}
                   scope="col"
                   style={col.width ? { width: col.width } : undefined}
-                  className={cx(`nova-table__cell--${col.align ?? 'start'}`, col.priority === 'low' && 'nova-table__cell--low')}
+                  className={cx(`atlas-table__cell--${col.align ?? 'start'}`, col.priority === 'low' && 'atlas-table__cell--low')}
                   aria-sort={col.sortValue ? (active ? sort!.direction : 'none') : undefined}
                 >
                   {col.sortValue ? (
-                    <button type="button" className="nova-table__sort" onClick={() => toggleSort(col.key)}>
+                    <button type="button" className="atlas-table__sort" onClick={() => toggleSort(col.key)}>
                       {col.header}
-                      {active ? sort!.direction === 'ascending' ? <ArrowUp aria-hidden="true" /> : <ArrowDown aria-hidden="true" /> : <ArrowUpDown aria-hidden="true" className="nova-table__sort-idle" />}
+                      {active ? sort!.direction === 'ascending' ? <ArrowUp aria-hidden="true" /> : <ArrowDown aria-hidden="true" /> : <ArrowUpDown aria-hidden="true" className="atlas-table__sort-idle" />}
                     </button>
                   ) : (
                     col.header
@@ -121,13 +121,13 @@ export function Table<Row>({
         <tbody>
           {loading ? (
             <tr>
-              <td colSpan={columns.length + (selectable ? 1 : 0)} className="nova-table__status">
+              <td colSpan={columns.length + (selectable ? 1 : 0)} className="atlas-table__status">
                 <Spinner label="Loading rows" />
               </td>
             </tr>
           ) : sorted.length === 0 ? (
             <tr>
-              <td colSpan={columns.length + (selectable ? 1 : 0)} className="nova-table__status">
+              <td colSpan={columns.length + (selectable ? 1 : 0)} className="atlas-table__status">
                 {emptyState ?? 'No results'}
               </td>
             </tr>
@@ -136,14 +136,14 @@ export function Table<Row>({
               const id = getRowId(row);
               const isSelected = selected.includes(id);
               return (
-                <tr key={id} className={cx(isSelected && 'nova-table__row--selected')} aria-selected={selectable ? isSelected : undefined}>
+                <tr key={id} className={cx(isSelected && 'atlas-table__row--selected')} aria-selected={selectable ? isSelected : undefined}>
                   {selectable && (
-                    <td className="nova-table__select">
+                    <td className="atlas-table__select">
                       <Checkbox aria-label={`Select row ${id}`} checked={isSelected} onChange={() => toggle(id)} />
                     </td>
                   )}
                   {columns.map((col) => (
-                    <td key={col.key} data-label={col.header} className={cx(`nova-table__cell--${col.align ?? 'start'}`, col.priority === 'low' && 'nova-table__cell--low')}>
+                    <td key={col.key} data-label={col.header} className={cx(`atlas-table__cell--${col.align ?? 'start'}`, col.priority === 'low' && 'atlas-table__cell--low')}>
                       {col.render ? col.render(row) : String((row as Record<string, unknown>)[col.key] ?? '')}
                     </td>
                   ))}

@@ -50,18 +50,18 @@ export function ConfirmationDialog({ open, onCancel, onConfirm, title, descripti
   };
 
   return (
-    <Overlay open={open} onClose={busy ? () => undefined : onCancel} role="alertdialog" labelledBy={`${id}-t`} describedBy={`${id}-d`} closeOnScrimClick={false} initialFocus={cancelRef} panelClassName="nova-modal nova-modal--small nova-confirm">
-      <div className="nova-confirm__content">
+    <Overlay open={open} onClose={busy ? () => undefined : onCancel} role="alertdialog" labelledBy={`${id}-t`} describedBy={`${id}-d`} closeOnScrimClick={false} initialFocus={cancelRef} panelClassName="atlas-modal atlas-modal--small atlas-confirm">
+      <div className="atlas-confirm__content">
         {intent === 'destructive' && (
-          <span className="nova-confirm__icon" aria-hidden="true">
+          <span className="atlas-confirm__icon" aria-hidden="true">
             <AlertTriangle />
           </span>
         )}
-        <div className="nova-confirm__text">
-          <h2 id={`${id}-t`} className="nova-modal__title">
+        <div className="atlas-confirm__text">
+          <h2 id={`${id}-t`} className="atlas-modal__title">
             {title}
           </h2>
-          <div id={`${id}-d`} className="nova-modal__description">
+          <div id={`${id}-d`} className="atlas-modal__description">
             {description}
           </div>
           {confirmationText !== undefined && (
@@ -79,7 +79,7 @@ export function ConfirmationDialog({ open, onCancel, onConfirm, title, descripti
           )}
         </div>
       </div>
-      <footer className="nova-modal__footer">
+      <footer className="atlas-modal__footer">
         <Button ref={cancelRef} variant="outline" onClick={onCancel} disabled={busy}>
           {cancelLabel}
         </Button>

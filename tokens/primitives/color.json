@@ -22,7 +22,7 @@
       "950": { "$value": "#0E1217" }
     },
     "blue": {
-      "$description": "NOVA Blue. The single brand accent, reserved for primary actions, selection and focus.",
+      "$description": "Atlas Blue. The single brand accent, reserved for primary actions, selection and focus.",
       "50": { "$value": "#EEF3FF" },
       "100": { "$value": "#DCE6FF" },
       "200": { "$value": "#BACCFF" },

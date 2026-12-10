@@ -24,22 +24,22 @@ export interface DrawerProps {
 export function Drawer({ open, onClose, title, description, children, footer, side = 'end', size = 'small' }: DrawerProps) {
   const id = useId();
   return (
-    <Overlay open={open} onClose={onClose} placement={side} labelledBy={`${id}-t`} describedBy={description ? `${id}-d` : undefined} panelClassName={cx('nova-drawer', `nova-drawer--${size}`)}>
-      <header className="nova-drawer__header">
-        <div className="nova-drawer__titles">
-          <h2 id={`${id}-t`} className="nova-drawer__title">
+    <Overlay open={open} onClose={onClose} placement={side} labelledBy={`${id}-t`} describedBy={description ? `${id}-d` : undefined} panelClassName={cx('atlas-drawer', `atlas-drawer--${size}`)}>
+      <header className="atlas-drawer__header">
+        <div className="atlas-drawer__titles">
+          <h2 id={`${id}-t`} className="atlas-drawer__title">
             {title}
           </h2>
           {description && (
-            <p id={`${id}-d`} className="nova-drawer__description">
+            <p id={`${id}-d`} className="atlas-drawer__description">
               {description}
             </p>
           )}
         </div>
         <IconButton icon={<X />} label="Close" size="small" onClick={onClose} />
       </header>
-      <div className="nova-drawer__body">{children}</div>
-      {footer && <footer className="nova-drawer__footer">{footer}</footer>}
+      <div className="atlas-drawer__body">{children}</div>
+      {footer && <footer className="atlas-drawer__footer">{footer}</footer>}
     </Overlay>
   );
 }

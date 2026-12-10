@@ -1,18 +1,18 @@
-.nova-search .nova-input::-webkit-search-cancel-button { appearance: none; }
-.nova-search__clear {
+.atlas-search .atlas-input::-webkit-search-cancel-button { appearance: none; }
+.atlas-search__clear {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  width: var(--nova-control-icon-lg);
-  height: var(--nova-control-icon-lg);
-  margin-inline-end: calc(var(--nova-space-inset-xs) * -1);
+  width: var(--atlas-control-icon-lg);
+  height: var(--atlas-control-icon-lg);
+  margin-inline-end: calc(var(--atlas-space-inset-xs) * -1);
   padding: 0;
   border: 0;
-  border-radius: var(--nova-radius-indicator);
+  border-radius: var(--atlas-radius-indicator);
   background: transparent;
-  color: var(--nova-input-icon);
+  color: var(--atlas-input-icon);
   cursor: pointer;
 }
-.nova-search__clear:hover { background: var(--nova-color-action-ghost-hover); color: var(--nova-color-icon-primary); }
-.nova-search__clear svg { width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); }
+.atlas-search__clear:hover { background: var(--atlas-color-action-ghost-hover); color: var(--atlas-color-icon-primary); }
+.atlas-search__clear svg { width: var(--atlas-control-icon-sm); height: var(--atlas-control-icon-sm); }

@@ -42,11 +42,11 @@ export function Tooltip({ content, children, placement = 'top', delay = 400 }: T
   const childProps = children.props as { 'aria-describedby'?: string };
 
   return (
-    <span className="nova-tooltip-anchor" onMouseEnter={() => show()} onMouseLeave={hide} onFocus={() => show(true)} onBlur={hide}>
+    <span className="atlas-tooltip-anchor" onMouseEnter={() => show()} onMouseLeave={hide} onFocus={() => show(true)} onBlur={hide}>
       {cloneElement(children, {
         'aria-describedby': [childProps['aria-describedby'], open ? id : undefined].filter(Boolean).join(' ') || undefined,
       } as Record<string, unknown>)}
-      <span role="tooltip" id={id} className={cx('nova-tooltip', `nova-tooltip--${placement}`, open && 'nova-tooltip--open')} hidden={!open}>
+      <span role="tooltip" id={id} className={cx('atlas-tooltip', `atlas-tooltip--${placement}`, open && 'atlas-tooltip--open')} hidden={!open}>
         {content}
       </span>
     </span>

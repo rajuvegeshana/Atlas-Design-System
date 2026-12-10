@@ -51,7 +51,7 @@ export const changelog: ChangelogEntry[] = [
     type: 'major',
     summary: 'First stable release: three-layer tokens and 38 stable components.',
     changes: [
-      { kind: 'Breaking', text: 'Token names moved from flat (--blue-600) to layered (--nova-color-blue-600). Codemod: npx nova-codemod tokens-v1.' },
+      { kind: 'Breaking', text: 'Token names moved from flat (--blue-600) to layered (--atlas-color-blue-600). Codemod: npx atlas-codemod tokens-v1.' },
       { kind: 'Breaking', text: 'Button `type` prop renamed to `variant`; `kind="danger"` is now `variant="destructive"`.' },
       { kind: 'Removed', text: 'Legacy Modal `isOpen` prop (deprecated since 0.8). Use `open`.' },
     ],

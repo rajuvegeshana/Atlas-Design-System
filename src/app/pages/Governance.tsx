@@ -24,15 +24,15 @@ function Contribution() {
   return (
     <>
       <Prose>
-        <p>NOVA runs a <strong>federated model</strong>: a small core team owns tokens, infrastructure and quality gates; product teams contribute components through a defined path. The goal is that contributing is easier than building a one-off.</p>
+        <p>Atlas runs a <strong>federated model</strong>: a small core team owns tokens, infrastructure and quality gates; product teams contribute components through a defined path. The goal is that contributing is easier than building a one-off.</p>
       </Prose>
       <ol className="docs-steps">
         {steps.map(([title, body], i) => (
           <li key={title} className="docs-steps__item">
             <span className="docs-steps__num" aria-hidden="true">{i + 1}</span>
             <div>
-              <h3 className="nova-text-heading-sm">{title}</h3>
-              <p className="nova-text-secondary">{body}</p>
+              <h3 className="atlas-text-heading-sm">{title}</h3>
+              <p className="atlas-text-secondary">{body}</p>
             </div>
           </li>
         ))}
@@ -46,7 +46,7 @@ function Contribution() {
 ### Problem
 What user problem does this solve? Where does it occur today? (links, screenshots)
 ### Existing alternatives considered
-Which NOVA components were evaluated and why they fall short.
+Which Atlas components were evaluated and why they fall short.
 ### Proposed API
 Props, variants, sizes, states. Composition with existing components.
 ### Accessibility
@@ -68,7 +68,7 @@ function Versioning() {
   return (
     <>
       <Prose>
-        <p>NOVA follows <strong>semantic versioning</strong> for the package, the tokens and the Figma library together; one version number describes all three so designers and engineers can say “we are on 1.4”.</p>
+        <p>Atlas follows <strong>semantic versioning</strong> for the package, the tokens and the Figma library together; one version number describes all three so designers and engineers can say “we are on 1.4”.</p>
       </Prose>
       <KeyValueTable
         caption="Release types"
@@ -111,7 +111,7 @@ function Lifecycle() {
         {lifecycle.map(([name, tone, body], i) => (
           <div key={name} role="listitem" className="docs-lifecycle__stage">
             <Badge tone={tone} dot>{name}</Badge>
-            <p className="nova-text-secondary">{body}</p>
+            <p className="atlas-text-secondary">{body}</p>
             {i < lifecycle.length - 1 && <ArrowRight aria-hidden="true" className="docs-lifecycle__arrow" />}
           </div>
         ))}
@@ -157,8 +157,8 @@ function Naming() {
           ['Prop values', 'lowercase strings from shared unions', "size='small' | 'medium' | 'large'"],
           ['Figma properties', 'Title Case; values match React values capitalised', 'Size = Small | Medium | Large'],
           ['Events', 'on + Verb / on + Noun + Change', 'onClick, onOpenChange, onSelectionChange'],
-          ['CSS classes', 'nova-block__element--modifier (BEM)', '.nova-button--primary'],
-          ['CSS variables', '--nova-{token.path.with.dashes}', '--nova-color-text-primary'],
+          ['CSS classes', 'atlas-block__element--modifier (BEM)', '.atlas-button--primary'],
+          ['CSS variables', '--atlas-{token.path.with.dashes}', '--atlas-color-text-primary'],
           ['Tokens', 'category.concept.variant.state', 'color.action.primary.hover'],
           ['Files', 'One folder per component: Name.tsx, Name.css, Name.test.tsx, Name.stories.tsx, index.ts', 'components/actions/Button/'],
         ]}
@@ -212,7 +212,7 @@ function Release() {
         ].map(([title, body], i) => (
           <li key={title} className="docs-steps__item">
             <span className="docs-steps__num" aria-hidden="true">{i + 1}</span>
-            <div><h3 className="nova-text-heading-sm">{title}</h3><p className="nova-text-secondary">{body}</p></div>
+            <div><h3 className="atlas-text-heading-sm">{title}</h3><p className="atlas-text-secondary">{body}</p></div>
           </li>
         ))}
       </ol>
@@ -228,9 +228,9 @@ function Changelog() {
       {changelog.map((c) => (
         <Card key={c.version} padding="compact">
           <Stack direction="horizontal" gap="sm" wrap>
-            <h2 className="nova-text-heading-sm">v{c.version}</h2>
+            <h2 className="atlas-text-heading-sm">v{c.version}</h2>
             <Badge tone={c.type === 'major' ? 'error' : c.type === 'minor' ? 'brand' : 'neutral'}>{c.type}</Badge>
-            <time className="nova-text-secondary" dateTime={c.date}>{c.date}</time>
+            <time className="atlas-text-secondary" dateTime={c.date}>{c.date}</time>
           </Stack>
           <p>{c.summary}</p>
           <ul className="docs-list">
@@ -254,11 +254,11 @@ function Migration() {
         rows={[
           ['Card elevated removed', <code key="a">{'<Card elevated'}</code>, <code key="b">{'<Card variant="elevated"'}</code>, 'Yes'],
           ['Badge tone "danger" removed', <code key="c">tone="danger"</code>, <code key="d">tone="error"</code>, 'Yes'],
-          ['Semantic token rename', <code key="e">--nova-color-surface-*</code>, <code key="f">--nova-color-background-*</code>, 'Yes (CSS + TS)'],
+          ['Semantic token rename', <code key="e">--atlas-color-surface-*</code>, <code key="f">--atlas-color-background-*</code>, 'Yes (CSS + TS)'],
           ['SplitButton graduates to stable', '—', 'No change if you used documented props', 'n/a'],
         ]}
       />
-      <CodeBlock language="bash" label="Codemod command" code={`npx @nova/codemods 2.0 ./src --dry-run   # preview\nnpx @nova/codemods 2.0 ./src             # apply`} />
+      <CodeBlock language="bash" label="Codemod command" code={`npx @atlas/codemods 2.0 ./src --dry-run   # preview\nnpx @atlas/codemods 2.0 ./src             # apply`} />
       <Alert tone="info" title="Illustrative">The codemod package is described as part of the governance model; it is not implemented in this repository.</Alert>
     </>
   );
@@ -270,7 +270,7 @@ function Ownership() {
       <KeyValueTable caption="Ownership" head={['Area', 'Owning team', 'Responsibilities']} rows={owners.map((o) => [o.area, o.team, o.responsibilities])} />
       <DocSection title="RACI for a new component">
         <KeyValueTable caption="RACI" head={['Activity', 'Contributing team', 'DS core', 'A11y champions', 'Owning area']} rows={[['Proposal', 'R/A', 'C', 'C', 'C'], ['Design', 'R', 'A', 'C', 'C'], ['Accessibility review', 'C', 'I', 'R/A', 'I'], ['Implementation', 'R', 'A', 'C', 'C'], ['Documentation', 'R', 'A', 'C', 'I'], ['Maintenance after stable', 'I', 'C', 'C', 'R/A']]} />
-        <p className="nova-text-secondary">R = Responsible, A = Accountable, C = Consulted, I = Informed.</p>
+        <p className="atlas-text-secondary">R = Responsible, A = Accountable, C = Consulted, I = Informed.</p>
       </DocSection>
       <DocSection title="Open proposals">
         <DemoLabel />

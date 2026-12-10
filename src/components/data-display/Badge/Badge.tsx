@@ -17,10 +17,10 @@ export interface BadgeProps extends HTMLAttributes<HTMLSpanElement> {
 /** Short status or metadata label. Not interactive; use a Button or Tag for actions. */
 export function Badge({ tone = 'neutral', variant = 'subtle', size = 'medium', dot, icon, className, children, ...rest }: BadgeProps) {
   return (
-    <span className={cx('nova-badge', `nova-badge--${tone}`, `nova-badge--${variant}`, `nova-badge--${size}`, className)} {...rest}>
-      {dot && <span className="nova-badge__dot" aria-hidden="true" />}
+    <span className={cx('atlas-badge', `atlas-badge--${tone}`, `atlas-badge--${variant}`, `atlas-badge--${size}`, className)} {...rest}>
+      {dot && <span className="atlas-badge__dot" aria-hidden="true" />}
       {icon && (
-        <span className="nova-badge__icon" aria-hidden="true">
+        <span className="atlas-badge__icon" aria-hidden="true">
           {icon}
         </span>
       )}

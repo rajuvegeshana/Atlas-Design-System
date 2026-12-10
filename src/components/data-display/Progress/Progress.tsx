@@ -24,12 +24,12 @@ export function Progress({ value, max = 100, label, hideLabel, showValue, tone =
   const determinate = typeof value === 'number';
   const pct = determinate ? Math.min(100, Math.max(0, (value / max) * 100)) : 0;
   return (
-    <div className={cx('nova-progress', `nova-progress--${tone}`, `nova-progress--${size}`)}>
-      <div className={cx('nova-progress__header', hideLabel && 'nova-visually-hidden')}>
-        <span id={`${id}-label`} className="nova-progress__label">
+    <div className={cx('atlas-progress', `atlas-progress--${tone}`, `atlas-progress--${size}`)}>
+      <div className={cx('atlas-progress__header', hideLabel && 'atlas-visually-hidden')}>
+        <span id={`${id}-label`} className="atlas-progress__label">
           {label}
         </span>
-        {showValue && determinate && <span className="nova-progress__value">{valueText ?? `${Math.round(pct)}%`}</span>}
+        {showValue && determinate && <span className="atlas-progress__value">{valueText ?? `${Math.round(pct)}%`}</span>}
       </div>
       <div
         role="progressbar"
@@ -39,12 +39,12 @@ export function Progress({ value, max = 100, label, hideLabel, showValue, tone =
         aria-valuenow={determinate ? value : undefined}
         aria-valuetext={determinate ? valueText : undefined}
         aria-describedby={helperText ? `${id}-helper` : undefined}
-        className="nova-progress__track"
+        className="atlas-progress__track"
       >
-        <div className={cx('nova-progress__fill', !determinate && 'nova-progress__fill--indeterminate')} style={determinate ? { width: `${pct}%` } : undefined} />
+        <div className={cx('atlas-progress__fill', !determinate && 'atlas-progress__fill--indeterminate')} style={determinate ? { width: `${pct}%` } : undefined} />
       </div>
       {helperText && (
-        <p id={`${id}-helper`} className="nova-progress__helper">
+        <p id={`${id}-helper`} className="atlas-progress__helper">
           {helperText}
         </p>
       )}

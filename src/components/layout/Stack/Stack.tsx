@@ -20,7 +20,7 @@ const tokenFor = (direction: 'vertical' | 'horizontal', gap: Space) => {
   const group = direction === 'vertical' ? 'stack' : 'inline';
   // inline scale has no 2xl; fall back to xl
   const step = group === 'inline' && gap === '2xl' ? 'xl' : gap;
-  return `var(--nova-space-${group}-${step})`;
+  return `var(--atlas-space-${group}-${step})`;
 };
 
 /** One-dimensional layout with token-based gaps. Replaces ad-hoc margins between siblings. */
@@ -29,12 +29,12 @@ export function Stack({ direction = 'vertical', gap = 'md', align, justify, wrap
   return (
     <Tag
       className={cx(
-        'nova-stack',
-        `nova-stack--${direction}`,
-        align && `nova-stack--align-${align}`,
-        justify && `nova-stack--justify-${justify}`,
-        wrap && 'nova-stack--wrap',
-        collapseBelow && 'nova-stack--collapse-tablet',
+        'atlas-stack',
+        `atlas-stack--${direction}`,
+        align && `atlas-stack--align-${align}`,
+        justify && `atlas-stack--justify-${justify}`,
+        wrap && 'atlas-stack--wrap',
+        collapseBelow && 'atlas-stack--collapse-tablet',
         className,
       )}
       style={{ '--_gap': tokenFor(direction, gap), ...style } as CSSProperties}

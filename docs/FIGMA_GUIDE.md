@@ -1,6 +1,6 @@
 # Figma guide
 
-**File:** [NOVA Design System](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx)
+**File:** [Atlas Design System](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx)
 
 The file was generated through the Figma MCP integration (Plugin API scripts) from `tokens/build/figma-variables.json` and the component registry. It was not drawn by hand. Node and collection IDs are recorded in `figma/figma-build-ledger.json`.
 
@@ -9,7 +9,7 @@ The file was generated through the Figma MCP integration (Plugin API scripts) fr
 | Asset | Count | Notes |
 | --- | --- | --- |
 | Variable collections | 4 | Primitives (Value), Semantic (Light, Dark), Layout (Mobile, Tablet, Desktop), Component (Value) |
-| Variables | 493 | 165 + 70 + 102 + 156. Every Semantic, Layout and Component variable is an alias, except six transparent button values and the Layout column counts. Every variable has explicit scopes and WEB code syntax `var(--nova-…)` |
+| Variables | 493 | 165 + 70 + 102 + 156. Every Semantic, Layout and Component variable is an alias, except six transparent button values and the Layout column counts. Every variable has explicit scopes and WEB code syntax `var(--atlas-…)` |
 | Text styles | 12 | Display, Heading XL to SM, Body LG to SM, Label MD and SM, Overline, Code. Font size and line height are bound to Layout variables, so Display and Heading XL respond to Layout modes |
 | Effect styles | 8 | Elevation/Light/1–4 and Elevation/Dark/1–4. Figma effect styles cannot switch by mode, so there are two sets |
 | Icon components | 14 | Lucide glyphs (the same icon set as code), 24px grid, stroke bound to `color/icon/primary` |

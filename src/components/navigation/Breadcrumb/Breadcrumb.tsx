@@ -25,33 +25,33 @@ export function Breadcrumb({ items, maxItems = 4, className }: BreadcrumbProps) 
   const collapse = !expanded && items.length > maxItems;
   const visible = collapse ? [items[0], null, ...items.slice(-(maxItems - 2))] : items;
   return (
-    <nav aria-label="Breadcrumb" className={cx('nova-breadcrumb', className)}>
-      <ol className="nova-breadcrumb__list">
+    <nav aria-label="Breadcrumb" className={cx('atlas-breadcrumb', className)}>
+      <ol className="atlas-breadcrumb__list">
         {visible.map((item, i) => {
           const isLast = i === visible.length - 1;
           const isParent = i === visible.length - 2;
           if (item === null) {
             return (
-              <li key="ellipsis" className="nova-breadcrumb__item">
-                <button type="button" className="nova-breadcrumb__ellipsis" aria-label={`Show ${items.length - maxItems + 1} more`} onClick={() => setExpanded(true)}>
+              <li key="ellipsis" className="atlas-breadcrumb__item">
+                <button type="button" className="atlas-breadcrumb__ellipsis" aria-label={`Show ${items.length - maxItems + 1} more`} onClick={() => setExpanded(true)}>
                   …
                 </button>
-                <ChevronRight className="nova-breadcrumb__separator" aria-hidden="true" />
+                <ChevronRight className="atlas-breadcrumb__separator" aria-hidden="true" />
               </li>
             );
           }
           return (
-            <li key={`${item.label}-${i}`} className={cx('nova-breadcrumb__item', isParent && 'nova-breadcrumb__item--parent', isLast && 'nova-breadcrumb__item--current')}>
+            <li key={`${item.label}-${i}`} className={cx('atlas-breadcrumb__item', isParent && 'atlas-breadcrumb__item--parent', isLast && 'atlas-breadcrumb__item--current')}>
               {isLast || !item.href ? (
-                <span aria-current={isLast ? 'page' : undefined} className="nova-breadcrumb__current">
+                <span aria-current={isLast ? 'page' : undefined} className="atlas-breadcrumb__current">
                   {item.label}
                 </span>
               ) : (
-                <a href={item.href} className="nova-breadcrumb__link">
+                <a href={item.href} className="atlas-breadcrumb__link">
                   {item.label}
                 </a>
               )}
-              {!isLast && <ChevronRight className="nova-breadcrumb__separator" aria-hidden="true" />}
+              {!isLast && <ChevronRight className="atlas-breadcrumb__separator" aria-hidden="true" />}
             </li>
           );
         })}
