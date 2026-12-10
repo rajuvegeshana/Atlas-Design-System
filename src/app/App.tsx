@@ -49,7 +49,7 @@ function Shell() {
       <header className="docs-header">
         {!isDesktop && <IconButton icon={<Menu />} label="Open navigation" onClick={() => setDrawerOpen(true)} />}
         <a href="#/" className="docs-brand" aria-label="Atlas Design System home">
-          <span className="docs-brand__mark" aria-hidden="true">N</span>
+          <span className="docs-brand__mark" aria-hidden="true">A</span>
           <span className="docs-brand__name">Atlas</span>
           <Badge size="small" tone="brand">v{pkg.version}</Badge>
         </a>
