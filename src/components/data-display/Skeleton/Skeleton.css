@@ -1,0 +1,13 @@
+.nova-skeleton {
+  display: block;
+  width: 100%;
+  background: linear-gradient(90deg, var(--nova-skeleton-base) 0%, var(--nova-skeleton-highlight) 50%, var(--nova-skeleton-base) 100%);
+  background-size: 200% 100%;
+  animation: nova-skeleton-shimmer calc(var(--nova-motion-duration-loop) * 2) linear infinite;
+}
+.nova-skeleton--text { height: var(--nova-typography-body-md-font-size); border-radius: var(--nova-radius-indicator); }
+.nova-skeleton--rectangle { height: var(--nova-control-height-lg); border-radius: var(--nova-radius-container); }
+.nova-skeleton--circle { width: var(--nova-control-height-md); height: var(--nova-control-height-md); border-radius: var(--nova-radius-pill); }
+.nova-skeleton-lines { display: flex; flex-direction: column; gap: var(--nova-space-stack-sm); width: 100%; }
+@keyframes nova-skeleton-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .nova-skeleton { animation: none; background: var(--nova-skeleton-base); } }

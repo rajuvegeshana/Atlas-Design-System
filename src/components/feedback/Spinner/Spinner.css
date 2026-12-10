@@ -1,0 +1,5 @@
+.nova-spinner { display: inline-flex; width: var(--nova-control-icon-md); height: var(--nova-control-icon-md); }
+.nova-spinner--small { width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); }
+.nova-spinner--large { width: var(--nova-control-icon-lg); height: var(--nova-control-icon-lg); }
+.nova-spinner svg { width: 100%; height: 100%; animation: nova-spin var(--nova-motion-duration-loop) linear infinite; }
+@keyframes nova-spin { to { transform: rotate(360deg); } }

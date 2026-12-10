@@ -1,0 +1,23 @@
+.nova-tooltip-anchor { position: relative; display: inline-flex; }
+.nova-tooltip {
+  position: absolute;
+  z-index: var(--nova-layer-tooltip);
+  width: max-content;
+  max-width: var(--nova-tooltip-max-width);
+  padding: var(--nova-space-inset-xs) var(--nova-space-inset-sm);
+  border-radius: var(--nova-tooltip-radius);
+  background: var(--nova-tooltip-background);
+  color: var(--nova-tooltip-text);
+  font-size: var(--nova-typography-body-sm-font-size);
+  line-height: var(--nova-typography-body-sm-line-height);
+  font-weight: var(--nova-typography-label-sm-font-weight);
+  text-align: center;
+  box-shadow: var(--nova-elevation-2);
+  animation: nova-tooltip-in var(--nova-motion-duration-fast) var(--nova-motion-easing-enter);
+}
+.nova-tooltip[hidden] { display: none; }
+.nova-tooltip--top { inset-block-end: calc(100% + var(--nova-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
+.nova-tooltip--bottom { inset-block-start: calc(100% + var(--nova-space-stack-sm)); inset-inline-start: 50%; transform: translateX(-50%); }
+.nova-tooltip--start { inset-inline-end: calc(100% + var(--nova-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
+.nova-tooltip--end { inset-inline-start: calc(100% + var(--nova-space-inline-sm)); inset-block-start: 50%; transform: translateY(-50%); }
+@keyframes nova-tooltip-in { from { opacity: 0; } }

@@ -1,0 +1,106 @@
+{
+  "tabs": {
+    "indicator": {
+      "$value": "{color.border.selected}",
+      "$type": "color"
+    },
+    "text": {
+      "$value": "{color.text.secondary}",
+      "$type": "color"
+    },
+    "text-selected": {
+      "$value": "{color.text.primary}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    }
+  },
+  "menu": {
+    "background": {
+      "$value": "{color.background.elevated}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    },
+    "shadow": {
+      "$value": "{elevation.3}",
+      "$type": "shadow"
+    },
+    "radius": {
+      "$value": "{radius.overlay}",
+      "$type": "dimension"
+    },
+    "item-hover": {
+      "$value": "{color.background.hover}",
+      "$type": "color"
+    },
+    "min-width": {
+      "$value": "{width.menu}",
+      "$type": "dimension"
+    }
+  },
+  "sidebar": {
+    "background": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    },
+    "width": {
+      "$value": "{width.sidebar}",
+      "$type": "dimension"
+    },
+    "width-collapsed": {
+      "$value": "{width.sidebar-collapsed}",
+      "$type": "dimension"
+    },
+    "item-hover": {
+      "$value": "{color.background.hover}",
+      "$type": "color"
+    },
+    "item-selected": {
+      "$value": "{color.background.selected}",
+      "$type": "color"
+    },
+    "item-selected-text": {
+      "$value": "{color.text.selected}",
+      "$type": "color"
+    }
+  },
+  "pagination": {
+    "item-selected": {
+      "$value": "{color.action.primary.default}",
+      "$type": "color"
+    },
+    "item-selected-text": {
+      "$value": "{color.text.on-action}",
+      "$type": "color"
+    }
+  },
+  "breadcrumb": {
+    "separator": {
+      "$value": "{color.icon.secondary}",
+      "$type": "color"
+    }
+  },
+  "navbar": {
+    "background": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    },
+    "height": {
+      "$value": "{layout-size.header-height}",
+      "$type": "dimension"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.nova-field { display: flex; flex-direction: column; gap: var(--nova-field-gap); min-width: 0; }
+.nova-field__label {
+  font-size: var(--nova-typography-label-md-font-size);
+  line-height: var(--nova-typography-label-md-line-height);
+  font-weight: var(--nova-typography-label-md-font-weight);
+  color: var(--nova-field-label);
+}
+.nova-field__required { color: var(--nova-field-required); }
+.nova-field__optional { color: var(--nova-field-helper); font-weight: var(--nova-typography-body-md-font-weight); }
+.nova-field__helper,
+.nova-field__error {
+  display: flex;
+  gap: var(--nova-space-inline-xs);
+  font-size: var(--nova-typography-body-sm-font-size);
+  line-height: var(--nova-typography-body-sm-line-height);
+  color: var(--nova-field-helper);
+}
+.nova-field__error { color: var(--nova-field-error); font-weight: var(--nova-typography-label-sm-font-weight); }
+.nova-field__error-icon { flex-shrink: 0; width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); }
+.nova-field--disabled .nova-field__label { color: var(--nova-color-text-disabled); }

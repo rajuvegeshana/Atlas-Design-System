@@ -1,0 +1,24 @@
+{
+  "$description": "Responsive semantic tokens. Each token declares a value per layout mode. The build emits mobile-first CSS (mobile in :root, tablet and desktop in min-width media queries) and a Figma 'Layout' collection with Mobile / Tablet / Desktop modes.",
+  "layout": {
+    "$type": "dimension",
+    "page-margin": { "$value": "{spacing.16}", "$description": "Horizontal page padding.", "$extensions": { "nova": { "modes": { "mobile": "{spacing.16}", "tablet": "{spacing.24}", "desktop": "{spacing.32}" } } } },
+    "gutter": { "$value": "{spacing.16}", "$description": "Gap between grid columns.", "$extensions": { "nova": { "modes": { "mobile": "{spacing.16}", "tablet": "{spacing.20}", "desktop": "{spacing.24}" } } } },
+    "section-gap": { "$value": "{spacing.32}", "$description": "Vertical gap between page sections.", "$extensions": { "nova": { "modes": { "mobile": "{spacing.32}", "tablet": "{spacing.40}", "desktop": "{spacing.48}" } } } },
+    "columns": { "$type": "number", "$value": 4, "$description": "Grid column count.", "$extensions": { "nova": { "modes": { "mobile": 4, "tablet": 8, "desktop": 12 } } } }
+  },
+  "typography": {
+    "display": {
+      "font-size": { "$type": "dimension", "$value": "{font.size.30}", "$extensions": { "nova": { "modes": { "mobile": "{font.size.30}", "tablet": "{font.size.36}", "desktop": "{font.size.48}" } } } },
+      "line-height": { "$type": "dimension", "$value": "{font.line-height.38}", "$extensions": { "nova": { "modes": { "mobile": "{font.line-height.38}", "tablet": "{font.line-height.44}", "desktop": "{font.line-height.56}" } } } },
+      "font-weight": { "$type": "fontWeight", "$value": "{font.weight.bold}" },
+      "letter-spacing": { "$type": "dimension", "$value": "{font.letter-spacing.tight}" }
+    },
+    "heading-xl": {
+      "font-size": { "$type": "dimension", "$value": "{font.size.24}", "$extensions": { "nova": { "modes": { "mobile": "{font.size.24}", "tablet": "{font.size.30}", "desktop": "{font.size.30}" } } } },
+      "line-height": { "$type": "dimension", "$value": "{font.line-height.32}", "$extensions": { "nova": { "modes": { "mobile": "{font.line-height.32}", "tablet": "{font.line-height.38}", "desktop": "{font.line-height.38}" } } } },
+      "font-weight": { "$type": "fontWeight", "$value": "{font.weight.semibold}" },
+      "letter-spacing": { "$type": "dimension", "$value": "{font.letter-spacing.tight}" }
+    }
+  }
+}

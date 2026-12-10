@@ -1,0 +1,120 @@
+{
+  "badge": {
+    "radius": {
+      "$value": "{radius.pill}",
+      "$type": "dimension"
+    },
+    "neutral": {
+      "background": {
+        "$value": "{color.background.tertiary}",
+        "$type": "color"
+      },
+      "text": {
+        "$value": "{color.text.secondary}",
+        "$type": "color"
+      }
+    },
+    "brand": {
+      "background": {
+        "$value": "{color.action.secondary.default}",
+        "$type": "color"
+      },
+      "text": {
+        "$value": "{color.action.secondary.text}",
+        "$type": "color"
+      }
+    }
+  },
+  "avatar": {
+    "background": {
+      "$value": "{color.action.secondary.default}",
+      "$type": "color"
+    },
+    "text": {
+      "$value": "{color.action.secondary.text}",
+      "$type": "color"
+    },
+    "ring": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    }
+  },
+  "tooltip": {
+    "background": {
+      "$value": "{color.background.inverse}",
+      "$type": "color"
+    },
+    "text": {
+      "$value": "{color.text.inverse}",
+      "$type": "color"
+    },
+    "radius": {
+      "$value": "{radius.control}",
+      "$type": "dimension"
+    },
+    "max-width": {
+      "$value": "{width.tooltip}",
+      "$type": "dimension"
+    }
+  },
+  "progress": {
+    "track": {
+      "$value": "{color.background.tertiary}",
+      "$type": "color"
+    },
+    "fill": {
+      "$value": "{color.action.primary.default}",
+      "$type": "color"
+    },
+    "height": {
+      "$value": "{indicator.track}",
+      "$type": "dimension"
+    }
+  },
+  "skeleton": {
+    "base": {
+      "$value": "{color.background.tertiary}",
+      "$type": "color"
+    },
+    "highlight": {
+      "$value": "{color.background.hover}",
+      "$type": "color"
+    }
+  },
+  "table": {
+    "header-background": {
+      "$value": "{color.background.secondary}",
+      "$type": "color"
+    },
+    "header-text": {
+      "$value": "{color.text.secondary}",
+      "$type": "color"
+    },
+    "row-border": {
+      "$value": "{color.border.subtle}",
+      "$type": "color"
+    },
+    "row-hover": {
+      "$value": "{color.background.hover}",
+      "$type": "color"
+    },
+    "row-selected": {
+      "$value": "{color.background.selected}",
+      "$type": "color"
+    },
+    "cell-padding-block": {
+      "$value": "{space.inset.md}",
+      "$type": "dimension"
+    },
+    "cell-padding-inline": {
+      "$value": "{space.inset.lg}",
+      "$type": "dimension"
+    }
+  },
+  "divider": {
+    "color": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "$description": "4px base grid. Names are the pixel value so the scale is self-documenting (spacing.16 = 16px).",
+    "0": { "$value": "0px" },
+    "2": { "$value": "2px" },
+    "4": { "$value": "4px" },
+    "6": { "$value": "6px" },
+    "8": { "$value": "8px" },
+    "12": { "$value": "12px" },
+    "16": { "$value": "16px" },
+    "20": { "$value": "20px" },
+    "24": { "$value": "24px" },
+    "32": { "$value": "32px" },
+    "40": { "$value": "40px" },
+    "48": { "$value": "48px" },
+    "64": { "$value": "64px" },
+    "80": { "$value": "80px" },
+    "96": { "$value": "96px" }
+  },
+  "size": {
+    "$type": "dimension",
+    "$description": "Fixed control and icon sizes. Control heights align to the 4px grid.",
+    "12": { "$value": "12px" },
+    "14": { "$value": "14px" },
+    "16": { "$value": "16px" },
+    "18": { "$value": "18px" },
+    "20": { "$value": "20px" },
+    "24": { "$value": "24px" },
+    "28": { "$value": "28px" },
+    "32": { "$value": "32px" },
+    "36": { "$value": "36px" },
+    "40": { "$value": "40px" },
+    "44": { "$value": "44px" },
+    "48": { "$value": "48px" },
+    "56": { "$value": "56px" },
+    "64": { "$value": "64px" },
+    "240": { "$value": "240px" },
+    "280": { "$value": "280px" },
+    "320": { "$value": "320px" },
+    "400": { "$value": "400px" },
+    "480": { "$value": "480px" },
+    "560": { "$value": "560px" },
+    "720": { "$value": "720px" }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": { "$value": "0px" },
+    "small": { "$value": "4px" },
+    "medium": { "$value": "6px" },
+    "large": { "$value": "8px" },
+    "xlarge": { "$value": "12px" },
+    "2xlarge": { "$value": "16px" },
+    "full": { "$value": "9999px" }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "0": { "$value": "0px" },
+    "1": { "$value": "1px" },
+    "2": { "$value": "2px" },
+    "3": { "$value": "3px" }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "$description": "Mobile < 768, Tablet 768–1023, Desktop >= 1024. Values are min-widths.",
+    "sm": { "$value": "640px" },
+    "md": { "$value": "768px" },
+    "lg": { "$value": "1024px" },
+    "xl": { "$value": "1280px" },
+    "2xl": { "$value": "1536px" }
+  },
+  "z-index": {
+    "$type": "number",
+    "base": { "$value": 0 },
+    "raised": { "$value": 10 },
+    "dropdown": { "$value": 1000 },
+    "sticky": { "$value": 1100 },
+    "overlay": { "$value": 1300 },
+    "modal": { "$value": 1400 },
+    "toast": { "$value": 1500 },
+    "tooltip": { "$value": 1600 }
+  },
+  "opacity": {
+    "$type": "number",
+    "disabled": { "$value": 0.48 },
+    "muted": { "$value": 0.64 }
+  }
+}

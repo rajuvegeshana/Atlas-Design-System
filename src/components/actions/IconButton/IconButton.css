@@ -1,0 +1,6 @@
+.nova-icon-button {
+  padding-inline: 0;
+  width: var(--_height);
+  min-width: var(--_height);
+}
+.nova-icon-button--pressed { background: var(--_bg-active); }

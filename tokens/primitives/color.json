@@ -1,0 +1,100 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "Layer 1 primitives. Raw palette. Never referenced directly by components; only semantic tokens alias these.",
+    "white": { "$value": "#FFFFFF" },
+    "black": { "$value": "#000000" },
+    "gray": {
+      "$description": "Cool neutral. The foundation of every surface, border and text colour.",
+      "25": { "$value": "#FAFBFC" },
+      "50": { "$value": "#F4F6F8" },
+      "100": { "$value": "#EBEEF2" },
+      "200": { "$value": "#DCE1E7" },
+      "300": { "$value": "#C3CAD3" },
+      "400": { "$value": "#98A2B0" },
+      "450": { "$value": "#7C8695" },
+      "500": { "$value": "#646E7D" },
+      "600": { "$value": "#525C6A" },
+      "700": { "$value": "#3B4451" },
+      "800": { "$value": "#262D37" },
+      "850": { "$value": "#1E242D" },
+      "900": { "$value": "#171C23" },
+      "950": { "$value": "#0E1217" }
+    },
+    "blue": {
+      "$description": "NOVA Blue. The single brand accent, reserved for primary actions, selection and focus.",
+      "50": { "$value": "#EEF3FF" },
+      "100": { "$value": "#DCE6FF" },
+      "200": { "$value": "#BACCFF" },
+      "300": { "$value": "#8CA8FF" },
+      "400": { "$value": "#6688FB" },
+      "500": { "$value": "#3A5CF0" },
+      "600": { "$value": "#2944D6" },
+      "700": { "$value": "#2236AD" },
+      "800": { "$value": "#1F2F8A" },
+      "900": { "$value": "#1D2B6E" },
+      "950": { "$value": "#141B42" }
+    },
+    "green": {
+      "50": { "$value": "#EAF8F0" },
+      "100": { "$value": "#CDEFDB" },
+      "200": { "$value": "#9EDFBA" },
+      "300": { "$value": "#63C892" },
+      "400": { "$value": "#30AE6E" },
+      "500": { "$value": "#16925A" },
+      "600": { "$value": "#0E7748" },
+      "700": { "$value": "#0E5E3B" },
+      "800": { "$value": "#0F4A31" },
+      "900": { "$value": "#0D3D29" },
+      "950": { "$value": "#082419" }
+    },
+    "red": {
+      "50": { "$value": "#FEF0EF" },
+      "100": { "$value": "#FDDCD9" },
+      "200": { "$value": "#FAB9B3" },
+      "300": { "$value": "#F58A80" },
+      "400": { "$value": "#EC5B4F" },
+      "500": { "$value": "#DC3B2F" },
+      "600": { "$value": "#BD2A20" },
+      "700": { "$value": "#9A231B" },
+      "800": { "$value": "#7D211B" },
+      "900": { "$value": "#671F1A" },
+      "950": { "$value": "#3B0F0C" }
+    },
+    "amber": {
+      "50": { "$value": "#FFF7E6" },
+      "100": { "$value": "#FFEBC2" },
+      "200": { "$value": "#FFD789" },
+      "300": { "$value": "#FFBD4A" },
+      "400": { "$value": "#F5A01F" },
+      "500": { "$value": "#DB8509" },
+      "600": { "$value": "#B46705" },
+      "700": { "$value": "#8E4F09" },
+      "800": { "$value": "#733F0D" },
+      "900": { "$value": "#5F350F" },
+      "950": { "$value": "#361C06" }
+    },
+    "cyan": {
+      "50": { "$value": "#E8F7FB" },
+      "100": { "$value": "#C8EDF5" },
+      "200": { "$value": "#94DBEB" },
+      "300": { "$value": "#56C3DC" },
+      "400": { "$value": "#22A6C6" },
+      "500": { "$value": "#0B88A8" },
+      "600": { "$value": "#0A6D89" },
+      "700": { "$value": "#0D576E" },
+      "800": { "$value": "#10475A" },
+      "900": { "$value": "#113B4B" },
+      "950": { "$value": "#08222C" }
+    },
+    "alpha": {
+      "$description": "Translucent neutrals for scrims and overlays.",
+      "black-8": { "$value": "#0E121714" },
+      "black-16": { "$value": "#0E121729" },
+      "black-48": { "$value": "#0E12177A" },
+      "black-64": { "$value": "#0E1217A3" },
+      "white-8": { "$value": "#FFFFFF14" },
+      "white-12": { "$value": "#FFFFFF1F" }
+    }
+  }
+}

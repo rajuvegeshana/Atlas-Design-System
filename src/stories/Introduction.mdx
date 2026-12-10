@@ -1,0 +1,26 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introduction" />
+
+# NOVA Design System
+
+Storybook is the **component workbench**: every component in the library has a story generated from the same
+registry that drives the documentation portal's playground, so the props, defaults and usage guidance shown here
+are the ones the portal and the Figma mapping use.
+
+- **Theme toolbar:** switches `data-theme` on `<html>`, exactly like the app.
+- **Viewport toolbar:** Mobile 375, Tablet 768 and Desktop 1280 presets match the token breakpoints.
+- **Accessibility panel:** runs axe-core on the rendered story. Colour contrast is also covered by unit tests on resolved tokens.
+- **Interactions panel:** `Button Matrix` has play-function tests for keyboard activation and the loading state.
+
+| Where | What it is for |
+| --- | --- |
+| Docs portal (`npm run dev`) | Guidelines, foundations, tokens, governance, dashboard, Figma mapping |
+| Storybook (`npm run storybook`) | Isolated component development, controls, a11y and interaction checks |
+| Figma library | Variables, styles and component sets generated from the same tokens |
+
+Regenerate component stories after adding a component to the registry:
+
+```sh
+node scripts/generate-stories.mjs
+```

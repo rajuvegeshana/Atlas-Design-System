@@ -1,0 +1,64 @@
+{
+  "checkbox": {
+    "size": {
+      "$value": "{indicator.size}",
+      "$type": "dimension"
+    },
+    "radius": {
+      "$value": "{radius.indicator}",
+      "$type": "dimension"
+    },
+    "border": {
+      "$value": "{color.border.strong}",
+      "$type": "color"
+    },
+    "background": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    },
+    "background-checked": {
+      "$value": "{color.action.primary.default}",
+      "$type": "color"
+    },
+    "background-checked-hover": {
+      "$value": "{color.action.primary.hover}",
+      "$type": "color"
+    },
+    "mark": {
+      "$value": "{color.text.on-action}",
+      "$type": "color"
+    }
+  },
+  "radio": {
+    "size": {
+      "$value": "{indicator.size}",
+      "$type": "dimension"
+    },
+    "dot": {
+      "$value": "{color.action.primary.default}",
+      "$type": "color"
+    }
+  },
+  "switch": {
+    "width": {
+      "$value": "{indicator.switch-width}",
+      "$type": "dimension"
+    },
+    "height": {
+      "$value": "{indicator.switch-height}",
+      "$type": "dimension"
+    },
+    "track-off": {
+      "$value": "{color.border.strong}",
+      "$type": "color"
+    },
+    "track-on": {
+      "$value": "{color.action.primary.default}",
+      "$type": "color"
+    },
+    "thumb": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    }
+  }
+}

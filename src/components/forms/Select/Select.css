@@ -1,0 +1,15 @@
+.nova-select-shell { padding-inline: 0; }
+.nova-select {
+  appearance: none;
+  padding-inline: var(--nova-input-padding-inline) calc(var(--nova-input-padding-inline) + var(--nova-control-icon-sm) + var(--nova-space-inline-sm));
+  cursor: pointer;
+}
+.nova-select__chevron {
+  position: absolute;
+  inset-inline-end: var(--nova-input-padding-inline);
+  width: var(--nova-control-icon-sm);
+  height: var(--nova-control-icon-sm);
+  color: var(--nova-input-icon);
+  pointer-events: none;
+}
+.nova-select option { background: var(--nova-color-background-elevated); color: var(--nova-color-text-primary); }

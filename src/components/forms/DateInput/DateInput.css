@@ -1,0 +1,2 @@
+.nova-date-input .nova-input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: var(--nova-opacity-disabled-content); }
+[data-theme='dark'] .nova-date-input .nova-input::-webkit-calendar-picker-indicator { filter: invert(1); }

@@ -1,0 +1,338 @@
+{
+  "color": {
+    "$type": "color",
+    "background": {
+      "primary": {
+        "$value": "{color.gray.900}",
+        "$description": "Default surface for content: cards, tables, inputs."
+      },
+      "secondary": {
+        "$value": "{color.gray.950}",
+        "$description": "Application canvas behind primary surfaces."
+      },
+      "tertiary": {
+        "$value": "{color.gray.850}",
+        "$description": "Wells, code blocks and subtle grouping."
+      },
+      "elevated": {
+        "$value": "{color.gray.850}",
+        "$description": "Floating surfaces: menus, popovers, dialogs."
+      },
+      "inverse": {
+        "$value": "{color.gray.50}",
+        "$description": "High-emphasis inverse surfaces: tooltips, toasts."
+      },
+      "overlay": {
+        "$value": "{color.alpha.black-64}",
+        "$description": "Scrim behind modal surfaces."
+      },
+      "hover": {
+        "$value": "{color.gray.800}",
+        "$description": "Hover fill for rows and list items."
+      },
+      "pressed": {
+        "$value": "{color.gray.700}",
+        "$description": "Pressed fill for rows and list items."
+      },
+      "selected": {
+        "$value": "{color.blue.950}",
+        "$description": "Selected row, item or option."
+      },
+      "disabled": {
+        "$value": "{color.gray.800}",
+        "$description": "Fill for disabled controls."
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.gray.50}",
+        "$description": "Body copy and headings."
+      },
+      "secondary": {
+        "$value": "{color.gray.300}",
+        "$description": "Supporting text, helper text, metadata."
+      },
+      "tertiary": {
+        "$value": "{color.gray.400}",
+        "$description": "Placeholders and low-emphasis labels."
+      },
+      "disabled": {
+        "$value": "{color.gray.600}",
+        "$description": "Text in disabled controls (exempt from contrast minimums)."
+      },
+      "inverse": {
+        "$value": "{color.gray.900}",
+        "$description": "Text on inverse backgrounds."
+      },
+      "on-action": {
+        "$value": "{color.white}",
+        "$description": "Text on solid primary and destructive actions."
+      },
+      "link": {
+        "$value": "{color.blue.300}",
+        "$description": "Inline links."
+      },
+      "link-hover": {
+        "$value": "{color.blue.200}",
+        "$description": "Inline links on hover."
+      },
+      "selected": {
+        "$value": "{color.blue.200}",
+        "$description": "Text in selected navigation items."
+      }
+    },
+    "icon": {
+      "primary": {
+        "$value": "{color.gray.200}",
+        "$description": "Default icon colour."
+      },
+      "secondary": {
+        "$value": "{color.gray.400}",
+        "$description": "De-emphasised icons."
+      },
+      "disabled": {
+        "$value": "{color.gray.600}",
+        "$description": "Icons in disabled controls."
+      },
+      "inverse": {
+        "$value": "{color.gray.900}",
+        "$description": "Icons on inverse backgrounds."
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.gray.700}",
+        "$description": "Decorative dividers and container outlines."
+      },
+      "subtle": {
+        "$value": "{color.gray.800}",
+        "$description": "Low-emphasis separators inside containers."
+      },
+      "strong": {
+        "$value": "{color.gray.500}",
+        "$description": "Boundaries of interactive controls. Meets 3:1 against background.primary."
+      },
+      "hover": {
+        "$value": "{color.gray.400}",
+        "$description": "Control boundary on hover."
+      },
+      "focus": {
+        "$value": "{color.blue.300}",
+        "$description": "Focus indicator. Meets 3:1 against all backgrounds."
+      },
+      "selected": {
+        "$value": "{color.blue.400}",
+        "$description": "Selected control boundary."
+      },
+      "disabled": {
+        "$value": "{color.gray.700}",
+        "$description": "Disabled control boundary."
+      },
+      "error": {
+        "$value": "{color.red.400}",
+        "$description": "Invalid control boundary."
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{color.blue.500}",
+          "$description": "Primary action fill."
+        },
+        "hover": {
+          "$value": "{color.blue.600}",
+          "$description": "Primary action fill on hover."
+        },
+        "active": {
+          "$value": "{color.blue.700}",
+          "$description": "Primary action fill when pressed."
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{color.blue.950}",
+          "$description": "Secondary (tinted) action fill."
+        },
+        "hover": {
+          "$value": "{color.blue.900}",
+          "$description": "Secondary action fill on hover."
+        },
+        "active": {
+          "$value": "{color.blue.800}",
+          "$description": "Secondary action fill when pressed."
+        },
+        "text": {
+          "$value": "{color.blue.200}",
+          "$description": "Text on secondary actions."
+        }
+      },
+      "neutral": {
+        "default": {
+          "$value": "{color.gray.800}",
+          "$description": "Neutral (tertiary) action fill."
+        },
+        "hover": {
+          "$value": "{color.gray.700}",
+          "$description": "Neutral action fill on hover."
+        },
+        "active": {
+          "$value": "{color.gray.600}",
+          "$description": "Neutral action fill when pressed."
+        }
+      },
+      "ghost": {
+        "hover": {
+          "$value": "{color.alpha.white-8}",
+          "$description": "Transparent action fill on hover. Translucent so it works on any surface."
+        },
+        "active": {
+          "$value": "{color.alpha.white-12}",
+          "$description": "Transparent action fill when pressed."
+        }
+      },
+      "destructive": {
+        "default": {
+          "$value": "{color.red.600}",
+          "$description": "Destructive action fill."
+        },
+        "hover": {
+          "$value": "{color.red.700}",
+          "$description": "Destructive action fill on hover."
+        },
+        "active": {
+          "$value": "{color.red.800}",
+          "$description": "Destructive action fill when pressed."
+        }
+      }
+    },
+    "feedback": {
+      "success": {
+        "background": {
+          "$value": "{color.green.950}",
+          "$description": "Subtle success surface."
+        },
+        "border": {
+          "$value": "{color.green.800}",
+          "$description": "Success container border."
+        },
+        "text": {
+          "$value": "{color.green.300}",
+          "$description": "Success text on the subtle surface."
+        },
+        "icon": {
+          "$value": "{color.green.400}",
+          "$description": "Success icon."
+        },
+        "solid": {
+          "$value": "{color.green.600}",
+          "$description": "High-emphasis success fill (solid badges, progress)."
+        },
+        "on-solid": {
+          "$value": "{color.white}",
+          "$description": "Text on the solid success fill."
+        }
+      },
+      "error": {
+        "background": {
+          "$value": "{color.red.950}",
+          "$description": "Subtle error surface."
+        },
+        "border": {
+          "$value": "{color.red.800}",
+          "$description": "Error container border."
+        },
+        "text": {
+          "$value": "{color.red.300}",
+          "$description": "Error text on the subtle surface."
+        },
+        "icon": {
+          "$value": "{color.red.400}",
+          "$description": "Error icon."
+        },
+        "solid": {
+          "$value": "{color.red.600}",
+          "$description": "High-emphasis error fill (solid badges, progress)."
+        },
+        "on-solid": {
+          "$value": "{color.white}",
+          "$description": "Text on the solid error fill."
+        }
+      },
+      "warning": {
+        "background": {
+          "$value": "{color.amber.950}",
+          "$description": "Subtle warning surface."
+        },
+        "border": {
+          "$value": "{color.amber.800}",
+          "$description": "Warning container border."
+        },
+        "text": {
+          "$value": "{color.amber.300}",
+          "$description": "Warning text on the subtle surface."
+        },
+        "icon": {
+          "$value": "{color.amber.400}",
+          "$description": "Warning icon."
+        },
+        "solid": {
+          "$value": "{color.amber.400}",
+          "$description": "High-emphasis warning fill (solid badges, progress)."
+        },
+        "on-solid": {
+          "$value": "{color.gray.950}",
+          "$description": "Text on the solid warning fill."
+        }
+      },
+      "info": {
+        "background": {
+          "$value": "{color.cyan.950}",
+          "$description": "Subtle info surface."
+        },
+        "border": {
+          "$value": "{color.cyan.800}",
+          "$description": "Info container border."
+        },
+        "text": {
+          "$value": "{color.cyan.300}",
+          "$description": "Info text on the subtle surface."
+        },
+        "icon": {
+          "$value": "{color.cyan.400}",
+          "$description": "Info icon."
+        },
+        "solid": {
+          "$value": "{color.cyan.600}",
+          "$description": "High-emphasis info fill (solid badges, progress)."
+        },
+        "on-solid": {
+          "$value": "{color.white}",
+          "$description": "Text on the solid info fill."
+        }
+      }
+    }
+  },
+  "elevation": {
+    "$type": "shadow",
+    "0": {
+      "$value": "none",
+      "$description": "Flat. Content sits on the surface."
+    },
+    "1": {
+      "$value": "0 1px 2px 0 {color.alpha.black-48}",
+      "$description": "Resting cards and raised controls."
+    },
+    "2": {
+      "$value": "0 2px 6px -1px {color.alpha.black-48}, 0 0 0 1px {color.alpha.white-8}",
+      "$description": "Sticky headers, hover-lifted cards."
+    },
+    "3": {
+      "$value": "0 8px 20px -4px {color.alpha.black-64}, 0 0 0 1px {color.alpha.white-8}",
+      "$description": "Menus, popovers, dropdowns."
+    },
+    "4": {
+      "$value": "0 16px 40px -8px {color.alpha.black-64}, 0 0 0 1px {color.alpha.white-12}",
+      "$description": "Dialogs, drawers, toasts."
+    }
+  }
+}

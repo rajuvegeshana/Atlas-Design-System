@@ -1,0 +1,18 @@
+.nova-search .nova-input::-webkit-search-cancel-button { appearance: none; }
+.nova-search__clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--nova-control-icon-lg);
+  height: var(--nova-control-icon-lg);
+  margin-inline-end: calc(var(--nova-space-inset-xs) * -1);
+  padding: 0;
+  border: 0;
+  border-radius: var(--nova-radius-indicator);
+  background: transparent;
+  color: var(--nova-input-icon);
+  cursor: pointer;
+}
+.nova-search__clear:hover { background: var(--nova-color-action-ghost-hover); color: var(--nova-color-icon-primary); }
+.nova-search__clear svg { width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); }

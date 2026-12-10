@@ -1,0 +1,451 @@
+{
+  "space": {
+    "$type": "dimension",
+    "$description": "Semantic spacing. Inset = padding inside a container, stack = vertical gap between siblings, inline = horizontal gap.",
+    "inset": {
+      "xs": {
+        "$value": "{spacing.4}"
+      },
+      "sm": {
+        "$value": "{spacing.8}"
+      },
+      "md": {
+        "$value": "{spacing.12}"
+      },
+      "lg": {
+        "$value": "{spacing.16}"
+      },
+      "xl": {
+        "$value": "{spacing.24}"
+      },
+      "2xl": {
+        "$value": "{spacing.32}"
+      }
+    },
+    "stack": {
+      "2xs": {
+        "$value": "{spacing.2}"
+      },
+      "xs": {
+        "$value": "{spacing.4}"
+      },
+      "sm": {
+        "$value": "{spacing.8}"
+      },
+      "md": {
+        "$value": "{spacing.16}"
+      },
+      "lg": {
+        "$value": "{spacing.24}"
+      },
+      "xl": {
+        "$value": "{spacing.32}"
+      },
+      "2xl": {
+        "$value": "{spacing.48}"
+      }
+    },
+    "inline": {
+      "2xs": {
+        "$value": "{spacing.2}"
+      },
+      "xs": {
+        "$value": "{spacing.4}"
+      },
+      "sm": {
+        "$value": "{spacing.8}"
+      },
+      "md": {
+        "$value": "{spacing.12}"
+      },
+      "lg": {
+        "$value": "{spacing.16}"
+      },
+      "xl": {
+        "$value": "{spacing.24}"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{radius.medium}",
+      "$description": "Buttons, inputs, selects, small interactive controls."
+    },
+    "container": {
+      "$value": "{radius.large}",
+      "$description": "Cards, panels, alerts, tables."
+    },
+    "overlay": {
+      "$value": "{radius.xlarge}",
+      "$description": "Dialogs, drawers, menus, toasts."
+    },
+    "indicator": {
+      "$value": "{radius.small}",
+      "$description": "Checkboxes, tags, small indicators."
+    },
+    "pill": {
+      "$value": "{radius.full}",
+      "$description": "Badges, switches, avatars."
+    }
+  },
+  "control": {
+    "$type": "dimension",
+    "height": {
+      "sm": {
+        "$value": "{size.32}",
+        "$description": "Dense tables and toolbars. Still exceeds the WCAG 2.2 24px minimum target."
+      },
+      "md": {
+        "$value": "{size.40}",
+        "$description": "Default for forms and actions."
+      },
+      "lg": {
+        "$value": "{size.48}",
+        "$description": "Marketing surfaces and touch-first contexts."
+      }
+    },
+    "icon": {
+      "sm": {
+        "$value": "{size.16}"
+      },
+      "md": {
+        "$value": "{size.18}"
+      },
+      "lg": {
+        "$value": "{size.20}"
+      }
+    }
+  },
+  "border": {
+    "$type": "dimension",
+    "width": {
+      "default": {
+        "$value": "{border-width.1}"
+      },
+      "strong": {
+        "$value": "{border-width.2}"
+      }
+    }
+  },
+  "focus": {
+    "$type": "dimension",
+    "ring": {
+      "width": {
+        "$value": "{border-width.2}",
+        "$description": "Focus indicator thickness (WCAG 2.4.13 recommends >= 2px)."
+      },
+      "offset": {
+        "$value": "{border-width.2}",
+        "$description": "Gap between control and focus ring so the ring contrasts against both."
+      }
+    }
+  },
+  "motion": {
+    "duration": {
+      "$type": "duration",
+      "instant": {
+        "$value": "{duration.0}"
+      },
+      "fast": {
+        "$value": "{duration.100}",
+        "$description": "Hover and colour changes.",
+        "$extensions": {
+          "nova": {
+            "reducedMotion": "0ms"
+          }
+        }
+      },
+      "moderate": {
+        "$value": "{duration.200}",
+        "$description": "Small components entering: menus, tooltips.",
+        "$extensions": {
+          "nova": {
+            "reducedMotion": "0ms"
+          }
+        }
+      },
+      "slow": {
+        "$value": "{duration.300}",
+        "$description": "Large surfaces entering: dialogs, drawers.",
+        "$extensions": {
+          "nova": {
+            "reducedMotion": "0ms"
+          }
+        }
+      },
+      "loop": {
+        "$value": "{duration.800}",
+        "$description": "One cycle of a looping indicator (spinner, skeleton shimmer). Slowed, not removed, under reduced motion.",
+        "$extensions": {
+          "nova": {
+            "reducedMotion": "1600ms"
+          }
+        }
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "standard": {
+        "$value": "{easing.standard}",
+        "$description": "Elements that change state in place."
+      },
+      "enter": {
+        "$value": "{easing.decelerate}",
+        "$description": "Elements entering the screen."
+      },
+      "exit": {
+        "$value": "{easing.accelerate}",
+        "$description": "Elements leaving the screen."
+      }
+    }
+  },
+  "font": {
+    "role": {
+      "$type": "fontFamily",
+      "body": {
+        "$value": "{font.family.sans}"
+      },
+      "code": {
+        "$value": "{font.family.mono}"
+      }
+    }
+  },
+  "typography": {
+    "heading-lg": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.24}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.32}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.tight}"
+      }
+    },
+    "heading-md": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.20}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.28}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.tight}"
+      }
+    },
+    "heading-sm": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.normal}"
+      }
+    },
+    "body-lg": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.16}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.24}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    },
+    "body-md": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    },
+    "body-sm": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    },
+    "label-md": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.14}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.medium}"
+      }
+    },
+    "label-sm": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.medium}"
+      }
+    },
+    "overline": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.16}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.semibold}"
+      },
+      "letter-spacing": {
+        "$type": "dimension",
+        "$value": "{font.letter-spacing.wide}"
+      }
+    },
+    "code": {
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.size.12}"
+      },
+      "line-height": {
+        "$type": "dimension",
+        "$value": "{font.line-height.20}"
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{font.weight.regular}"
+      }
+    }
+  },
+  "layer": {
+    "$type": "number",
+    "dropdown": {
+      "$value": "{z-index.dropdown}"
+    },
+    "sticky": {
+      "$value": "{z-index.sticky}"
+    },
+    "overlay": {
+      "$value": "{z-index.overlay}"
+    },
+    "modal": {
+      "$value": "{z-index.modal}"
+    },
+    "toast": {
+      "$value": "{z-index.toast}"
+    },
+    "tooltip": {
+      "$value": "{z-index.tooltip}"
+    }
+  },
+  "opacity": {
+    "$type": "number",
+    "disabled-content": {
+      "$value": "{opacity.disabled}",
+      "$description": "Opacity applied to disabled non-text content such as images."
+    }
+  },
+  "width": {
+    "$type": "dimension",
+    "$description": "Semantic widths for fixed-width surfaces.",
+    "tooltip": {
+      "$value": "{size.240}"
+    },
+    "menu": {
+      "$value": "{size.240}"
+    },
+    "sidebar": {
+      "$value": "{size.280}"
+    },
+    "sidebar-collapsed": {
+      "$value": "{size.64}"
+    },
+    "overlay-sm": {
+      "$value": "{size.400}"
+    },
+    "overlay-md": {
+      "$value": "{size.560}"
+    },
+    "overlay-lg": {
+      "$value": "{size.720}"
+    },
+    "toast": {
+      "$value": "{size.400}"
+    }
+  },
+  "indicator": {
+    "$type": "dimension",
+    "size": {
+      "$value": "{size.18}",
+      "$description": "Checkbox and radio box size."
+    },
+    "track": {
+      "$value": "{spacing.6}",
+      "$description": "Progress and slider track thickness."
+    },
+    "switch-width": {
+      "$value": "{size.36}"
+    },
+    "switch-height": {
+      "$value": "{size.20}"
+    }
+  },
+  "layout-size": {
+    "$type": "dimension",
+    "header-height": {
+      "$value": "{size.56}"
+    }
+  }
+}

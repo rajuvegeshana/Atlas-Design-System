@@ -1,0 +1,15 @@
+.nova-grid { display: grid; grid-template-columns: repeat(var(--_cols-m), minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
+.nova-grid--gap-layout { gap: var(--nova-layout-gutter); }
+.nova-grid--gap-sm { gap: var(--nova-space-stack-sm); }
+.nova-grid--gap-md { gap: var(--nova-space-stack-md); }
+.nova-grid--gap-lg { gap: var(--nova-space-stack-lg); }
+.nova-grid--auto { grid-template-columns: repeat(auto-fill, minmax(min(var(--_min), 100%), 1fr)) !important; }
+.nova-grid__item { grid-column: span min(var(--_span-m), var(--_cols-m, 12)); min-width: 0; }
+@media (min-width: 768px) {
+  .nova-grid { grid-template-columns: repeat(var(--_cols-t), minmax(0, 1fr)); }
+  .nova-grid__item { grid-column: span var(--_span-t); }
+}
+@media (min-width: 1024px) {
+  .nova-grid { grid-template-columns: repeat(var(--_cols-d), minmax(0, 1fr)); }
+  .nova-grid__item { grid-column: span var(--_span-d); }
+}

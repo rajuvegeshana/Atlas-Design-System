@@ -1,0 +1,59 @@
+/* Shared by Checkbox and Radio. */
+.nova-check { display: inline-flex; align-items: flex-start; gap: var(--nova-space-inline-sm); }
+.nova-check__control {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  /* Center the box against the first line of label text. */
+  margin-block-start: calc((var(--nova-typography-label-md-line-height) - var(--nova-checkbox-size)) / 2);
+}
+.nova-check__input {
+  position: absolute;
+  inset: calc(var(--nova-space-inset-xs) * -1);
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+.nova-check__input:disabled { cursor: not-allowed; }
+.nova-check__box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--nova-checkbox-size);
+  height: var(--nova-checkbox-size);
+  border: var(--nova-border-width-default) solid var(--nova-checkbox-border);
+  border-radius: var(--nova-checkbox-radius);
+  background: var(--nova-checkbox-background);
+  color: var(--nova-checkbox-mark);
+  transition: background-color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard), border-color var(--nova-motion-duration-fast) var(--nova-motion-easing-standard);
+}
+.nova-check__mark { width: var(--nova-control-icon-sm); height: var(--nova-control-icon-sm); stroke-width: 3; opacity: 0; }
+.nova-check__input:hover + .nova-check__box { border-color: var(--nova-color-border-hover); }
+.nova-check__input:checked + .nova-check__box,
+.nova-check__input:indeterminate + .nova-check__box {
+  background: var(--nova-checkbox-background-checked);
+  border-color: var(--nova-checkbox-background-checked);
+}
+.nova-check__input:checked:hover + .nova-check__box,
+.nova-check__input:indeterminate:hover + .nova-check__box { background: var(--nova-checkbox-background-checked-hover); border-color: var(--nova-checkbox-background-checked-hover); }
+.nova-check__input:checked + .nova-check__box .nova-check__mark,
+.nova-check__input:indeterminate + .nova-check__box .nova-check__mark { opacity: 1; }
+.nova-check__input:focus-visible + .nova-check__box {
+  outline: var(--nova-focus-ring-width) solid var(--nova-color-border-focus);
+  outline-offset: var(--nova-focus-ring-offset);
+}
+.nova-check__box--invalid { border-color: var(--nova-color-border-error); }
+.nova-check__input:disabled + .nova-check__box { background: var(--nova-color-background-disabled); border-color: var(--nova-color-border-disabled); color: var(--nova-color-icon-disabled); }
+.nova-check__text { display: flex; flex-direction: column; gap: var(--nova-space-stack-2xs); }
+.nova-check__label { font-size: var(--nova-typography-label-md-font-size); line-height: var(--nova-typography-label-md-line-height); font-weight: var(--nova-typography-body-md-font-weight); color: var(--nova-color-text-primary); cursor: pointer; }
+.nova-check__description { font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); color: var(--nova-color-text-secondary); }
+.nova-check__error { font-size: var(--nova-typography-body-sm-font-size); line-height: var(--nova-typography-body-sm-line-height); color: var(--nova-field-error); }
+.nova-check--disabled .nova-check__label { color: var(--nova-color-text-disabled); cursor: not-allowed; }
+/* Radio overrides */
+.nova-check__box--radio { border-radius: var(--nova-radius-pill); }
+.nova-check__dot { width: calc(var(--nova-radio-size) / 2.5); height: calc(var(--nova-radio-size) / 2.5); border-radius: var(--nova-radius-pill); background: var(--nova-checkbox-mark); opacity: 0; }
+.nova-check__input:checked + .nova-check__box .nova-check__dot { opacity: 1; }
+@media (forced-colors: active) {
+  .nova-check__input:checked + .nova-check__box { background: Highlight; }
+}

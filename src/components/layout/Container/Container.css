@@ -1,0 +1,6 @@
+.nova-container { width: 100%; margin-inline: auto; }
+.nova-container--small { max-width: var(--nova-modal-width-large); }
+.nova-container--medium { max-width: calc(var(--nova-modal-width-large) + var(--nova-width-sidebar) + var(--nova-space-stack-2xl)); }
+.nova-container--large { max-width: calc(var(--nova-modal-width-large) * 2 - var(--nova-space-stack-2xl)); }
+.nova-container--full { max-width: none; }
+.nova-container--padded { padding-inline: var(--nova-layout-page-margin); }

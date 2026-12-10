@@ -1,0 +1,9 @@
+.nova-divider { --_space: var(--nova-space-stack-md); flex-shrink: 0; background: var(--nova-divider-color); }
+.nova-divider--space-none { --_space: 0; }
+.nova-divider--space-sm { --_space: var(--nova-space-stack-sm); }
+.nova-divider--space-lg { --_space: var(--nova-space-stack-lg); }
+.nova-divider--horizontal { height: var(--nova-border-width-default); width: 100%; margin-block: var(--_space); }
+.nova-divider--vertical { width: var(--nova-border-width-default); align-self: stretch; margin-inline: var(--_space); }
+.nova-divider--labelled { display: flex; align-items: center; gap: var(--nova-space-inline-md); margin-block: var(--_space); background: none; color: var(--nova-color-text-secondary); font-size: var(--nova-typography-label-sm-font-size); line-height: var(--nova-typography-label-sm-line-height); }
+.nova-divider--labelled::before,
+.nova-divider--labelled::after { content: ''; flex: 1; height: var(--nova-border-width-default); background: var(--nova-divider-color); }

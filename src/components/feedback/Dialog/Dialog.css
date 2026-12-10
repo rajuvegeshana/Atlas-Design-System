@@ -1,0 +1,6 @@
+.nova-dialog__title { display: inline-flex; align-items: center; gap: var(--nova-space-inline-sm); }
+.nova-dialog__icon { flex-shrink: 0; width: var(--nova-control-icon-lg); height: var(--nova-control-icon-lg); }
+.nova-dialog__title--success .nova-dialog__icon { color: var(--nova-color-feedback-success-icon); }
+.nova-dialog__title--warning .nova-dialog__icon { color: var(--nova-color-feedback-warning-icon); }
+.nova-dialog__title--error .nova-dialog__icon { color: var(--nova-color-feedback-error-icon); }
+.nova-dialog__title--info .nova-dialog__icon { color: var(--nova-color-feedback-info-icon); }

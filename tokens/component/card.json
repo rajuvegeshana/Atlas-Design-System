@@ -1,0 +1,50 @@
+{
+  "card": {
+    "background": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    },
+    "radius": {
+      "$value": "{radius.container}",
+      "$type": "dimension"
+    },
+    "padding": {
+      "$value": "{space.inset.xl}",
+      "$type": "dimension"
+    },
+    "shadow": {
+      "$value": "{elevation.1}",
+      "$type": "shadow"
+    },
+    "shadow-hover": {
+      "$value": "{elevation.2}",
+      "$type": "shadow"
+    },
+    "filled-background": {
+      "$value": "{color.background.secondary}",
+      "$type": "color"
+    }
+  },
+  "panel": {
+    "background": {
+      "$value": "{color.background.primary}",
+      "$type": "color"
+    },
+    "header-background": {
+      "$value": "{color.background.secondary}",
+      "$type": "color"
+    },
+    "border": {
+      "$value": "{color.border.default}",
+      "$type": "color"
+    },
+    "radius": {
+      "$value": "{radius.container}",
+      "$type": "dimension"
+    }
+  }
+}
