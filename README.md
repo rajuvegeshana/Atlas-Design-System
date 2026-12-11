@@ -12,7 +12,7 @@ An enterprise design system: tokens, an accessible React component library, a do
 | Components | 42 React + TypeScript components in 6 categories (actions, forms, data display, feedback, navigation, layout). Plain CSS that uses only `--atlas-*` variables. | `src/components/` |
 | Docs portal | Foundations, token explorer, interactive playground for every component, patterns, accessibility, governance, management dashboard, AI-ops workflows and the Figma mapping. | `src/app/` (`npm run dev`) |
 | Storybook | 110 stories and 45 docs pages generated from the component registry, with a11y and interactions addons and a theme toolbar. | `src/stories/` (`npm run storybook`) |
-| Figma library | 493 variables in 4 collections, 12 text styles, 8 effect styles, 14 icons and 9 component sets (191 variants), all bound to variables. | [Figma file](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx), `docs/FIGMA_GUIDE.md` |
+| Figma library | 493 variables in 4 collections, 12 text styles, 8 effect styles, 64 icons and 24 component sets (384 variants) covering 22 of the 42 components, all bound to variables. | [Figma file](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx), `docs/FIGMA_GUIDE.md` |
 | Quality gates | Token build rules, a token audit, a hardcoded-style lint, typecheck, ESLint with jsx-a11y, 173 unit and interaction tests including axe, and a Playwright browser smoke test. | `scripts/`, `tests/` |
 
 ## Getting started
@@ -69,6 +69,7 @@ What was **not** tested: screen readers (VoiceOver, NVDA, TalkBack), testing wit
 - [Architecture](docs/ARCHITECTURE.md): layers, folder structure, component tiers and key decisions
 - [Tokens](docs/TOKENS.md): the three-layer model, naming, modes and build rules
 - [Figma guide](docs/FIGMA_GUIDE.md): what exists in the Figma file and how it maps to code
+- [Design rationale](docs/DESIGN_RATIONALE.md): why this colour palette, typography and icon set
 - [Accessibility](docs/ACCESSIBILITY.md): approach, what was tested and known gaps
 - [Governance](docs/GOVERNANCE.md): contribution, versioning, deprecation and release
 - [Interview guide](docs/INTERVIEW_GUIDE.md): talking points and likely questions

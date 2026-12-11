@@ -282,7 +282,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
     donts: ["Don't animate progress backwards."],
     accessibility: { keyboard: [], notes: ['role="progressbar" with aria-valuenow/min/max (omitted when indeterminate).', 'Labelled by the visible label; hideLabel keeps it for AT.'] },
     tokens: ['progress.'],
-    figma: { componentSet: 'Progress', properties: [{ name: 'Tone', type: 'VARIANT', values: ['Brand', 'Success', 'Warning', 'Error'], reactProp: 'tone' }, { name: 'Size', type: 'VARIANT', values: ['Small', 'Medium'], reactProp: 'size' }, { name: 'Indeterminate', type: 'BOOLEAN', reactProp: 'value === undefined' }, { name: 'Show value', type: 'BOOLEAN', reactProp: 'showValue' }, { name: 'Label', type: 'TEXT', reactProp: 'label' }] },
+    figma: { componentSet: 'Progress', properties: [{ name: 'Tone', type: 'VARIANT', values: ['Brand', 'Success', 'Warning', 'Error'], reactProp: 'tone' }, { name: 'Size', type: 'VARIANT', values: ['Small', 'Medium'], reactProp: 'size' }, { name: 'Indeterminate', type: 'VARIANT', values: ['False', 'True'], reactProp: 'value === undefined', note: 'A variant, not a boolean, because the fill geometry changes.' }, { name: 'Show value', type: 'BOOLEAN', reactProp: 'showValue' }, { name: 'Label', type: 'TEXT', reactProp: 'label' }] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 8 },
     playground: {
       controls: [
@@ -313,7 +313,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
     donts: ["Don't stack dividers with borders of containers."],
     accessibility: { keyboard: [], notes: ['Decorative by default (aria-hidden). Set decorative={false} to expose role="separator".'] },
     tokens: ['divider.'],
-    figma: { componentSet: 'Divider', properties: [{ name: 'Orientation', type: 'VARIANT', values: ['Horizontal', 'Vertical'], reactProp: 'orientation' }, { name: 'Label', type: 'BOOLEAN', reactProp: 'label' }] },
+    figma: { componentSet: 'Divider', properties: [{ name: 'Orientation', type: 'VARIANT', values: ['Horizontal', 'Vertical'], reactProp: 'orientation' }, { name: 'Label', type: 'VARIANT', values: ['False', 'True'], reactProp: 'label (presence)', note: 'Horizontal only.' }, { name: 'Label text', type: 'TEXT', reactProp: 'label' }] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 14 },
     playground: {
       controls: [

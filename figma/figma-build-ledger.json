@@ -1,5 +1,57 @@
-{"fileKey":"RR7r255bl5t6nOFxNX3tBx","sessionId":"38e61b30-17b8-4e06-bc86-919d3f09f9d1",
-"collections":{"Primitives":"VariableCollectionId:1:2","Semantic":"VariableCollectionId:2:2","Layout":"VariableCollectionId:3:2","Component":"VariableCollectionId:4:2"},
-"pages":{"Cover":"0:1","Foundations":"5:2","Icons":"5:4","Button":"5:5","Text Input":"5:6","Selection controls":"5:7","Badge & Avatar":"5:8","Alert":"5:9","Card":"5:10"},
-"sets":{"Button":"6:812","Text Input":"7:179","Checkbox":"8:54","Radio":"8:83","Switch":"8:108","Badge":"9:110","Avatar":"9:141","Alert":"9:389","Card":"9:538"},
-"done":["variables","text+effect styles","icons","9 component sets","foundations page","cover","button themes frame"]}
+{
+ "fileKey": "RR7r255bl5t6nOFxNX3tBx",
+ "sessionId": "38e61b30-17b8-4e06-bc86-919d3f09f9d1",
+ "collections": {
+  "Primitives": "VariableCollectionId:1:2",
+  "Semantic": "VariableCollectionId:2:2",
+  "Layout": "VariableCollectionId:3:2",
+  "Component": "VariableCollectionId:4:2"
+ },
+ "pages": {
+  "Cover": "0:1",
+  "Foundations": "5:2",
+  "Icons": "5:4",
+  "Button": "5:5",
+  "Text Input": "5:6",
+  "Selection controls": "5:7",
+  "Badge & Avatar": "5:8",
+  "Alert": "5:9",
+  "Card": "5:10"
+ },
+ "sets": {
+  "Button": "6:812",
+  "Text Input": "7:179",
+  "Checkbox": "8:54",
+  "Radio": "8:83",
+  "Switch": "8:108",
+  "Badge": "9:110",
+  "Avatar": "9:141",
+  "Alert": "9:389",
+  "Card": "9:538",
+  "Icon Button": "23:980",
+  "Link": "23:1126",
+  "Select": "23:1297",
+  "Textarea": "23:1437",
+  "Search Input": "23:1622",
+  "Tab": "24:165",
+  "Tabs": "24:240",
+  "Breadcrumb": "25:72",
+  "Pagination / Item": "25:106",
+  "Pagination": "25:145",
+  "Toast": "26:50",
+  "Tooltip": "26:68",
+  "Progress": "28:117",
+  "Skeleton": "28:130",
+  "Divider": "28:138"
+ },
+ "done": [
+  "variables",
+  "text+effect styles",
+  "64 icons",
+  "24 component sets (22 components, 384 variants)",
+  "foundations page",
+  "cover",
+  "button themes frame"
+ ],
+ "icons": 64
+}

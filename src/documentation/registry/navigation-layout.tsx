@@ -55,7 +55,7 @@ export const navigationDocs: ComponentDoc[] = [
     donts: ["Don't nest tabs within tabs.", "Don't use more than ~7 tabs; overflow scrolls horizontally on mobile."],
     accessibility: navTabsA11y,
     tokens: ['tabs.'],
-    figma: { componentSet: 'Tabs', properties: [{ name: 'Variant', type: 'VARIANT', values: ['Line', 'Contained'], reactProp: 'variant' }, { name: 'Fitted', type: 'BOOLEAN', reactProp: 'fitted' }], nested: ['Tab (Selected: Boolean, State: Default|Hover|Focus|Disabled, Icon: Boolean, Count: Boolean, Label: Text)'] },
+    figma: { componentSet: 'Tabs', properties: [{ name: 'Variant', type: 'VARIANT', values: ['Line', 'Contained'], reactProp: 'variant', note: 'Fitted is done by setting the Tab instances to Fill width rather than a property.' }], nested: ['Tab (Variant: Line|Contained, Selected: True|False, State: Default|Hover|Focus|Disabled, Label: Text, Icon: Boolean + Icon glyph swap, Count: Boolean + Count value: Text)'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 13 },
     playground: {
       controls: [
@@ -120,7 +120,7 @@ export const navigationDocs: ComponentDoc[] = [
     donts: ["Don't reset to page 1 when sorting without telling the user."],
     accessibility: { keyboard: [{ keys: 'Tab', action: 'Moves through Previous, page numbers and Next.' }], notes: ['nav aria-label="Pagination"; current page has aria-current="page".', 'Each page button is named "Page N".', 'Range summary is a polite live region so changes are announced.'] },
     tokens: ['pagination.'],
-    figma: { componentSet: 'Pagination', properties: [{ name: 'Breakpoint', type: 'VARIANT', values: ['Desktop', 'Mobile'], reactProp: '— (CSS)' }, { name: 'Summary', type: 'BOOLEAN', reactProp: 'totalItems + pageSize' }], nested: ['Pagination / Item (State: Default|Hover|Current|Disabled)'] },
+    figma: { componentSet: 'Pagination', properties: [{ name: 'Breakpoint', type: 'VARIANT', values: ['Desktop', 'Mobile'], reactProp: '— (CSS)' }, { name: 'Summary', type: 'BOOLEAN', reactProp: 'totalItems + pageSize' }], nested: ['Pagination / Item (Kind: Number|Previous|Next, State: Default|Hover|Current|Disabled, Label: Text)'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 9 },
     playground: {
       controls: [

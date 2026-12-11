@@ -306,7 +306,7 @@ export const formDocs: ComponentDoc[] = [
     donts: ["Don't remove the clear button."],
     accessibility: { keyboard: [{ keys: 'Enter', action: 'Submits (onSearch).' }, { keys: 'Esc', action: 'Clears the value.' }], notes: ['role="search" landmark around the field.', 'Clear button has an accessible name and returns focus to the input.'] },
     tokens: ['input.'],
-    figma: { componentSet: 'Search Input', properties: [{ name: 'Size', type: 'VARIANT', values: ['Small', 'Medium', 'Large'], reactProp: 'size' }, { name: 'Filled', type: 'BOOLEAN', reactProp: 'value !== ""', note: 'Shows the clear button.' }, { name: 'Placeholder', type: 'TEXT', reactProp: 'placeholder' }] },
+    figma: { ...fieldFigma('Search Input'), properties: [...fieldFigma('Search Input').properties, { name: 'Filled', type: 'BOOLEAN', reactProp: 'value !== ""', note: 'Shows the clear button.' }] },
     composedOf: ['Text Input (styles)', 'Form Field'],
     meta: { docs: 'complete', a11y: 'passed', adoption: 11 },
     playground: {

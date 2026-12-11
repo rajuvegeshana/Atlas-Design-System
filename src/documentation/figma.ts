@@ -16,6 +16,19 @@ export const FIGMA_BUILT: Record<string, number> = {
   Avatar: 10,
   Alert: 8,
   Card: 6,
+  'Icon Button': 72,
+  Link: 6,
+  Select: 15,
+  Textarea: 15,
+  'Search Input': 15,
+  Tabs: 18,
+  Breadcrumb: 8,
+  Pagination: 12,
+  Toast: 4,
+  Tooltip: 4,
+  Progress: 16,
+  Skeleton: 5,
+  Divider: 3,
 };
 
 /** Variable collections in the Figma file, with the variable count written by the generator. */
@@ -26,4 +39,4 @@ export const FIGMA_COLLECTIONS = [
   { name: 'Component', modes: ['Value'], count: 156, note: 'Component tokens aliasing Semantic and Layout variables' },
 ] as const;
 
-export const FIGMA_STYLES = { text: 12, effect: 8, icons: 14 } as const;
+export const FIGMA_STYLES = { text: 12, effect: 8, icons: 64 } as const;
