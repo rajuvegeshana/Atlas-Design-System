@@ -213,7 +213,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
     donts: ["Don't put more than one primary action per row; use a row DropdownMenu.", "Don't make whole rows clickable without a visible link in the row."],
     accessibility: { keyboard: [{ keys: 'Tab', action: 'Moves through sort buttons, checkboxes and row controls.' }, { keys: 'Enter / Space', action: 'Sorts by the focused column header.' }], notes: ['Native table semantics with <caption> and scope="col".', 'Sorted column announces aria-sort="ascending|descending".', 'Scroll container is a focusable, labelled region so keyboard users can scroll it.', 'Stack mode keeps cell labels via data-label; tested with VoiceOver reading order (see Accessibility page for caveats).'] },
     tokens: ['table.'],
-    figma: { componentSet: 'Table', properties: [{ name: 'Density', type: 'VARIANT', values: ['Default', 'Compact'], reactProp: 'density' }, { name: 'Selectable', type: 'BOOLEAN', reactProp: 'selectable' }, { name: 'State', type: 'VARIANT', values: ['Populated', 'Loading', 'Empty'], reactProp: 'loading / rows.length' }], nested: ['Table / Header Cell (Sortable: Boolean)', 'Table / Cell (Type: Text | Badge | Avatar | Action)', 'Table / Row (Selected: Boolean)', 'Checkbox'] },
+    figma: { componentSet: 'Table', properties: [{ name: 'Density', type: 'VARIANT', values: ['Default', 'Compact'], reactProp: 'density' }, { name: 'Selectable', type: 'BOOLEAN', reactProp: 'selectable' }, { name: 'State', type: 'VARIANT', values: ['Populated', 'Loading', 'Empty'], reactProp: 'loading / rows.length' }], nested: ['Table / Header Cell (Sort: Not sortable | Unsorted | Ascending | Descending, Density)', 'Table / Cell (Type: Text | Avatar | Badge | Action | Checkbox, Density, Selected)', 'Checkbox', 'Skeleton (Loading)', 'Empty State (Empty)'] },
     composedOf: ['Checkbox', 'Spinner', 'Empty State'],
     meta: { docs: 'complete', a11y: 'passed', adoption: 11 },
     playground: {
@@ -346,7 +346,7 @@ export const dataDisplayDocs: ComponentDoc[] = [
     donts: ["Don't blame the user in no-results states.", "Don't use playful illustrations in error states."],
     accessibility: { keyboard: [], notes: ['Title is a real heading; level configurable to fit the outline.', 'Icon is decorative.'] },
     tokens: ['color.background.tertiary'],
-    figma: { componentSet: 'Empty State', properties: [{ name: 'Kind', type: 'VARIANT', values: ['First use', 'No results', 'Error'], reactProp: 'kind' }, { name: 'Size', type: 'VARIANT', values: ['Default', 'Compact'], reactProp: 'size' }, { name: 'Title', type: 'TEXT', reactProp: 'title' }, { name: 'Description', type: 'TEXT', reactProp: 'description' }, { name: 'Action', type: 'BOOLEAN', reactProp: 'action' }, { name: 'Icon', type: 'INSTANCE_SWAP', reactProp: 'icon' }] },
+    figma: { componentSet: 'Empty State', properties: [{ name: 'Kind', type: 'VARIANT', values: ['First use', 'No results', 'Error'], reactProp: 'kind' }, { name: 'Size', type: 'VARIANT', values: ['Default', 'Compact'], reactProp: 'size' }, { name: 'Action', type: 'BOOLEAN', reactProp: 'action' }], nested: ['Title, description and icon differ per Kind; edit the text or swap the Icon layer on the instance'] },
     composedOf: ['Button', 'Link'],
     meta: { docs: 'complete', a11y: 'passed', adoption: 9 },
     playground: {

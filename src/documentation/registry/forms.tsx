@@ -65,7 +65,7 @@ export const formDocs: ComponentDoc[] = [
     donts: ["Don't hide labels except in toolbars where context is obvious (use hideLabel, never remove).", "Don't show an error before the user has interacted with the field."],
     accessibility: fieldA11y,
     tokens: ['field.'],
-    figma: { componentSet: 'Form Field', properties: [{ name: 'Label', type: 'TEXT', reactProp: 'label' }, { name: 'Helper', type: 'BOOLEAN', reactProp: 'helperText' }, { name: 'Error', type: 'BOOLEAN', reactProp: 'error' }, { name: 'Required', type: 'BOOLEAN', reactProp: 'required' }, { name: 'Control', type: 'INSTANCE_SWAP', reactProp: 'children', note: 'Swap in any Atlas input control.' }] },
+    figma: { componentSet: 'Form Field', properties: [{ name: 'State', type: 'VARIANT', values: ['Default', 'Error'], reactProp: 'error (presence)' }, { name: 'Label', type: 'TEXT', reactProp: 'label' }, { name: 'Helper', type: 'BOOLEAN', reactProp: 'helperText (presence)' }, { name: 'Helper text', type: 'TEXT', reactProp: 'helperText / error' }, { name: 'Required', type: 'BOOLEAN', reactProp: 'required' }, { name: 'Control', type: 'INSTANCE_SWAP', reactProp: 'children', note: 'Swap "Form Field / Slot" for any Atlas input control.' }], nested: ['Form Field / Slot'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 13 },
     playground: {
       controls: [

@@ -16,7 +16,16 @@
   "Selection controls": "5:7",
   "Badge & Avatar": "5:8",
   "Alert": "5:9",
-  "Card": "5:10"
+  "Card": "5:10",
+  "Icon Button & Link": "23:259",
+  "Button Group & Split Button": "31:823",
+  "Select, Textarea, Search & Date": "23:1128",
+  "Feedback & status": "26:2",
+  "Overlays": "33:2",
+  "Table & Data List": "36:2",
+  "Navigation": "24:16",
+  "Layout": "43:2",
+  "Menu": "30:2"
  },
  "sets": {
   "Button": "6:812",
@@ -42,16 +51,49 @@
   "Tooltip": "26:68",
   "Progress": "28:117",
   "Skeleton": "28:130",
-  "Divider": "28:138"
+  "Divider": "28:138",
+  "Menu / Item": "30:48",
+  "Menu": "30:61",
+  "Split Button": "31:1520",
+  "Button Group": "31:1858",
+  "Date Input": "32:203",
+  "Form Field / Slot": "32:283",
+  "Form Field": "32:307",
+  "Modal / Content slot": "33:3",
+  "Modal": "33:111",
+  "Dialog": "33:248",
+  "Confirmation Dialog": "33:382",
+  "Drawer": "34:349",
+  "Notification": "35:85",
+  "Empty State": "35:195",
+  "Table / Header Cell": "36:41",
+  "Table / Cell": "36:142",
+  "Table": "36:632",
+  "Data List / Row": "37:392",
+  "Data List": "37:474",
+  "Sidebar / Item": "38:156",
+  "Sidebar Navigation": "38:390",
+  "Nav / Link": "39:232",
+  "Navigation Menu": "39:365",
+  "Layout / Container": "43:28",
+  "Stack (reference)": "43:101",
+  "Section header": "43:104",
+  "Panel": "43:246"
  },
  "done": [
   "variables",
   "text+effect styles",
   "64 icons",
-  "24 component sets (22 components, 384 variants)",
   "foundations page",
   "cover",
-  "button themes frame"
+  "button themes frame",
+  "47 component sets + 8 single components (all 42 components, 532 variants)",
+  "3 layout grid styles"
  ],
- "icons": 64
+ "icons": 64,
+ "gridStyles": [
+  "Grid/Mobile",
+  "Grid/Tablet",
+  "Grid/Desktop"
+ ]
 }

@@ -214,7 +214,7 @@ export const actionDocs: ComponentDoc[] = [
     donts: ["Don't put destructive actions as the default action.", "Don't nest a split button inside another menu."],
     accessibility: { keyboard: [{ keys: 'Tab', action: 'Main action and menu toggle are separate tab stops.' }, { keys: 'Enter / Space / ↓', action: 'On the toggle, opens the menu and focuses the first item.' }, { keys: '↑ / ↓ / Home / End', action: 'Moves within the menu.' }, { keys: 'Esc', action: 'Closes the menu and returns focus to the toggle.' }], notes: ['The toggle has its own accessible name ("More export options").', 'Experimental: pending usability review of mobile behaviour (see Governance > Proposals).'] },
     tokens: ['button.', 'menu.'],
-    figma: { componentSet: 'Split Button', properties: [{ name: 'Variant', type: 'VARIANT', values: ['Primary', 'Secondary', 'Outline'], reactProp: 'variant' }, { name: 'Size', type: 'VARIANT', values: ['Small', 'Medium', 'Large'], reactProp: 'size' }, { name: 'Open', type: 'BOOLEAN', reactProp: '— (internal state)' }, { name: 'Label', type: 'TEXT', reactProp: 'children' }], nested: ['Button', 'Icon Button', 'Menu'] },
+    figma: { componentSet: 'Split Button', properties: [{ name: 'Variant', type: 'VARIANT', values: ['Primary', 'Secondary', 'Tertiary', 'Outline'], reactProp: 'variant' }, { name: 'Size', type: 'VARIANT', values: ['Small', 'Medium', 'Large'], reactProp: 'size' }, { name: 'Open', type: 'BOOLEAN', reactProp: '— (internal state)', note: 'Shows a Menu instance below the button.' }], nested: ['Action (exposed Button instance: set its Label)', 'Icon Button (menu trigger)', 'Menu'] },
     composedOf: ['Button', 'Icon Button', 'Dropdown Menu'],
     meta: { docs: 'partial', a11y: 'in-review', adoption: 2 },
     playground: {

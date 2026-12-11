@@ -24,7 +24,7 @@ S: The dark theme needed a destructive button. T: Keep red recognisable and meet
 S: All overlay unit tests passed. T: Verify in a real browser. A: Wrote a Playwright smoke test. It found that closing the mobile drawer didn't return focus: the focus trap restored focus while the page was still `inert`, which browsers block. Fixed by deferring the restore by one microtask. R: The fix is covered by the e2e test, and it's why the test strategy has a browser layer.
 
 **3. Honest scope in Figma.**
-S: 42 components in code, limited time for Figma. T: Ship a useful library without overstating it. A: Built variables, styles and component sets for the most-used components first (now 22 of 42), all token-bound. Recorded the built set in `FIGMA_BUILT`, so every component page says "Built" or "Specification only". R: Designers and stakeholders see exactly what exists, and the next build order is documented.
+S: 42 components in code, limited time for Figma. T: Ship a useful library without overstating it. A: Built variables, styles and component sets for the most-used components first, then the remaining 20 (tables, overlays, navigation, layout), all token-bound. Recorded the built set in `FIGMA_BUILT`, so every component page says "Built" or "Specification only" at each stage. R: All 42 components now have a Figma counterpart, and anyone can see what exists without opening the file.
 
 **4. Making drift structurally impossible.**
 A: One registry entry per component feeds the playground, Storybook (generated CSF), the Figma mapping, axe tests over all 42 components, and the AI-ops consistency audit that compares Figma variant values with React props.
@@ -67,7 +67,7 @@ I generated it through Figma's Plugin API, using the MCP integration, from the s
 | --- | --- |
 | Tokens | 523 (177 primitive, 185 semantic of which 75 themed, 161 component) |
 | Figma variables | 493 in 4 collections, all scoped, all with code syntax |
-| Figma component sets | 24 sets, 384 variants, covering 22 of 42 components (Button alone: 90) |
+| Figma component sets | 47 sets (532 variants) plus 8 single components, covering all 42 components (Button alone: 90) |
 | React components | 42 in 6 categories |
 | Tests | 173 unit and interaction tests, including 88 contrast assertions and axe on 42 components |
 | Browser checks | 70 routes × 3 viewports, plus keyboard, theme and drawer flows |

@@ -11,7 +11,7 @@ export function FigmaMapping() {
       <PageHeader eyebrow="Practice" title="Figma mapping" lead="How the Figma library mirrors the code: variable collections mirror token layers, component sets mirror components, and component properties mirror props." />
       {FIGMA_FILE_URL ? (
         <Alert tone="success" title="Figma library generated">
-          Generated through the Figma MCP integration (Plugin API): {FIGMA_COLLECTIONS.reduce((n, c) => n + c.count, 0)} variables in {FIGMA_COLLECTIONS.length} collections, {FIGMA_STYLES.text} text styles, {FIGMA_STYLES.effect} effect styles, {FIGMA_STYLES.icons} icon components and {built.length} component sets ({built.join(', ')}). The other {registry.length - built.length} components are specified below but not yet built in Figma. <Link href={FIGMA_FILE_URL} external>Open the Figma file</Link>
+          Generated through the Figma MCP integration (Plugin API): {FIGMA_COLLECTIONS.reduce((n, c) => n + c.count, 0)} variables in {FIGMA_COLLECTIONS.length} collections, {FIGMA_STYLES.text} text styles, {FIGMA_STYLES.effect} effect styles, {FIGMA_STYLES.grid} layout grid styles and {FIGMA_STYLES.icons} icon components. {built.length} of the {registry.length} components are built ({built.join(', ')}).{registry.length > built.length ? ` The other ${registry.length - built.length} are specified below but not yet built in Figma.` : ' Every component in the registry has a Figma counterpart.'} <Link href={FIGMA_FILE_URL} external>Open the Figma file</Link>
         </Alert>
       ) : (
         <Alert tone="info" title="Implementation guide">This page documents the intended Figma architecture. A native Figma library is only claimed where it was actually generated.</Alert>
@@ -87,12 +87,12 @@ Height: button/medium/height`} />
       <DocSection title="All components">
         <KeyValueTable caption="Component sets and properties" head={['React', 'Figma component set', 'In Figma file', 'Properties', 'Nested']} rows={registry.map((d) => [d.name, d.figma.componentSet, FIGMA_BUILT[d.figma.componentSet] ? <Badge key="b" size="small" tone="success">Built · {FIGMA_BUILT[d.figma.componentSet]} variants</Badge> : <Badge key="b" size="small">Specified</Badge>, d.figma.properties.map((p) => `${p.name} (${p.type.toLowerCase().replace('_', ' ')})`).join(', '), d.figma.nested?.join(', ') ?? '—'])} />
       </DocSection>
-      <DocSection title="Responsive patterns in Figma" description="Guidance for extending the file. The Layout collection and its three modes exist; the templates, breakpoint variants and grid styles below are not built yet.">
+      <DocSection title="Responsive patterns in Figma" description="Guidance for extending the file. The Layout collection, its three modes and the three grid styles exist. Page templates are not built yet.">
         <Prose>
           <ul>
             <li>Page templates are built with auto layout; padding and gaps are bound to <strong>Layout</strong> variables. Switching the frame’s Layout mode to Mobile applies 16px margins and 16px gutters automatically.</li>
-            <li>Components with structural responsive changes (Navigation Menu, Pagination, Breadcrumb, Table) have a <strong>Breakpoint</strong> variant, because structure (not values) changes.</li>
-            <li>Layout grid styles <code>Grid/Mobile (4)</code>, <code>Grid/Tablet (8)</code>, <code>Grid/Desktop (12)</code> match the Grid component.</li>
+            <li>Navigation Menu has a <strong>Breakpoint</strong> variant, because its structure (not only its values) changes. Sidebar Navigation uses a <strong>Collapsed</strong> variant for the same reason.</li>
+            <li>Layout grid styles <code>Grid/Mobile (4)</code>, <code>Grid/Tablet (8)</code>, <code>Grid/Desktop (12)</code> are on the Layout page and match the Grid component: 16/16, 24/20 and 32/24 margin and gutter.</li>
           </ul>
         </Prose>
       </DocSection>

@@ -12,7 +12,7 @@ An enterprise design system: tokens, an accessible React component library, a do
 | Components | 42 React + TypeScript components in 6 categories (actions, forms, data display, feedback, navigation, layout). Plain CSS that uses only `--atlas-*` variables. | `src/components/` |
 | Docs portal | Foundations, token explorer, interactive playground for every component, patterns, accessibility, governance, management dashboard, AI-ops workflows and the Figma mapping. | `src/app/` (`npm run dev`) |
 | Storybook | 110 stories and 45 docs pages generated from the component registry, with a11y and interactions addons and a theme toolbar. | `src/stories/` (`npm run storybook`) |
-| Figma library | 493 variables in 4 collections, 12 text styles, 8 effect styles, 64 icons and 24 component sets (384 variants) covering 22 of the 42 components, all bound to variables. | [Figma file](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx), `docs/FIGMA_GUIDE.md` |
+| Figma library | 493 variables in 4 collections, 12 text styles, 8 effect styles, 3 layout grid styles, 64 icons and 47 component sets (532 variants) plus 8 single components, covering all 42 components, all bound to variables. | [Figma file](https://www.figma.com/design/RR7r255bl5t6nOFxNX3tBx), `docs/FIGMA_GUIDE.md` |
 | Quality gates | Token build rules, a token audit, a hardcoded-style lint, typecheck, ESLint with jsx-a11y, 173 unit and interaction tests including axe, and a Playwright browser smoke test. | `scripts/`, `tests/` |
 
 ## Getting started

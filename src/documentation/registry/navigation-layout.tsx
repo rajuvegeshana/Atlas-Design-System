@@ -148,7 +148,7 @@ export const navigationDocs: ComponentDoc[] = [
     donts: ["Don't use the collapsed rail without tooltips or titles for labels."],
     accessibility: { keyboard: [{ keys: 'Tab', action: 'Moves through links and group toggles.' }, { keys: 'Enter / Space', action: 'Expands or collapses a group.' }], notes: ['nav landmark; groups use the disclosure pattern (aria-expanded/aria-controls), not role="menu".', 'Current page uses aria-current="page".', 'Collapsed labels stay in the DOM as visually hidden text.'] },
     tokens: ['sidebar.'],
-    figma: { componentSet: 'Sidebar Navigation', properties: [{ name: 'Collapsed', type: 'BOOLEAN', reactProp: 'collapsed' }], nested: ['Sidebar / Item (State: Default|Hover|Selected|Focus, Icon: Instance swap, Badge: Boolean, Expandable: Boolean)', 'Sidebar / Section title'] },
+    figma: { componentSet: 'Sidebar Navigation', properties: [{ name: 'Collapsed', type: 'VARIANT', values: ['False', 'True'], reactProp: 'collapsed' }], nested: ['Sidebar / Item (Collapsed, State: Default|Hover|Selected|Focus, Icon: Instance swap, Badge: Boolean, Expandable: Boolean)', 'Sidebar / Section title'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 7 },
     playground: { controls: [{ name: 'collapsed', type: 'boolean', default: false }], render: (p) => <SidebarDemo collapsed={p.collapsed as boolean} />, code: (p) => `<SidebarNav\n  activeId={route}${p.collapsed ? '\n  collapsed' : ''}\n  onNavigate={(item, e) => { e.preventDefault(); navigate(item.id); }}\n  sections={[\n    { id: 'main', items: [{ id: 'overview', label: 'Overview', icon: <LayoutDashboard /> }] },\n  ]}\n/>` },
   },
@@ -168,7 +168,7 @@ export const navigationDocs: ComponentDoc[] = [
     donts: ["Don't nest submenus (not supported by design)."],
     accessibility: { keyboard: [{ keys: 'Enter / Space / ↓', action: 'Opens and focuses the first item.' }, { keys: '↑', action: 'Opens and focuses the last item.' }, { keys: '↑ / ↓ / Home / End', action: 'Moves between items (wraps).' }, { keys: 'A–Z', action: 'Typeahead to the next item starting with the typed text.' }, { keys: 'Esc', action: 'Closes and returns focus to the trigger.' }, { keys: 'Tab', action: 'Closes the menu and continues tabbing.' }], notes: ['Trigger gets aria-haspopup="menu", aria-expanded and aria-controls automatically.', 'Items are role="menuitem"; disabled items stay discoverable with aria-disabled.'] },
     tokens: ['menu.'],
-    figma: { componentSet: 'Menu', properties: [{ name: 'Open', type: 'BOOLEAN', reactProp: 'open (internal)' }], nested: ['Menu / Item (State: Default|Hover|Disabled, Destructive: Boolean, Icon: Instance swap, Shortcut: Boolean)', 'Menu / Separator', 'Menu / Group label'] },
+    figma: { componentSet: 'Menu', properties: [], nested: ['Menu is a single component (the open panel); the trigger is any Button', 'Menu / Item (State: Default|Hover|Disabled, Destructive, Label, Icon: Boolean + glyph swap, Shortcut: Boolean + value)', 'Menu / Separator', 'Menu / Group label'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 12 },
     playground: {
       controls: [{ name: 'align', type: 'select', options: ['start', 'end'], default: 'start' }],
@@ -254,7 +254,7 @@ export const layoutDocs: ComponentDoc[] = [
     donts: ["Don't add margins to children of a Stack."],
     accessibility: { keyboard: [], notes: ['Purely visual; DOM order equals visual order so reading and focus order match (WCAG 1.3.2, 2.4.3).'] },
     tokens: ['space.stack', 'space.inline'],
-    figma: { componentSet: 'Auto layout (no component)', properties: [{ name: 'Direction', type: 'VARIANT', values: ['Vertical', 'Horizontal'], reactProp: 'direction' }, { name: 'Gap', type: 'VARIANT', values: ['xs', 'sm', 'md', 'lg', 'xl'], reactProp: 'gap', note: 'Bound to space/stack/* variables on auto layout gap.' }] },
+    figma: { componentSet: 'Stack (reference)', properties: [{ name: 'Direction', type: 'VARIANT', values: ['Vertical', 'Horizontal'], reactProp: 'direction' }, { name: 'Gap', type: 'VARIANT', values: ['xs', 'sm', 'md', 'lg', 'xl'], reactProp: 'gap', note: 'Bound to space/stack/* variables on auto layout gap.' }], nested: ['Reference set: in product files use plain auto layout with the same gap variables'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 15 },
     playground: {
       controls: [
@@ -282,7 +282,7 @@ export const layoutDocs: ComponentDoc[] = [
     donts: ["Don't reorder items visually with CSS; keep DOM order meaningful."],
     accessibility: { keyboard: [], notes: ['Visual layout only; DOM order is preserved.'] },
     tokens: ['layout.gutter', 'layout.columns'],
-    figma: { componentSet: 'Layout grids (styles)', properties: [{ name: 'Columns', type: 'VARIANT', values: ['4 (Mobile)', '8 (Tablet)', '12 (Desktop)'], reactProp: 'columns' }], nested: ['Layout grid styles: Grid/Mobile, Grid/Tablet, Grid/Desktop'] },
+    figma: { componentSet: 'Layout grids (styles)', properties: [], nested: ['Layout grid styles, not components: Grid/Mobile (4 columns, 16/16), Grid/Tablet (8, 24/20), Grid/Desktop (12, 32/24)', 'Apply the style to a frame; React: columns prop per breakpoint'] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 14 },
     playground: {
       controls: [
@@ -319,7 +319,7 @@ export const layoutDocs: ComponentDoc[] = [
     donts: ["Don't put a Section inside a Card."],
     accessibility: { keyboard: [], notes: ['<section aria-labelledby> becomes a region landmark named by its title.'] },
     tokens: ['layout.section-gap'],
-    figma: { componentSet: 'Section header', properties: [{ name: 'Eyebrow', type: 'BOOLEAN', reactProp: 'eyebrow' }, { name: 'Description', type: 'BOOLEAN', reactProp: 'description' }, { name: 'Actions', type: 'BOOLEAN', reactProp: 'actions' }, { name: 'Title', type: 'TEXT', reactProp: 'title' }] },
+    figma: { componentSet: 'Section header', properties: [{ name: 'Eyebrow', type: 'BOOLEAN', reactProp: 'eyebrow' }, { name: 'Eyebrow text', type: 'TEXT', reactProp: 'eyebrow' }, { name: 'Description', type: 'BOOLEAN', reactProp: 'description' }, { name: 'Description text', type: 'TEXT', reactProp: 'description' }, { name: 'Actions', type: 'BOOLEAN', reactProp: 'actions', note: 'Exposed Button instances.' }, { name: 'Title', type: 'TEXT', reactProp: 'title' }] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 11 },
     playground: {
       controls: [
@@ -351,7 +351,7 @@ export const layoutDocs: ComponentDoc[] = [
     donts: ["Don't nest panels more than one level."],
     accessibility: { keyboard: [{ keys: 'Enter / Space', action: 'Toggles a collapsible panel.' }], notes: ['Collapsible header uses a button with aria-expanded inside the heading (disclosure pattern).'] },
     tokens: ['panel.'],
-    figma: { componentSet: 'Panel', properties: [{ name: 'Collapsible', type: 'BOOLEAN', reactProp: 'collapsible' }, { name: 'Collapsed', type: 'BOOLEAN', reactProp: 'defaultCollapsed' }, { name: 'Flush', type: 'BOOLEAN', reactProp: 'flush' }, { name: 'Footer', type: 'BOOLEAN', reactProp: 'footer' }, { name: 'Title', type: 'TEXT', reactProp: 'title' }] },
+    figma: { componentSet: 'Panel', properties: [{ name: 'Collapsed', type: 'VARIANT', values: ['False', 'True'], reactProp: 'defaultCollapsed' }, { name: 'Flush', type: 'VARIANT', values: ['False', 'True'], reactProp: 'flush' }, { name: 'Collapsible', type: 'BOOLEAN', reactProp: 'collapsible' }, { name: 'Actions', type: 'BOOLEAN', reactProp: 'actions' }, { name: 'Footer', type: 'BOOLEAN', reactProp: 'footer' }, { name: 'Title', type: 'TEXT', reactProp: 'title' }] },
     meta: { docs: 'complete', a11y: 'passed', adoption: 8 },
     playground: {
       controls: [
