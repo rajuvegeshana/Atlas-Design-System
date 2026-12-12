@@ -17,9 +17,12 @@
     "test:watch": "vitest",
     "storybook": "npm run tokens && storybook dev -p 6006",
     "build-storybook": "npm run tokens && storybook build -o storybook-static",
-    "qa": "npm run tokens && npm run lint:tokens && npm run lint:styles && npm run typecheck && npm run lint && npm run test && npm run build && npm run e2e && npm run build-storybook",
+    "qa": "npm run tokens && npm run lint:tokens && npm run lint:styles && npm run typecheck && npm run figma:check && npm run lint && npm run test && npm run build && npm run e2e && npm run build-storybook",
     "e2e": "node tests/e2e/smoke.mjs",
-    "stories": "node scripts/generate-stories.mjs"
+    "stories": "node scripts/generate-stories.mjs",
+    "figma:icons": "node scripts/generate-icon-code-connect.mjs",
+    "figma:check": "tsc -p figma/code-connect/tsconfig.json && figma connect parse --skip-update-check --outFile node_modules/.tmp/code-connect.json",
+    "figma:publish": "figma connect publish"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",
@@ -29,6 +32,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
+    "@figma/code-connect": "^2.2.0",
     "@playwright/test": "^1.65.2",
     "@storybook/addon-a11y": "^8.6.19",
     "@storybook/addon-essentials": "^8.6.19",

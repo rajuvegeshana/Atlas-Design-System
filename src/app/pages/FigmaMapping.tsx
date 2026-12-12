@@ -87,18 +87,19 @@ Height: button/medium/height`} />
       <DocSection title="All components">
         <KeyValueTable caption="Component sets and properties" head={['React', 'Figma component set', 'In Figma file', 'Properties', 'Nested']} rows={registry.map((d) => [d.name, d.figma.componentSet, FIGMA_BUILT[d.figma.componentSet] ? <Badge key="b" size="small" tone="success">Built · {FIGMA_BUILT[d.figma.componentSet]} variants</Badge> : <Badge key="b" size="small">Specified</Badge>, d.figma.properties.map((p) => `${p.name} (${p.type.toLowerCase().replace('_', ' ')})`).join(', '), d.figma.nested?.join(', ') ?? '—'])} />
       </DocSection>
-      <DocSection title="Responsive patterns in Figma" description="Guidance for extending the file. The Layout collection, its three modes and the three grid styles exist. Page templates are not built yet.">
+      <DocSection title="Responsive patterns in Figma" description="Guidance for extending the file. The Layout collection, its three modes, the three grid styles and five page templates (Desktop, Tablet and Mobile) exist.">
         <Prose>
           <ul>
-            <li>Page templates are built with auto layout; padding and gaps are bound to <strong>Layout</strong> variables. Switching the frame’s Layout mode to Mobile applies 16px margins and 16px gutters automatically.</li>
+            <li>Page templates (Templates page) are built only from component instances with auto layout; padding and gaps are bound to <strong>Layout</strong> variables. Each frame sets its Layout mode, so Mobile applies 16px margins and gutters, Tablet 24/20 and Desktop 32/24.</li>
+            <li>Page-specific content is swapped into the Content slot of Panel, Modal and Drawer, so templates never detach instances.</li>
             <li>Navigation Menu has a <strong>Breakpoint</strong> variant, because its structure (not only its values) changes. Sidebar Navigation uses a <strong>Collapsed</strong> variant for the same reason.</li>
             <li>Layout grid styles <code>Grid/Mobile (4)</code>, <code>Grid/Tablet (8)</code>, <code>Grid/Desktop (12)</code> are on the Layout page and match the Grid component: 16/16, 24/20 and 32/24 margin and gutter.</li>
           </ul>
         </Prose>
       </DocSection>
-      <DocSection title="Code Connect (next step)">
-        <Prose><p>With Figma Code Connect, each component set links to its React file so Dev Mode shows the real <code>&lt;Button variant="primary"&gt;</code> snippet instead of generated CSS. The property mapping table above is exactly the input Code Connect needs.</p></Prose>
-        <Stack direction="horizontal" gap="sm" wrap><Badge tone="success">Variables: generated from tokens</Badge><Badge>{`Components: ${built.length} of ${registry.length} built`}</Badge><Badge tone="warning">Code Connect: planned</Badge></Stack>
+      <DocSection title="Code Connect">
+        <Prose><p>With Figma Code Connect, each component set links to its React file so Dev Mode shows the real <code>&lt;Button variant="primary"&gt;</code> snippet instead of generated CSS. Atlas has a template for each of the 41 component sets and the 64 icons in <code>figma/code-connect/</code>, built from the property mapping above. They are type-checked and parsed in QA. Publishing needs a Figma Organization or Enterprise plan, which this file is not on, so they are not live in Dev Mode yet. Until then, each component set links to its source file on GitHub.</p></Prose>
+        <Stack direction="horizontal" gap="sm" wrap><Badge tone="success">Variables: generated from tokens</Badge><Badge>{`Components: ${built.length} of ${registry.length} built`}</Badge><Badge tone="warning">Code Connect: 105 templates written, not published (plan)</Badge></Stack>
       </DocSection>
     </div>
   );

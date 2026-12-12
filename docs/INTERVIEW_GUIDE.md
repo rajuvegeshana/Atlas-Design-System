@@ -50,10 +50,10 @@ I don't claim conformance; a library can't conform, only products can. I claim s
 Code scanning of product repos for imports and raw-value usage, Figma library analytics (inserts, detaches), and the share of UI built from system components. Leading indicators are time to first PR for contributors and detach rate. The dashboard in this repo uses demonstration data for adoption and says so.
 
 **How do designers and engineers stay in sync day to day?**
-The same names everywhere: Figma property `Variant=Primary` maps to `variant="primary"`, and variable code syntax shows the CSS variable in Dev Mode. The registry's Figma mapping table is the input for Code Connect, which is the next step.
+The same names everywhere: Figma property `Variant=Primary` maps to `variant="primary"`, and variable code syntax shows the CSS variable in Dev Mode. Every Figma component links to its source file, and 105 Code Connect templates map each Figma property to a React prop. They are validated in QA and ready to publish once the file is on a plan that supports Code Connect.
 
 **What would you do differently, or next?**
-Build the remaining Figma component sets in dependency order and add Code Connect. Run Storybook play functions in CI. Do screen-reader passes and cross-browser testing. Add visual regression (for example Chromatic or Playwright screenshots) per theme. Add collision-aware positioning for menus and tooltips.
+Publish Code Connect on an eligible Figma plan and add more page templates (sign-in, onboarding, dark mode). Run Storybook play functions in CI. Do screen-reader passes and cross-browser testing. Add visual regression (for example Chromatic or Playwright screenshots) per theme. Add collision-aware positioning for menus and tooltips.
 
 **How does AI fit in? Isn't the AI page fake?**
 It's deliberately not AI. The workflows are deterministic rule-based helpers: doc generation from the registry, token suggestions for raw values, naming and duplicate audits, release notes per audience, and design–code consistency checks. Each one comes with a clearly labelled prompt template for use with an LLM. I'd add a model only where a rule can't do the job, and keep a human review step.
